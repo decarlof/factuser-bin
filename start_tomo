@@ -10,6 +10,8 @@ ADL=/home/beams/FACTUSER/bin/adl
 TOMOSCAN=/home/beams/FACTUSER/epics/synApps/support/tomoscan
 AREA_DETECTOR=/APSshare/epics/synApps_6_3/support/areaDetector-R3-14
 MOTOR=/APSshare/epics/synApps_6_3/support/motor-R7-3-1
+SOFTGLUE=/APSshare/epics/synApps_6_3/support/softGlueZynq-R2-0-5
+HEXAPOD=/net/s19dserv/xorApps/epics/synApps_6_3/ioc/19bmHXP
 
 # mct_main.adl opens related displays from several modules, so unlike the
 # tomoscan screens these cannot be found relative to the parent file.
@@ -17,8 +19,11 @@ export EPICS_DISPLAY_PATH="$ADL\
 :$TOMOSCAN/tomoScanApp/op/adl\
 :$AREA_DETECTOR/ADEuresys/EuresysApp/op/adl\
 :$AREA_DETECTOR/ADGenICam/GenICamApp/op/adl\
+:$AREA_DETECTOR/ADHamamatsuDCAM/hamamatsuApp/op/adl\
 :$AREA_DETECTOR/ADCore/ADApp/op/adl\
-:$MOTOR/motorApp/op/adl"
+:$MOTOR/motorApp/op/adl\
+:$SOFTGLUE/softGlueApp/op/adl\
+:$HEXAPOD/19bmHXPApp/op/adl"
 # No entry for another beamline's account here, deliberately.  detector_status.adl
 # and DTaggingUpdate.adl used to be read out of /home/beams/2BMB/bin/adl; local
 # copies now live in $ADL.  Both originate from mctoptics
@@ -55,7 +60,7 @@ TSS_R=TomoScanStream:
 # beamline scientist: stop what needs stopping, set CameraPVPrefix and
 # FilePluginPVPrefix, restart the python server.  This script does none of
 # that.  It opens the screen and nothing else.
-AD0=ORCA:                 # panel 0 -- Hamamatsu ORCA Fire
+AD0=19bmOrca:                 # panel 0 -- Hamamatsu ORCA Fire
 AD0_CAM=cam1:
 AD1=19bmVieworks:         # panel 1 -- Vieworks VP-61MX
 AD1_CAM=cam1:
@@ -140,6 +145,10 @@ M34=m11
 # "aero:" segment the way M3 does for the rotation stage.  Same P1 prefix.
 M35=aero:m2
 
+# Add in the motors for the low-mag system focus and rotation
+M36=m19
+M37=m20
+
 P2=19bmSoft:
 M5=m22
 M6=m21
@@ -150,15 +159,20 @@ M2=m1
 M9=m4
 M18=m5
 
+# Add in the ability to call up the softGlueZynq screens
+P4=19bmmz01:
+H=SG:
+
 MACROS="P=$P,R=$R"
 MACROS="$MACROS,TS=$TS,TS_R=$TS_R,TS_BEAMLINE=$TS_BEAMLINE,TSS=$TSS,TSS_R=$TSS_R"
 MACROS="$MACROS,AD0=$AD0,AD0_CAM=$AD0_CAM,AD1=$AD1,AD1_CAM=$AD1_CAM"
 MACROS="$MACROS,AD0_PROC1=$AD0_PROC1,AD0_HDF=$AD0_HDF"
-MACROS="$MACROS,P1=$P1,P2=$P2,P3=$P3"
+MACROS="$MACROS,P1=$P1,P2=$P2,P3=$P3,P4=$P4"
+MACROS="$MACROS,H=$H"
 MACROS="$MACROS,M1=$M1,M2=$M2,M3=$M3,M5=$M5,M6=$M6,M9=$M9,M18=$M18"
 MACROS="$MACROS,M20=$M20,M21=$M21,M22=$M22,M23=$M23"
 MACROS="$MACROS,M30=$M30"
 MACROS="$MACROS,M31=$M31,M32=$M32,M33=$M33,M34=$M34"
-MACROS="$MACROS,M35=$M35"
+MACROS="$MACROS,M35=$M35,M36=$M36,M37=$M37"
 
 medm -x -macro "$MACROS" "$ADL/mct_main.adl" &

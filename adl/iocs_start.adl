@@ -5,8 +5,8 @@ file {
 }
 display {
 	object {
-		x=34
-		y=532
+		x=24
+		y=524
 		width=710
 		height=180
 	}
@@ -263,26 +263,7 @@ rectangle {
 		height=20
 	}
 	"basic attribute" {
-		clr=15
-	}
-	"dynamic attribute" {
-		vis="if not zero"
-		chan="19bmHXP:HexapodAllEnabled.VAL"
-	}
-}
-rectangle {
-	object {
-		x=306
-		y=147
-		width=90
-		height=20
-	}
-	"basic attribute" {
 		clr=20
-	}
-	"dynamic attribute" {
-		vis="if zero"
-		chan="19bmHXP:HexapodAllEnabled.VAL"
 	}
 }
 "shell command" {
@@ -294,7 +275,7 @@ rectangle {
 	}
 	command[0] {
 		label="Restart detector"
-		name="bash /home/beams/FACTUSER/bin/detector_ORCA.sh"
+		name="bash /home/beams/FACTUSER/bin/detector_IOC_Orca_AD.sh"
 	}
 	clr=0
 	bclr=49
@@ -308,7 +289,7 @@ rectangle {
 		height=20
 	}
 	monitor {
-		chan="ORCA:cam1:AcquireBusy"
+		chan="19bmOrca:cam1:AcquireBusy"
 		clr=15
 		bclr=4
 	}
@@ -324,9 +305,24 @@ rectangle {
 	}
 	command[0] {
 		label="Restart detector"
-		name="bash /home/beams/FACTUSER/bin/detector_IOC_ORCA_stop.sh"
+		name="bash /home/beams/FACTUSER/bin/detector_IOC_Orca_AD_stop.sh"
 	}
 	clr=0
 	bclr=20
 	label="-Stop"
+}
+rectangle {
+	object {
+		x=305
+		y=148
+		width=90
+		height=20
+	}
+	"basic attribute" {
+		clr=15
+	}
+	"dynamic attribute" {
+		vis="if not zero"
+		chan="19bmHXP:RECORD_CNT"
+	}
 }

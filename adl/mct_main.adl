@@ -5,8 +5,8 @@ file {
 }
 display {
 	object {
-		x=0
-		y=128
+		x=2138
+		y=85
 		width=1370
 		height=950
 	}
@@ -90,8 +90,8 @@ display {
 rectangle {
 	object {
 		x=1
-		y=686
-		width=970
+		y=699
+		width=730
 		height=235
 	}
 	"basic attribute" {
@@ -103,7 +103,7 @@ rectangle {
 composite {
 	object {
 		x=368
-		y=696
+		y=709
 		width=116
 		height=216
 	}
@@ -112,7 +112,7 @@ composite {
 		"text update" {
 			object {
 				x=368
-				y=696
+				y=709
 				width=116
 				height=20
 			}
@@ -128,7 +128,7 @@ composite {
 		rectangle {
 			object {
 				x=374
-				y=762
+				y=775
 				width=104
 				height=31
 			}
@@ -144,7 +144,7 @@ composite {
 		rectangle {
 			object {
 				x=374
-				y=762
+				y=775
 				width=104
 				height=31
 			}
@@ -160,7 +160,7 @@ composite {
 		rectangle {
 			object {
 				x=374
-				y=762
+				y=775
 				width=104
 				height=31
 			}
@@ -176,7 +176,7 @@ composite {
 		rectangle {
 			object {
 				x=368
-				y=793
+				y=806
 				width=116
 				height=40
 			}
@@ -188,7 +188,7 @@ composite {
 		text {
 			object {
 				x=396
-				y=817
+				y=830
 				width=60
 				height=15
 			}
@@ -206,7 +206,7 @@ composite {
 		text {
 			object {
 				x=396
-				y=823
+				y=836
 				width=60
 				height=10
 			}
@@ -224,7 +224,7 @@ composite {
 		"message button" {
 			object {
 				x=381
-				y=872
+				y=885
 				width=89
 				height=20
 			}
@@ -239,7 +239,7 @@ composite {
 		"message button" {
 			object {
 				x=370
-				y=795
+				y=808
 				width=25
 				height=36
 			}
@@ -254,7 +254,7 @@ composite {
 		"text entry" {
 			object {
 				x=396
-				y=795
+				y=808
 				width=60
 				height=20
 			}
@@ -269,7 +269,7 @@ composite {
 		"message button" {
 			object {
 				x=457
-				y=795
+				y=808
 				width=25
 				height=36
 			}
@@ -284,7 +284,7 @@ composite {
 		"text entry" {
 			object {
 				x=377
-				y=765
+				y=778
 				width=98
 				height=25
 			}
@@ -299,7 +299,7 @@ composite {
 		rectangle {
 			object {
 				x=368
-				y=741
+				y=754
 				width=6
 				height=50
 			}
@@ -314,7 +314,7 @@ composite {
 		rectangle {
 			object {
 				x=478
-				y=741
+				y=754
 				width=6
 				height=50
 			}
@@ -329,7 +329,7 @@ composite {
 		"text update" {
 			object {
 				x=368
-				y=728
+				y=741
 				width=116
 				height=12
 			}
@@ -345,7 +345,7 @@ composite {
 		rectangle {
 			object {
 				x=368
-				y=716
+				y=729
 				width=116
 				height=12
 			}
@@ -357,7 +357,7 @@ composite {
 		text {
 			object {
 				x=368
-				y=717
+				y=730
 				width=116
 				height=10
 			}
@@ -371,7 +371,7 @@ composite {
 		rectangle {
 			object {
 				x=375
-				y=737
+				y=750
 				width=102
 				height=26
 			}
@@ -388,7 +388,7 @@ composite {
 		rectangle {
 			object {
 				x=377
-				y=739
+				y=752
 				width=98
 				height=21
 			}
@@ -405,7 +405,7 @@ composite {
 		"text update" {
 			object {
 				x=379
-				y=741
+				y=754
 				width=94
 				height=17
 			}
@@ -421,7 +421,7 @@ composite {
 		text {
 			object {
 				x=396
-				y=815
+				y=828
 				width=60
 				height=10
 			}
@@ -439,7 +439,7 @@ composite {
 		rectangle {
 			object {
 				x=374
-				y=762
+				y=775
 				width=104
 				height=31
 			}
@@ -457,7 +457,7 @@ composite {
 		"choice button" {
 			object {
 				x=382
-				y=833
+				y=846
 				width=89
 				height=20
 			}
@@ -471,7 +471,7 @@ composite {
 		"choice button" {
 			object {
 				x=382
-				y=853
+				y=866
 				width=89
 				height=20
 			}
@@ -485,7 +485,7 @@ composite {
 		"related display" {
 			object {
 				x=381
-				y=892
+				y=905
 				width=89
 				height=20
 			}
@@ -503,7 +503,7 @@ composite {
 composite {
 	object {
 		x=608
-		y=696
+		y=709
 		width=116
 		height=216
 	}
@@ -512,7 +512,7 @@ composite {
 		"text update" {
 			object {
 				x=608
-				y=696
+				y=709
 				width=116
 				height=20
 			}
@@ -528,7 +528,7 @@ composite {
 		rectangle {
 			object {
 				x=614
-				y=762
+				y=775
 				width=104
 				height=31
 			}
@@ -544,7 +544,7 @@ composite {
 		rectangle {
 			object {
 				x=614
-				y=762
+				y=775
 				width=104
 				height=31
 			}
@@ -560,7 +560,7 @@ composite {
 		rectangle {
 			object {
 				x=614
-				y=762
+				y=775
 				width=104
 				height=31
 			}
@@ -576,7 +576,7 @@ composite {
 		rectangle {
 			object {
 				x=608
-				y=793
+				y=806
 				width=116
 				height=40
 			}
@@ -588,7 +588,7 @@ composite {
 		text {
 			object {
 				x=636
-				y=817
+				y=830
 				width=60
 				height=15
 			}
@@ -606,7 +606,7 @@ composite {
 		text {
 			object {
 				x=636
-				y=823
+				y=836
 				width=60
 				height=10
 			}
@@ -624,7 +624,7 @@ composite {
 		"message button" {
 			object {
 				x=621
-				y=872
+				y=885
 				width=89
 				height=20
 			}
@@ -639,7 +639,7 @@ composite {
 		"message button" {
 			object {
 				x=610
-				y=795
+				y=808
 				width=25
 				height=36
 			}
@@ -654,7 +654,7 @@ composite {
 		"text entry" {
 			object {
 				x=636
-				y=795
+				y=808
 				width=60
 				height=20
 			}
@@ -669,7 +669,7 @@ composite {
 		"message button" {
 			object {
 				x=697
-				y=795
+				y=808
 				width=25
 				height=36
 			}
@@ -684,7 +684,7 @@ composite {
 		"text entry" {
 			object {
 				x=617
-				y=765
+				y=778
 				width=98
 				height=25
 			}
@@ -699,7 +699,7 @@ composite {
 		rectangle {
 			object {
 				x=608
-				y=741
+				y=754
 				width=6
 				height=50
 			}
@@ -714,7 +714,7 @@ composite {
 		rectangle {
 			object {
 				x=718
-				y=741
+				y=754
 				width=6
 				height=50
 			}
@@ -729,7 +729,7 @@ composite {
 		"text update" {
 			object {
 				x=608
-				y=728
+				y=741
 				width=116
 				height=12
 			}
@@ -745,7 +745,7 @@ composite {
 		rectangle {
 			object {
 				x=608
-				y=716
+				y=729
 				width=116
 				height=12
 			}
@@ -757,7 +757,7 @@ composite {
 		text {
 			object {
 				x=608
-				y=717
+				y=730
 				width=116
 				height=10
 			}
@@ -771,7 +771,7 @@ composite {
 		rectangle {
 			object {
 				x=615
-				y=737
+				y=750
 				width=102
 				height=26
 			}
@@ -788,7 +788,7 @@ composite {
 		rectangle {
 			object {
 				x=617
-				y=739
+				y=752
 				width=98
 				height=21
 			}
@@ -805,7 +805,7 @@ composite {
 		"text update" {
 			object {
 				x=619
-				y=741
+				y=754
 				width=94
 				height=17
 			}
@@ -821,7 +821,7 @@ composite {
 		text {
 			object {
 				x=636
-				y=815
+				y=828
 				width=60
 				height=10
 			}
@@ -839,7 +839,7 @@ composite {
 		rectangle {
 			object {
 				x=614
-				y=762
+				y=775
 				width=104
 				height=31
 			}
@@ -857,7 +857,7 @@ composite {
 		"choice button" {
 			object {
 				x=621
-				y=833
+				y=846
 				width=89
 				height=20
 			}
@@ -871,7 +871,7 @@ composite {
 		"choice button" {
 			object {
 				x=621
-				y=853
+				y=866
 				width=89
 				height=20
 			}
@@ -885,7 +885,7 @@ composite {
 		"related display" {
 			object {
 				x=621
-				y=892
+				y=905
 				width=89
 				height=20
 			}
@@ -903,7 +903,7 @@ composite {
 composite {
 	object {
 		x=488
-		y=696
+		y=709
 		width=116
 		height=216
 	}
@@ -912,7 +912,7 @@ composite {
 		"text update" {
 			object {
 				x=488
-				y=696
+				y=709
 				width=116
 				height=20
 			}
@@ -928,7 +928,7 @@ composite {
 		rectangle {
 			object {
 				x=494
-				y=762
+				y=775
 				width=104
 				height=31
 			}
@@ -944,7 +944,7 @@ composite {
 		rectangle {
 			object {
 				x=494
-				y=762
+				y=775
 				width=104
 				height=31
 			}
@@ -960,7 +960,7 @@ composite {
 		rectangle {
 			object {
 				x=494
-				y=762
+				y=775
 				width=104
 				height=31
 			}
@@ -976,7 +976,7 @@ composite {
 		rectangle {
 			object {
 				x=488
-				y=793
+				y=806
 				width=116
 				height=40
 			}
@@ -988,7 +988,7 @@ composite {
 		text {
 			object {
 				x=516
-				y=817
+				y=830
 				width=60
 				height=15
 			}
@@ -1006,7 +1006,7 @@ composite {
 		text {
 			object {
 				x=516
-				y=823
+				y=836
 				width=60
 				height=10
 			}
@@ -1024,7 +1024,7 @@ composite {
 		"message button" {
 			object {
 				x=501
-				y=872
+				y=885
 				width=89
 				height=20
 			}
@@ -1039,7 +1039,7 @@ composite {
 		"message button" {
 			object {
 				x=490
-				y=795
+				y=808
 				width=25
 				height=36
 			}
@@ -1054,7 +1054,7 @@ composite {
 		"text entry" {
 			object {
 				x=516
-				y=795
+				y=808
 				width=60
 				height=20
 			}
@@ -1069,7 +1069,7 @@ composite {
 		"message button" {
 			object {
 				x=577
-				y=795
+				y=808
 				width=25
 				height=36
 			}
@@ -1084,7 +1084,7 @@ composite {
 		"text entry" {
 			object {
 				x=497
-				y=765
+				y=778
 				width=98
 				height=25
 			}
@@ -1099,7 +1099,7 @@ composite {
 		rectangle {
 			object {
 				x=488
-				y=741
+				y=754
 				width=6
 				height=50
 			}
@@ -1114,7 +1114,7 @@ composite {
 		rectangle {
 			object {
 				x=598
-				y=741
+				y=754
 				width=6
 				height=50
 			}
@@ -1129,7 +1129,7 @@ composite {
 		"text update" {
 			object {
 				x=488
-				y=728
+				y=741
 				width=116
 				height=12
 			}
@@ -1145,7 +1145,7 @@ composite {
 		rectangle {
 			object {
 				x=488
-				y=716
+				y=729
 				width=116
 				height=12
 			}
@@ -1157,7 +1157,7 @@ composite {
 		text {
 			object {
 				x=488
-				y=717
+				y=730
 				width=116
 				height=10
 			}
@@ -1171,7 +1171,7 @@ composite {
 		rectangle {
 			object {
 				x=495
-				y=737
+				y=750
 				width=102
 				height=26
 			}
@@ -1188,7 +1188,7 @@ composite {
 		rectangle {
 			object {
 				x=497
-				y=739
+				y=752
 				width=98
 				height=21
 			}
@@ -1205,7 +1205,7 @@ composite {
 		"text update" {
 			object {
 				x=499
-				y=741
+				y=754
 				width=94
 				height=17
 			}
@@ -1221,7 +1221,7 @@ composite {
 		text {
 			object {
 				x=516
-				y=815
+				y=828
 				width=60
 				height=10
 			}
@@ -1239,7 +1239,7 @@ composite {
 		rectangle {
 			object {
 				x=494
-				y=762
+				y=775
 				width=104
 				height=31
 			}
@@ -1257,7 +1257,7 @@ composite {
 		"choice button" {
 			object {
 				x=502
-				y=833
+				y=846
 				width=89
 				height=20
 			}
@@ -1271,7 +1271,7 @@ composite {
 		"choice button" {
 			object {
 				x=502
-				y=853
+				y=866
 				width=89
 				height=20
 			}
@@ -1285,7 +1285,7 @@ composite {
 		"related display" {
 			object {
 				x=501
-				y=892
+				y=905
 				width=89
 				height=20
 			}
@@ -1300,38 +1300,10 @@ composite {
 		}
 	}
 }
-text {
-	object {
-		x=343
-		y=190
-		width=160
-		height=20
-	}
-	"basic attribute" {
-		clr=54
-	}
-	textix="RF BPM V Angle :"
-}
-"text update" {
-	object {
-		x=524
-		y=190
-		width=200
-		height=25
-	}
-	monitor {
-		chan="S19:BM:SrcPt:VAngleM"
-		clr=54
-		bclr=3
-	}
-	align="horiz. centered"
-	limits {
-	}
-}
 composite {
 	object {
 		x=128
-		y=696
+		y=709
 		width=116
 		height=216
 	}
@@ -1340,7 +1312,7 @@ composite {
 		"text update" {
 			object {
 				x=128
-				y=696
+				y=709
 				width=116
 				height=20
 			}
@@ -1356,7 +1328,7 @@ composite {
 		rectangle {
 			object {
 				x=134
-				y=762
+				y=775
 				width=104
 				height=31
 			}
@@ -1372,7 +1344,7 @@ composite {
 		rectangle {
 			object {
 				x=134
-				y=762
+				y=775
 				width=104
 				height=31
 			}
@@ -1388,7 +1360,7 @@ composite {
 		rectangle {
 			object {
 				x=134
-				y=762
+				y=775
 				width=104
 				height=31
 			}
@@ -1404,7 +1376,7 @@ composite {
 		rectangle {
 			object {
 				x=128
-				y=793
+				y=806
 				width=116
 				height=40
 			}
@@ -1416,7 +1388,7 @@ composite {
 		text {
 			object {
 				x=156
-				y=817
+				y=830
 				width=60
 				height=15
 			}
@@ -1434,7 +1406,7 @@ composite {
 		text {
 			object {
 				x=156
-				y=823
+				y=836
 				width=60
 				height=10
 			}
@@ -1452,7 +1424,7 @@ composite {
 		"message button" {
 			object {
 				x=142
-				y=872
+				y=885
 				width=89
 				height=20
 			}
@@ -1467,7 +1439,7 @@ composite {
 		"message button" {
 			object {
 				x=130
-				y=795
+				y=808
 				width=25
 				height=36
 			}
@@ -1482,7 +1454,7 @@ composite {
 		"text entry" {
 			object {
 				x=156
-				y=795
+				y=808
 				width=60
 				height=20
 			}
@@ -1497,7 +1469,7 @@ composite {
 		"message button" {
 			object {
 				x=217
-				y=795
+				y=808
 				width=25
 				height=36
 			}
@@ -1512,7 +1484,7 @@ composite {
 		"text entry" {
 			object {
 				x=137
-				y=765
+				y=778
 				width=98
 				height=25
 			}
@@ -1527,7 +1499,7 @@ composite {
 		rectangle {
 			object {
 				x=128
-				y=741
+				y=754
 				width=6
 				height=50
 			}
@@ -1542,7 +1514,7 @@ composite {
 		rectangle {
 			object {
 				x=238
-				y=741
+				y=754
 				width=6
 				height=50
 			}
@@ -1557,7 +1529,7 @@ composite {
 		"text update" {
 			object {
 				x=128
-				y=728
+				y=741
 				width=116
 				height=12
 			}
@@ -1573,7 +1545,7 @@ composite {
 		rectangle {
 			object {
 				x=128
-				y=716
+				y=729
 				width=116
 				height=12
 			}
@@ -1585,7 +1557,7 @@ composite {
 		text {
 			object {
 				x=128
-				y=717
+				y=730
 				width=116
 				height=10
 			}
@@ -1599,7 +1571,7 @@ composite {
 		rectangle {
 			object {
 				x=135
-				y=737
+				y=750
 				width=102
 				height=26
 			}
@@ -1616,7 +1588,7 @@ composite {
 		rectangle {
 			object {
 				x=137
-				y=739
+				y=752
 				width=98
 				height=21
 			}
@@ -1633,7 +1605,7 @@ composite {
 		"text update" {
 			object {
 				x=139
-				y=741
+				y=754
 				width=94
 				height=17
 			}
@@ -1649,7 +1621,7 @@ composite {
 		text {
 			object {
 				x=156
-				y=815
+				y=828
 				width=60
 				height=10
 			}
@@ -1667,7 +1639,7 @@ composite {
 		rectangle {
 			object {
 				x=134
-				y=762
+				y=775
 				width=104
 				height=31
 			}
@@ -1685,7 +1657,7 @@ composite {
 		"choice button" {
 			object {
 				x=142
-				y=833
+				y=846
 				width=89
 				height=20
 			}
@@ -1699,7 +1671,7 @@ composite {
 		"choice button" {
 			object {
 				x=142
-				y=853
+				y=866
 				width=89
 				height=20
 			}
@@ -1713,7 +1685,7 @@ composite {
 		"related display" {
 			object {
 				x=142
-				y=892
+				y=905
 				width=89
 				height=20
 			}
@@ -1731,7 +1703,7 @@ composite {
 composite {
 	object {
 		x=8
-		y=697
+		y=710
 		width=116
 		height=216
 	}
@@ -1740,7 +1712,7 @@ composite {
 		"text update" {
 			object {
 				x=8
-				y=697
+				y=710
 				width=116
 				height=20
 			}
@@ -1756,7 +1728,7 @@ composite {
 		rectangle {
 			object {
 				x=14
-				y=763
+				y=776
 				width=104
 				height=31
 			}
@@ -1772,7 +1744,7 @@ composite {
 		rectangle {
 			object {
 				x=14
-				y=763
+				y=776
 				width=104
 				height=31
 			}
@@ -1788,7 +1760,7 @@ composite {
 		rectangle {
 			object {
 				x=14
-				y=763
+				y=776
 				width=104
 				height=31
 			}
@@ -1804,7 +1776,7 @@ composite {
 		rectangle {
 			object {
 				x=8
-				y=794
+				y=807
 				width=116
 				height=40
 			}
@@ -1816,7 +1788,7 @@ composite {
 		text {
 			object {
 				x=36
-				y=818
+				y=831
 				width=60
 				height=15
 			}
@@ -1834,7 +1806,7 @@ composite {
 		text {
 			object {
 				x=36
-				y=824
+				y=837
 				width=60
 				height=10
 			}
@@ -1852,7 +1824,7 @@ composite {
 		"message button" {
 			object {
 				x=22
-				y=873
+				y=886
 				width=89
 				height=20
 			}
@@ -1867,7 +1839,7 @@ composite {
 		"message button" {
 			object {
 				x=10
-				y=796
+				y=809
 				width=25
 				height=36
 			}
@@ -1882,7 +1854,7 @@ composite {
 		"text entry" {
 			object {
 				x=36
-				y=796
+				y=809
 				width=60
 				height=20
 			}
@@ -1897,7 +1869,7 @@ composite {
 		"message button" {
 			object {
 				x=97
-				y=796
+				y=809
 				width=25
 				height=36
 			}
@@ -1912,7 +1884,7 @@ composite {
 		"text entry" {
 			object {
 				x=17
-				y=766
+				y=779
 				width=98
 				height=25
 			}
@@ -1927,7 +1899,7 @@ composite {
 		rectangle {
 			object {
 				x=8
-				y=742
+				y=755
 				width=6
 				height=50
 			}
@@ -1942,7 +1914,7 @@ composite {
 		rectangle {
 			object {
 				x=118
-				y=742
+				y=755
 				width=6
 				height=50
 			}
@@ -1957,7 +1929,7 @@ composite {
 		"text update" {
 			object {
 				x=8
-				y=729
+				y=742
 				width=116
 				height=12
 			}
@@ -1973,7 +1945,7 @@ composite {
 		rectangle {
 			object {
 				x=8
-				y=717
+				y=730
 				width=116
 				height=12
 			}
@@ -1985,7 +1957,7 @@ composite {
 		text {
 			object {
 				x=8
-				y=718
+				y=731
 				width=116
 				height=10
 			}
@@ -1999,7 +1971,7 @@ composite {
 		rectangle {
 			object {
 				x=15
-				y=738
+				y=751
 				width=102
 				height=26
 			}
@@ -2016,7 +1988,7 @@ composite {
 		rectangle {
 			object {
 				x=17
-				y=740
+				y=753
 				width=98
 				height=21
 			}
@@ -2033,7 +2005,7 @@ composite {
 		"text update" {
 			object {
 				x=19
-				y=742
+				y=755
 				width=94
 				height=17
 			}
@@ -2049,7 +2021,7 @@ composite {
 		text {
 			object {
 				x=36
-				y=816
+				y=829
 				width=60
 				height=10
 			}
@@ -2067,7 +2039,7 @@ composite {
 		rectangle {
 			object {
 				x=14
-				y=763
+				y=776
 				width=104
 				height=31
 			}
@@ -2085,7 +2057,7 @@ composite {
 		"choice button" {
 			object {
 				x=22
-				y=834
+				y=847
 				width=89
 				height=20
 			}
@@ -2099,7 +2071,7 @@ composite {
 		"choice button" {
 			object {
 				x=22
-				y=854
+				y=867
 				width=89
 				height=20
 			}
@@ -2113,7 +2085,7 @@ composite {
 		"related display" {
 			object {
 				x=22
-				y=893
+				y=906
 				width=89
 				height=20
 			}
@@ -2130,833 +2102,33 @@ composite {
 }
 composite {
 	object {
-		x=728
-		y=696
-		width=116
-		height=216
-	}
-	"composite name"=""
-	children {
-		"text update" {
-			object {
-				x=728
-				y=696
-				width=116
-				height=20
-			}
-			monitor {
-				chan="$(P3)$(M9).DESC"
-				clr=54
-				bclr=0
-			}
-			align="horiz. centered"
-			limits {
-			}
-		}
-		rectangle {
-			object {
-				x=734
-				y=762
-				width=104
-				height=31
-			}
-			"basic attribute" {
-				clr=60
-				width=2
-			}
-			"dynamic attribute" {
-				vis="if zero"
-				chan="$(P3)$(M9).DMOV"
-			}
-		}
-		rectangle {
-			object {
-				x=734
-				y=762
-				width=104
-				height=31
-			}
-			"basic attribute" {
-				clr=30
-				width=2
-			}
-			"dynamic attribute" {
-				vis="if not zero"
-				chan="$(P3)$(M9).LVIO"
-			}
-		}
-		rectangle {
-			object {
-				x=734
-				y=762
-				width=104
-				height=31
-			}
-			"basic attribute" {
-				clr=14
-				width=2
-			}
-			"dynamic attribute" {
-				vis="if not zero"
-				chan="$(P3)$(M9)_able.VAL"
-			}
-		}
-		rectangle {
-			object {
-				x=728
-				y=793
-				width=116
-				height=40
-			}
-			"basic attribute" {
-				clr=14
-				width=3
-			}
-		}
-		text {
-			object {
-				x=756
-				y=817
-				width=60
-				height=15
-			}
-			"basic attribute" {
-				clr=60
-				fill="outline"
-			}
-			"dynamic attribute" {
-				vis="if zero"
-				chan="$(P3)$(M9).DMOV"
-			}
-			textix="Moving"
-			align="horiz. centered"
-		}
-		text {
-			object {
-				x=756
-				y=823
-				width=60
-				height=10
-			}
-			"basic attribute" {
-				clr=30
-				fill="outline"
-			}
-			"dynamic attribute" {
-				vis="if not zero"
-				chan="$(P3)$(M9).SET"
-			}
-			textix="Calibrate"
-			align="horiz. centered"
-		}
-		"message button" {
-			object {
-				x=742
-				y=872
-				width=89
-				height=20
-			}
-			control {
-				chan="$(P3)$(M9).STOP"
-				clr=31
-				bclr=20
-			}
-			label="STOP"
-			press_msg="1"
-		}
-		"message button" {
-			object {
-				x=730
-				y=795
-				width=25
-				height=36
-			}
-			control {
-				chan="$(P3)$(M9).TWR"
-				clr=14
-				bclr=51
-			}
-			label="<"
-			press_msg="1"
-		}
-		"text entry" {
-			object {
-				x=756
-				y=795
-				width=60
-				height=20
-			}
-			control {
-				chan="$(P3)$(M9).TWV"
-				clr=14
-				bclr=51
-			}
-			limits {
-			}
-		}
-		"message button" {
-			object {
-				x=817
-				y=795
-				width=25
-				height=36
-			}
-			control {
-				chan="$(P3)$(M9).TWF"
-				clr=14
-				bclr=51
-			}
-			label=">"
-			press_msg="1"
-		}
-		"text entry" {
-			object {
-				x=737
-				y=765
-				width=98
-				height=25
-			}
-			control {
-				chan="$(P3)$(M9).VAL"
-				clr=14
-				bclr=51
-			}
-			limits {
-			}
-		}
-		rectangle {
-			object {
-				x=728
-				y=741
-				width=6
-				height=50
-			}
-			"basic attribute" {
-				clr=20
-			}
-			"dynamic attribute" {
-				vis="if not zero"
-				chan="$(P3)$(M9).LLS"
-			}
-		}
-		rectangle {
-			object {
-				x=838
-				y=741
-				width=6
-				height=50
-			}
-			"basic attribute" {
-				clr=20
-			}
-			"dynamic attribute" {
-				vis="if not zero"
-				chan="$(P3)$(M9).HLS"
-			}
-		}
-		"text update" {
-			object {
-				x=728
-				y=728
-				width=116
-				height=12
-			}
-			monitor {
-				chan="$(P3)$(M9).EGU"
-				clr=54
-				bclr=3
-			}
-			align="horiz. centered"
-			limits {
-			}
-		}
-		rectangle {
-			object {
-				x=728
-				y=716
-				width=116
-				height=12
-			}
-			"basic attribute" {
-				clr=54
-				width=2
-			}
-		}
-		text {
-			object {
-				x=728
-				y=717
-				width=116
-				height=10
-			}
-			"basic attribute" {
-				clr=0
-				fill="outline"
-			}
-			textix="($(P3)$(M9))"
-			align="horiz. centered"
-		}
-		rectangle {
-			object {
-				x=735
-				y=737
-				width=102
-				height=26
-			}
-			"basic attribute" {
-				clr=14
-				fill="outline"
-				width=2
-			}
-			"dynamic attribute" {
-				vis="if not zero"
-				chan="$(P3)$(M9).SET"
-			}
-		}
-		rectangle {
-			object {
-				x=737
-				y=739
-				width=98
-				height=21
-			}
-			"basic attribute" {
-				clr=30
-				fill="outline"
-				width=2
-			}
-			"dynamic attribute" {
-				vis="if not zero"
-				chan="$(P3)$(M9).SET"
-			}
-		}
-		"text update" {
-			object {
-				x=739
-				y=741
-				width=94
-				height=17
-			}
-			monitor {
-				chan="$(P3)$(M9).RBV"
-				clr=54
-				bclr=3
-			}
-			align="horiz. centered"
-			limits {
-			}
-		}
-		text {
-			object {
-				x=756
-				y=815
-				width=60
-				height=10
-			}
-			"basic attribute" {
-				clr=30
-				fill="outline"
-			}
-			"dynamic attribute" {
-				vis="if not zero"
-				chan="$(P3)$(M9).LVIO"
-			}
-			textix="Soft limit"
-			align="horiz. centered"
-		}
-		rectangle {
-			object {
-				x=734
-				y=762
-				width=104
-				height=31
-			}
-			"basic attribute" {
-				clr=20
-				style="dash"
-				fill="outline"
-				width=2
-			}
-			"dynamic attribute" {
-				vis="if not zero"
-				chan="$(P3)$(M9)_able.VAL"
-			}
-		}
-		"choice button" {
-			object {
-				x=743
-				y=833
-				width=89
-				height=20
-			}
-			control {
-				chan="$(P3)$(M9).SET"
-				clr=14
-				bclr=51
-			}
-			stacking="column"
-		}
-		"choice button" {
-			object {
-				x=743
-				y=853
-				width=89
-				height=20
-			}
-			control {
-				chan="$(P3)$(M9)_able.VAL"
-				clr=14
-				bclr=51
-			}
-			stacking="column"
-		}
-		"related display" {
-			object {
-				x=742
-				y=892
-				width=89
-				height=20
-			}
-			display[0] {
-				label="Debug"
-				name="motorx_all.adl"
-				args="P=$(P3), M=$(M9)"
-			}
-			clr=0
-			bclr=18
-			label="-Debug"
-		}
-	}
-}
-composite {
-	object {
-		x=848
-		y=696
-		width=116
-		height=216
-	}
-	"composite name"=""
-	children {
-		"text update" {
-			object {
-				x=848
-				y=696
-				width=116
-				height=20
-			}
-			monitor {
-				chan="$(P3)$(M18).DESC"
-				clr=54
-				bclr=0
-			}
-			align="horiz. centered"
-			limits {
-			}
-		}
-		rectangle {
-			object {
-				x=854
-				y=762
-				width=104
-				height=31
-			}
-			"basic attribute" {
-				clr=60
-				width=2
-			}
-			"dynamic attribute" {
-				vis="if zero"
-				chan="$(P3)$(M18).DMOV"
-			}
-		}
-		rectangle {
-			object {
-				x=854
-				y=762
-				width=104
-				height=31
-			}
-			"basic attribute" {
-				clr=30
-				width=2
-			}
-			"dynamic attribute" {
-				vis="if not zero"
-				chan="$(P3)$(M18).LVIO"
-			}
-		}
-		rectangle {
-			object {
-				x=854
-				y=762
-				width=104
-				height=31
-			}
-			"basic attribute" {
-				clr=14
-				width=2
-			}
-			"dynamic attribute" {
-				vis="if not zero"
-				chan="$(P3)$(M18)_able.VAL"
-			}
-		}
-		rectangle {
-			object {
-				x=848
-				y=793
-				width=116
-				height=40
-			}
-			"basic attribute" {
-				clr=14
-				width=3
-			}
-		}
-		text {
-			object {
-				x=876
-				y=817
-				width=60
-				height=15
-			}
-			"basic attribute" {
-				clr=60
-				fill="outline"
-			}
-			"dynamic attribute" {
-				vis="if zero"
-				chan="$(P3)$(M18).DMOV"
-			}
-			textix="Moving"
-			align="horiz. centered"
-		}
-		text {
-			object {
-				x=876
-				y=823
-				width=60
-				height=10
-			}
-			"basic attribute" {
-				clr=30
-				fill="outline"
-			}
-			"dynamic attribute" {
-				vis="if not zero"
-				chan="$(P3)$(M18).SET"
-			}
-			textix="Calibrate"
-			align="horiz. centered"
-		}
-		"message button" {
-			object {
-				x=862
-				y=872
-				width=89
-				height=20
-			}
-			control {
-				chan="$(P3)$(M18).STOP"
-				clr=31
-				bclr=20
-			}
-			label="STOP"
-			press_msg="1"
-		}
-		"message button" {
-			object {
-				x=850
-				y=795
-				width=25
-				height=36
-			}
-			control {
-				chan="$(P3)$(M18).TWR"
-				clr=14
-				bclr=51
-			}
-			label="<"
-			press_msg="1"
-		}
-		"text entry" {
-			object {
-				x=876
-				y=795
-				width=60
-				height=20
-			}
-			control {
-				chan="$(P3)$(M18).TWV"
-				clr=14
-				bclr=51
-			}
-			limits {
-			}
-		}
-		"message button" {
-			object {
-				x=937
-				y=795
-				width=25
-				height=36
-			}
-			control {
-				chan="$(P3)$(M18).TWF"
-				clr=14
-				bclr=51
-			}
-			label=">"
-			press_msg="1"
-		}
-		"text entry" {
-			object {
-				x=857
-				y=765
-				width=98
-				height=25
-			}
-			control {
-				chan="$(P3)$(M18).VAL"
-				clr=14
-				bclr=51
-			}
-			limits {
-			}
-		}
-		rectangle {
-			object {
-				x=848
-				y=741
-				width=6
-				height=50
-			}
-			"basic attribute" {
-				clr=20
-			}
-			"dynamic attribute" {
-				vis="if not zero"
-				chan="$(P3)$(M18).LLS"
-			}
-		}
-		rectangle {
-			object {
-				x=958
-				y=741
-				width=6
-				height=50
-			}
-			"basic attribute" {
-				clr=20
-			}
-			"dynamic attribute" {
-				vis="if not zero"
-				chan="$(P3)$(M18).HLS"
-			}
-		}
-		"text update" {
-			object {
-				x=848
-				y=728
-				width=116
-				height=12
-			}
-			monitor {
-				chan="$(P3)$(M18).EGU"
-				clr=54
-				bclr=3
-			}
-			align="horiz. centered"
-			limits {
-			}
-		}
-		rectangle {
-			object {
-				x=848
-				y=716
-				width=116
-				height=12
-			}
-			"basic attribute" {
-				clr=54
-				width=2
-			}
-		}
-		text {
-			object {
-				x=848
-				y=717
-				width=116
-				height=10
-			}
-			"basic attribute" {
-				clr=0
-				fill="outline"
-			}
-			textix="($(P3)$(M18))"
-			align="horiz. centered"
-		}
-		rectangle {
-			object {
-				x=855
-				y=737
-				width=102
-				height=26
-			}
-			"basic attribute" {
-				clr=14
-				fill="outline"
-				width=2
-			}
-			"dynamic attribute" {
-				vis="if not zero"
-				chan="$(P3)$(M18).SET"
-			}
-		}
-		rectangle {
-			object {
-				x=857
-				y=739
-				width=98
-				height=21
-			}
-			"basic attribute" {
-				clr=30
-				fill="outline"
-				width=2
-			}
-			"dynamic attribute" {
-				vis="if not zero"
-				chan="$(P3)$(M18).SET"
-			}
-		}
-		"text update" {
-			object {
-				x=859
-				y=741
-				width=94
-				height=17
-			}
-			monitor {
-				chan="$(P3)$(M18).RBV"
-				clr=54
-				bclr=3
-			}
-			align="horiz. centered"
-			limits {
-			}
-		}
-		text {
-			object {
-				x=876
-				y=815
-				width=60
-				height=10
-			}
-			"basic attribute" {
-				clr=30
-				fill="outline"
-			}
-			"dynamic attribute" {
-				vis="if not zero"
-				chan="$(P3)$(M18).LVIO"
-			}
-			textix="Soft limit"
-			align="horiz. centered"
-		}
-		rectangle {
-			object {
-				x=854
-				y=762
-				width=104
-				height=31
-			}
-			"basic attribute" {
-				clr=20
-				style="dash"
-				fill="outline"
-				width=2
-			}
-			"dynamic attribute" {
-				vis="if not zero"
-				chan="$(P3)$(M18)_able.VAL"
-			}
-		}
-		"choice button" {
-			object {
-				x=862
-				y=833
-				width=89
-				height=20
-			}
-			control {
-				chan="$(P3)$(M18).SET"
-				clr=14
-				bclr=51
-			}
-			stacking="column"
-		}
-		"choice button" {
-			object {
-				x=862
-				y=853
-				width=89
-				height=20
-			}
-			control {
-				chan="$(P3)$(M18)_able.VAL"
-				clr=14
-				bclr=51
-			}
-			stacking="column"
-		}
-		"related display" {
-			object {
-				x=862
-				y=892
-				width=89
-				height=20
-			}
-			display[0] {
-				label="Debug"
-				name="motorx_all.adl"
-				args="P=$(P3), M=$(M18)"
-			}
-			clr=0
-			bclr=18
-			label="-Debug"
-		}
-	}
-}
-composite {
-	object {
 		x=2
-		y=163
-		width=210
+		y=138
+		width=220
 		height=80
 	}
 	"composite name"=""
 	children {
 		polyline {
 			object {
-				x=24
-				y=229
-				width=23
+				x=25
+				y=204
+				width=24
 				height=0
 			}
 			"basic attribute" {
 				clr=53
 			}
 			points {
-				(47,229)
-				(24,229)
+				(49,204)
+				(25,204)
 			}
 		}
 		oval {
 			object {
-				x=28
-				y=195
-				width=15
+				x=29
+				y=170
+				width=16
 				height=15
 			}
 			"basic attribute" {
@@ -2969,9 +2141,9 @@ composite {
 		}
 		oval {
 			object {
-				x=28
-				y=210
-				width=15
+				x=29
+				y=185
+				width=16
 				height=15
 			}
 			"basic attribute" {
@@ -2984,39 +2156,39 @@ composite {
 		}
 		polyline {
 			object {
-				x=24
-				y=192
-				width=23
+				x=25
+				y=167
+				width=24
 				height=0
 			}
 			"basic attribute" {
 				clr=53
 			}
 			points {
-				(47,192)
-				(24,192)
+				(49,167)
+				(25,167)
 			}
 		}
 		polyline {
 			object {
-				x=86
-				y=229
-				width=55
+				x=90
+				y=204
+				width=58
 				height=0
 			}
 			"basic attribute" {
 				clr=53
 			}
 			points {
-				(141,229)
-				(86,229)
+				(148,204)
+				(90,204)
 			}
 		}
 		oval {
 			object {
-				x=126
-				y=195
-				width=15
+				x=132
+				y=170
+				width=16
 				height=15
 			}
 			"basic attribute" {
@@ -3029,9 +2201,9 @@ composite {
 		}
 		oval {
 			object {
-				x=126
-				y=210
-				width=15
+				x=132
+				y=185
+				width=16
 				height=15
 			}
 			"basic attribute" {
@@ -3044,9 +2216,9 @@ composite {
 		}
 		oval {
 			object {
-				x=106
-				y=195
-				width=15
+				x=111
+				y=170
+				width=16
 				height=15
 			}
 			"basic attribute" {
@@ -3059,9 +2231,9 @@ composite {
 		}
 		oval {
 			object {
-				x=106
-				y=210
-				width=15
+				x=111
+				y=185
+				width=16
 				height=15
 			}
 			"basic attribute" {
@@ -3074,9 +2246,9 @@ composite {
 		}
 		oval {
 			object {
-				x=86
-				y=195
-				width=15
+				x=90
+				y=170
+				width=16
 				height=15
 			}
 			"basic attribute" {
@@ -3089,9 +2261,9 @@ composite {
 		}
 		oval {
 			object {
-				x=86
-				y=210
-				width=15
+				x=90
+				y=185
+				width=16
 				height=15
 			}
 			"basic attribute" {
@@ -3105,8 +2277,8 @@ composite {
 		text {
 			object {
 				x=10
-				y=173
-				width=50
+				y=148
+				width=52
 				height=15
 			}
 			"basic attribute" {
@@ -3116,9 +2288,9 @@ composite {
 		}
 		text {
 			object {
-				x=76
-				y=174
-				width=30
+				x=80
+				y=149
+				width=31
 				height=15
 			}
 			"basic attribute" {
@@ -3128,24 +2300,24 @@ composite {
 		}
 		polyline {
 			object {
-				x=86
-				y=192
-				width=55
+				x=90
+				y=167
+				width=58
 				height=0
 			}
 			"basic attribute" {
 				clr=53
 			}
 			points {
-				(141,192)
-				(86,192)
+				(148,167)
+				(90,167)
 			}
 		}
 		"shell command" {
 			object {
-				x=154
-				y=196
-				width=50
+				x=161
+				y=171
+				width=52
 				height=25
 			}
 			command[0] {
@@ -3159,8 +2331,8 @@ composite {
 		rectangle {
 			object {
 				x=2
-				y=163
-				width=210
+				y=138
+				width=220
 				height=80
 			}
 			"basic attribute" {
@@ -3411,398 +2583,10 @@ composite {
 		}
 	}
 }
-"text update" {
-	object {
-		x=524
-		y=108
-		width=250
-		height=25
-	}
-	monitor {
-		chan="S:DesiredMode"
-		clr=14
-		bclr=2
-	}
-	align="horiz. centered"
-	limits {
-	}
-}
-"text update" {
-	object {
-		x=524
-		y=135
-		width=200
-		height=25
-	}
-	monitor {
-		chan="S:ActualMode"
-		clr=14
-		bclr=2
-	}
-	align="horiz. centered"
-	limits {
-	}
-}
-text {
-	object {
-		x=345
-		y=136
-		width=160
-		height=20
-	}
-	"basic attribute" {
-		clr=54
-	}
-	textix="Operating Mode :"
-	align="horiz. right"
-}
-text {
-	object {
-		x=345
-		y=111
-		width=160
-		height=20
-	}
-	"basic attribute" {
-		clr=54
-	}
-	textix="Machine Status : "
-}
 composite {
 	object {
-		x=337
-		y=52
-		width=430
-		height=25
-	}
-	"composite name"=""
-	children {
-		text {
-			object {
-				x=337
-				y=53
-				width=75
-				height=20
-			}
-			"basic attribute" {
-				clr=14
-			}
-			textix="Injection Status:"
-		}
-		text {
-			object {
-				x=527
-				y=52
-				width=240
-				height=25
-			}
-			"basic attribute" {
-				clr=63
-			}
-			"dynamic attribute" {
-				vis="calc"
-				calc="A=2"
-				chan="S-INJ:InjectionOperationM.VAL"
-			}
-			textix="Swapout in Progress"
-			align="horiz. centered"
-		}
-		text {
-			object {
-				x=527
-				y=52
-				width=240
-				height=25
-			}
-			"basic attribute" {
-				clr=54
-			}
-			"dynamic attribute" {
-				vis="calc"
-				calc="A=4"
-				chan="S-INJ:InjectionOperationM.VAL"
-			}
-			textix="Stored Beam"
-			align="horiz. centered"
-		}
-		text {
-			object {
-				x=527
-				y=52
-				width=240
-				height=25
-			}
-			"basic attribute" {
-				clr=20
-			}
-			"dynamic attribute" {
-				vis="calc"
-				calc="A=3 || A=0"
-				chan="S-INJ:InjectionOperationM.VAL"
-			}
-			textix="Waitng for Injection"
-			align="horiz. centered"
-		}
-	}
-}
-oval {
-	object {
-		x=773
-		y=56
-		width=44
-		height=15
-	}
-	"basic attribute" {
-		clr=20
-	}
-	"dynamic attribute" {
-		vis="if not zero"
-		chan="S-INJ:InjectionOccurredM"
-	}
-}
-text {
-	object {
-		x=614
-		y=82
-		width=100
-		height=20
-	}
-	"basic attribute" {
-		clr=14
-	}
-	textix="Swapout In:"
-}
-"text update" {
-	object {
-		x=727
-		y=80
-		width=40
-		height=25
-	}
-	monitor {
-		chan="S-INJ:InjectionPeriodCounterM"
-		clr=14
-		bclr=55
-	}
-	align="horiz. centered"
-	limits {
-	}
-}
-text {
-	object {
-		x=344
-		y=80
-		width=160
-		height=20
-	}
-	"basic attribute" {
-		clr=14
-	}
-	textix="Swapout Every :"
-	align="horiz. right"
-}
-text {
-	object {
-		x=561
-		y=85
-		width=40
-		height=15
-	}
-	"basic attribute" {
-		clr=14
-	}
-	textix="s"
-}
-"text update" {
-	object {
-		x=512
-		y=80
-		width=40
-		height=25
-	}
-	monitor {
-		chan="S-INJ:InjectionPeriodRequestC"
-		clr=14
-		bclr=55
-	}
-	align="horiz. centered"
-	limits {
-	}
-}
-text {
-	object {
-		x=772
-		y=85
-		width=40
-		height=15
-	}
-	"basic attribute" {
-		clr=14
-	}
-	textix="s"
-}
-rectangle {
-	object {
-		x=525
-		y=163
-		width=200
-		height=25
-	}
-	"basic attribute" {
-		clr=15
-	}
-	"dynamic attribute" {
-		vis="if not zero"
-		chan="RF-ACIS:FePermit:Sect1To35IdM"
-	}
-}
-rectangle {
-	object {
-		x=524
-		y=163
-		width=200
-		height=25
-	}
-	"basic attribute" {
-		clr=20
-	}
-	"dynamic attribute" {
-		vis="if zero"
-		chan="RF-ACIS:FePermit:Sect1To35IdM"
-	}
-}
-text {
-	object {
-		x=345
-		y=166
-		width=160
-		height=20
-	}
-	"basic attribute" {
-		clr=54
-	}
-	textix="Shutter Status :"
-	align="horiz. right"
-}
-text {
-	object {
-		x=546
-		y=165
-		width=150
-		height=20
-	}
-	"basic attribute" {
-		clr=14
-	}
-	"dynamic attribute" {
-		vis="if not zero"
-		chan="RF-ACIS:FePermit:Sect1To35IdM.RVAL"
-	}
-	textix="Shutters Enabled"
-	align="horiz. centered"
-}
-text {
-	object {
-		x=539
-		y=164
-		width=170
-		height=20
-	}
-	"basic attribute" {
-		clr=14
-	}
-	"dynamic attribute" {
-		vis="if zero"
-		chan="RF-ACIS:FePermit:Sect1To35IdM"
-	}
-	textix="Shutters Disabled"
-	align="horiz. centered"
-}
-text {
-	object {
-		x=340
-		y=20
-		width=75
-		height=20
-	}
-	"basic attribute" {
-		clr=14
-	}
-	textix="Current:"
-}
-"text update" {
-	object {
-		x=422
-		y=18
-		width=120
-		height=25
-	}
-	monitor {
-		chan="S-DCCT:CurrentM"
-		clr=14
-		bclr=2
-	}
-	align="horiz. centered"
-	limits {
-	}
-}
-text {
-	object {
-		x=549
-		y=23
-		width=20
-		height=15
-	}
-	"basic attribute" {
-		clr=14
-	}
-	textix="ma"
-}
-text {
-	object {
-		x=579
-		y=19
-		width=75
-		height=20
-	}
-	"basic attribute" {
-		clr=14
-	}
-	textix="Lifetime:"
-}
-"text update" {
-	object {
-		x=677
-		y=16
-		width=74
-		height=25
-	}
-	monitor {
-		chan="S-DCCT:LifetimeM"
-		clr=14
-		bclr=2
-	}
-	align="horiz. centered"
-	format="compact"
-	limits {
-	}
-}
-text {
-	object {
-		x=757
-		y=24
-		width=60
-		height=15
-	}
-	"basic attribute" {
-		clr=14
-	}
-	textix="Minutes"
-}
-composite {
-	object {
-		x=630
-		y=445
+		x=679
+		y=459
 		width=435
 		height=235
 	}
@@ -3810,8 +2594,8 @@ composite {
 	children {
 		"related display" {
 			object {
-				x=1007
-				y=454
+				x=1056
+				y=468
 				width=50
 				height=20
 			}
@@ -3826,8 +2610,8 @@ composite {
 		}
 		rectangle {
 			object {
-				x=630
-				y=445
+				x=679
+				y=459
 				width=435
 				height=235
 			}
@@ -3839,8 +2623,8 @@ composite {
 		}
 		rectangle {
 			object {
-				x=641
-				y=454
+				x=690
+				y=468
 				width=415
 				height=20
 			}
@@ -3850,8 +2634,8 @@ composite {
 		}
 		text {
 			object {
-				x=707
-				y=478
+				x=756
+				y=492
 				width=90
 				height=20
 			}
@@ -3863,8 +2647,8 @@ composite {
 		}
 		text {
 			object {
-				x=687
-				y=503
+				x=736
+				y=517
 				width=110
 				height=20
 			}
@@ -3876,8 +2660,8 @@ composite {
 		}
 		text {
 			object {
-				x=687
-				y=528
+				x=736
+				y=542
 				width=110
 				height=20
 			}
@@ -3889,8 +2673,8 @@ composite {
 		}
 		text {
 			object {
-				x=687
-				y=553
+				x=736
+				y=567
 				width=110
 				height=20
 			}
@@ -3902,8 +2686,8 @@ composite {
 		}
 		text {
 			object {
-				x=657
-				y=578
+				x=706
+				y=592
 				width=140
 				height=20
 			}
@@ -3915,8 +2699,8 @@ composite {
 		}
 		text {
 			object {
-				x=647
-				y=603
+				x=696
+				y=617
 				width=150
 				height=20
 			}
@@ -3928,8 +2712,8 @@ composite {
 		}
 		text {
 			object {
-				x=697
-				y=628
+				x=746
+				y=642
 				width=100
 				height=20
 			}
@@ -3941,8 +2725,8 @@ composite {
 		}
 		text {
 			object {
-				x=697
-				y=653
+				x=746
+				y=667
 				width=100
 				height=20
 			}
@@ -3954,8 +2738,8 @@ composite {
 		}
 		"text entry" {
 			object {
-				x=802
-				y=478
+				x=851
+				y=492
 				width=255
 				height=20
 			}
@@ -3970,8 +2754,8 @@ composite {
 		}
 		"text entry" {
 			object {
-				x=802
-				y=503
+				x=851
+				y=517
 				width=255
 				height=20
 			}
@@ -3986,8 +2770,8 @@ composite {
 		}
 		"text entry" {
 			object {
-				x=802
-				y=528
+				x=851
+				y=542
 				width=255
 				height=20
 			}
@@ -4002,8 +2786,8 @@ composite {
 		}
 		"text entry" {
 			object {
-				x=802
-				y=553
+				x=851
+				y=567
 				width=255
 				height=20
 			}
@@ -4018,8 +2802,8 @@ composite {
 		}
 		"text entry" {
 			object {
-				x=802
-				y=578
+				x=851
+				y=592
 				width=255
 				height=20
 			}
@@ -4034,8 +2818,8 @@ composite {
 		}
 		"text entry" {
 			object {
-				x=802
-				y=603
+				x=851
+				y=617
 				width=255
 				height=20
 			}
@@ -4050,8 +2834,8 @@ composite {
 		}
 		"text entry" {
 			object {
-				x=802
-				y=628
+				x=851
+				y=642
 				width=255
 				height=20
 			}
@@ -4066,8 +2850,8 @@ composite {
 		}
 		"text entry" {
 			object {
-				x=802
-				y=653
+				x=851
+				y=667
 				width=255
 				height=20
 			}
@@ -4082,8 +2866,8 @@ composite {
 		}
 		text {
 			object {
-				x=763
-				y=453
+				x=812
+				y=467
 				width=150
 				height=20
 			}
@@ -4095,8 +2879,8 @@ composite {
 		}
 		text {
 			object {
-				x=644
-				y=456
+				x=693
+				y=470
 				width=125
 				height=15
 			}
@@ -4107,8 +2891,8 @@ composite {
 		}
 		"shell command" {
 			object {
-				x=935
-				y=454
+				x=984
+				y=468
 				width=70
 				height=20
 			}
@@ -4194,7 +2978,7 @@ rectangle {
 	"dynamic attribute" {
 		vis="calc"
 		calc="A<45"
-		chan="$(AD0)$(AD0_CAM)SensorTemperature_RBV"
+		chan="$(AD0)$(AD0_CAM)TemperatureActual"
 	}
 }
 rectangle {
@@ -4210,7 +2994,7 @@ rectangle {
 	"dynamic attribute" {
 		vis="calc"
 		calc="A>=45"
-		chan="$(AD0)$(AD0_CAM)SensorTemperature_RBV"
+		chan="$(AD0)$(AD0_CAM)TemperatureActual"
 	}
 }
 text {
@@ -4387,8 +3171,8 @@ text {
 	}
 	display[0] {
 		label="ORCA C16240"
-		name="19bm_ORCA.adl"
-		args="P=ORCA:, R=cam1:"
+		name="ADHamamatsuDCAM.adl"
+		args="P=19bmOrca:, R=cam1:"
 	}
 	clr=14
 	bclr=31
@@ -4410,8 +3194,8 @@ rectangle {
 	object {
 		x=5
 		y=267
-		width=400
-		height=175
+		width=640
+		height=206
 	}
 	"basic attribute" {
 		clr=14
@@ -4427,7 +3211,7 @@ rectangle {
 		height=18
 	}
 	monitor {
-		chan="$(AD0)$(AD0_CAM)SensorTemperature_RBV"
+		chan="$(AD0)$(AD0_CAM)TemperatureActual"
 		clr=54
 		bclr=4
 	}
@@ -4451,8 +3235,808 @@ rectangle {
 }
 composite {
 	object {
+		x=408
+		y=272
+		width=116
+		height=196
+	}
+	"composite name"=""
+	children {
+		"text update" {
+			object {
+				x=408
+				y=272
+				width=116
+				height=20
+			}
+			monitor {
+				chan="$(P1)$(M31).DESC"
+				clr=54
+				bclr=0
+			}
+			align="horiz. centered"
+			limits {
+			}
+		}
+		rectangle {
+			object {
+				x=414
+				y=338
+				width=104
+				height=31
+			}
+			"basic attribute" {
+				clr=60
+				width=2
+			}
+			"dynamic attribute" {
+				vis="if zero"
+				chan="$(P1)$(M31).DMOV"
+			}
+		}
+		rectangle {
+			object {
+				x=414
+				y=338
+				width=104
+				height=31
+			}
+			"basic attribute" {
+				clr=30
+				width=2
+			}
+			"dynamic attribute" {
+				vis="if not zero"
+				chan="$(P1)$(M31).LVIO"
+			}
+		}
+		rectangle {
+			object {
+				x=414
+				y=338
+				width=104
+				height=31
+			}
+			"basic attribute" {
+				clr=14
+				width=2
+			}
+			"dynamic attribute" {
+				vis="if not zero"
+				chan="$(P1)$(M31)_able.VAL"
+			}
+		}
+		rectangle {
+			object {
+				x=408
+				y=369
+				width=116
+				height=40
+			}
+			"basic attribute" {
+				clr=14
+				width=3
+			}
+		}
+		text {
+			object {
+				x=436
+				y=393
+				width=60
+				height=15
+			}
+			"basic attribute" {
+				clr=60
+				fill="outline"
+			}
+			"dynamic attribute" {
+				vis="if zero"
+				chan="$(P1)$(M31).DMOV"
+			}
+			textix="Moving"
+			align="horiz. centered"
+		}
+		text {
+			object {
+				x=436
+				y=399
+				width=60
+				height=10
+			}
+			"basic attribute" {
+				clr=30
+				fill="outline"
+			}
+			"dynamic attribute" {
+				vis="if not zero"
+				chan="$(P1)$(M31).SET"
+			}
+			textix="Calibrate"
+			align="horiz. centered"
+		}
+		"message button" {
+			object {
+				x=421
+				y=448
+				width=43
+				height=20
+			}
+			control {
+				chan="$(P1)$(M31).STOP"
+				clr=31
+				bclr=20
+			}
+			label="STOP"
+			press_msg="1"
+		}
+		"message button" {
+			object {
+				x=410
+				y=371
+				width=25
+				height=36
+			}
+			control {
+				chan="$(P1)$(M31).TWR"
+				clr=14
+				bclr=51
+			}
+			label="<"
+			press_msg="1"
+		}
+		"text entry" {
+			object {
+				x=436
+				y=371
+				width=60
+				height=20
+			}
+			control {
+				chan="$(P1)$(M31).TWV"
+				clr=14
+				bclr=51
+			}
+			limits {
+			}
+		}
+		"message button" {
+			object {
+				x=497
+				y=371
+				width=25
+				height=36
+			}
+			control {
+				chan="$(P1)$(M31).TWF"
+				clr=14
+				bclr=51
+			}
+			label=">"
+			press_msg="1"
+		}
+		"text entry" {
+			object {
+				x=417
+				y=341
+				width=98
+				height=25
+			}
+			control {
+				chan="$(P1)$(M31).VAL"
+				clr=14
+				bclr=51
+			}
+			limits {
+			}
+		}
+		rectangle {
+			object {
+				x=408
+				y=317
+				width=6
+				height=50
+			}
+			"basic attribute" {
+				clr=20
+			}
+			"dynamic attribute" {
+				vis="if not zero"
+				chan="$(P1)$(M31).LLS"
+			}
+		}
+		rectangle {
+			object {
+				x=518
+				y=317
+				width=6
+				height=50
+			}
+			"basic attribute" {
+				clr=20
+			}
+			"dynamic attribute" {
+				vis="if not zero"
+				chan="$(P1)$(M31).HLS"
+			}
+		}
+		"text update" {
+			object {
+				x=408
+				y=304
+				width=116
+				height=12
+			}
+			monitor {
+				chan="$(P1)$(M31).EGU"
+				clr=54
+				bclr=3
+			}
+			align="horiz. centered"
+			limits {
+			}
+		}
+		rectangle {
+			object {
+				x=408
+				y=292
+				width=116
+				height=12
+			}
+			"basic attribute" {
+				clr=54
+				width=2
+			}
+		}
+		text {
+			object {
+				x=408
+				y=293
+				width=116
+				height=10
+			}
+			"basic attribute" {
+				clr=0
+				fill="outline"
+			}
+			textix="($(P1)$(M31))"
+			align="horiz. centered"
+		}
+		rectangle {
+			object {
+				x=415
+				y=313
+				width=102
+				height=26
+			}
+			"basic attribute" {
+				clr=14
+				fill="outline"
+				width=2
+			}
+			"dynamic attribute" {
+				vis="if not zero"
+				chan="$(P1)$(M31).SET"
+			}
+		}
+		rectangle {
+			object {
+				x=417
+				y=315
+				width=98
+				height=21
+			}
+			"basic attribute" {
+				clr=30
+				fill="outline"
+				width=2
+			}
+			"dynamic attribute" {
+				vis="if not zero"
+				chan="$(P1)$(M31).SET"
+			}
+		}
+		"text update" {
+			object {
+				x=419
+				y=317
+				width=94
+				height=17
+			}
+			monitor {
+				chan="$(P1)$(M31).RBV"
+				clr=54
+				bclr=3
+			}
+			align="horiz. centered"
+			limits {
+			}
+		}
+		text {
+			object {
+				x=436
+				y=391
+				width=60
+				height=10
+			}
+			"basic attribute" {
+				clr=30
+				fill="outline"
+			}
+			"dynamic attribute" {
+				vis="if not zero"
+				chan="$(P1)$(M31).LVIO"
+			}
+			textix="Soft limit"
+			align="horiz. centered"
+		}
+		rectangle {
+			object {
+				x=414
+				y=338
+				width=104
+				height=31
+			}
+			"basic attribute" {
+				clr=20
+				style="dash"
+				fill="outline"
+				width=2
+			}
+			"dynamic attribute" {
+				vis="if not zero"
+				chan="$(P1)$(M31)_able.VAL"
+			}
+		}
+		"choice button" {
+			object {
+				x=422
+				y=409
+				width=89
+				height=20
+			}
+			control {
+				chan="$(P1)$(M31).SET"
+				clr=14
+				bclr=51
+			}
+			stacking="column"
+		}
+		"choice button" {
+			object {
+				x=422
+				y=429
+				width=89
+				height=20
+			}
+			control {
+				chan="$(P1)$(M31)_able.VAL"
+				clr=14
+				bclr=51
+			}
+			stacking="column"
+		}
+		"related display" {
+			object {
+				x=466
+				y=448
+				width=44
+				height=20
+			}
+			display[0] {
+				label="Debug"
+				name="motorx_all.adl"
+				args="P=$(P1), M=$(M31)"
+			}
+			clr=0
+			bclr=18
+			label="-Debug"
+		}
+	}
+}
+composite {
+	object {
+		x=528
+		y=272
+		width=116
+		height=196
+	}
+	"composite name"=""
+	children {
+		"text update" {
+			object {
+				x=528
+				y=272
+				width=116
+				height=20
+			}
+			monitor {
+				chan="$(P1)$(M32).DESC"
+				clr=54
+				bclr=0
+			}
+			align="horiz. centered"
+			limits {
+			}
+		}
+		rectangle {
+			object {
+				x=534
+				y=338
+				width=104
+				height=31
+			}
+			"basic attribute" {
+				clr=60
+				width=2
+			}
+			"dynamic attribute" {
+				vis="if zero"
+				chan="$(P1)$(M32).DMOV"
+			}
+		}
+		rectangle {
+			object {
+				x=534
+				y=338
+				width=104
+				height=31
+			}
+			"basic attribute" {
+				clr=30
+				width=2
+			}
+			"dynamic attribute" {
+				vis="if not zero"
+				chan="$(P1)$(M32).LVIO"
+			}
+		}
+		rectangle {
+			object {
+				x=534
+				y=338
+				width=104
+				height=31
+			}
+			"basic attribute" {
+				clr=14
+				width=2
+			}
+			"dynamic attribute" {
+				vis="if not zero"
+				chan="$(P1)$(M32)_able.VAL"
+			}
+		}
+		rectangle {
+			object {
+				x=528
+				y=369
+				width=116
+				height=40
+			}
+			"basic attribute" {
+				clr=14
+				width=3
+			}
+		}
+		text {
+			object {
+				x=556
+				y=393
+				width=60
+				height=15
+			}
+			"basic attribute" {
+				clr=60
+				fill="outline"
+			}
+			"dynamic attribute" {
+				vis="if zero"
+				chan="$(P1)$(M32).DMOV"
+			}
+			textix="Moving"
+			align="horiz. centered"
+		}
+		text {
+			object {
+				x=556
+				y=399
+				width=60
+				height=10
+			}
+			"basic attribute" {
+				clr=30
+				fill="outline"
+			}
+			"dynamic attribute" {
+				vis="if not zero"
+				chan="$(P1)$(M32).SET"
+			}
+			textix="Calibrate"
+			align="horiz. centered"
+		}
+		"message button" {
+			object {
+				x=541
+				y=448
+				width=43
+				height=20
+			}
+			control {
+				chan="$(P1)$(M32).STOP"
+				clr=31
+				bclr=20
+			}
+			label="STOP"
+			press_msg="1"
+		}
+		"message button" {
+			object {
+				x=530
+				y=371
+				width=25
+				height=36
+			}
+			control {
+				chan="$(P1)$(M32).TWR"
+				clr=14
+				bclr=51
+			}
+			label="<"
+			press_msg="1"
+		}
+		"text entry" {
+			object {
+				x=556
+				y=371
+				width=60
+				height=20
+			}
+			control {
+				chan="$(P1)$(M32).TWV"
+				clr=14
+				bclr=51
+			}
+			limits {
+			}
+		}
+		"message button" {
+			object {
+				x=617
+				y=371
+				width=25
+				height=36
+			}
+			control {
+				chan="$(P1)$(M32).TWF"
+				clr=14
+				bclr=51
+			}
+			label=">"
+			press_msg="1"
+		}
+		"text entry" {
+			object {
+				x=537
+				y=341
+				width=98
+				height=25
+			}
+			control {
+				chan="$(P1)$(M32).VAL"
+				clr=14
+				bclr=51
+			}
+			limits {
+			}
+		}
+		rectangle {
+			object {
+				x=528
+				y=317
+				width=6
+				height=50
+			}
+			"basic attribute" {
+				clr=20
+			}
+			"dynamic attribute" {
+				vis="if not zero"
+				chan="$(P1)$(M32).LLS"
+			}
+		}
+		rectangle {
+			object {
+				x=638
+				y=317
+				width=6
+				height=50
+			}
+			"basic attribute" {
+				clr=20
+			}
+			"dynamic attribute" {
+				vis="if not zero"
+				chan="$(P1)$(M32).HLS"
+			}
+		}
+		"text update" {
+			object {
+				x=528
+				y=304
+				width=116
+				height=12
+			}
+			monitor {
+				chan="$(P1)$(M32).EGU"
+				clr=54
+				bclr=3
+			}
+			align="horiz. centered"
+			limits {
+			}
+		}
+		rectangle {
+			object {
+				x=528
+				y=292
+				width=116
+				height=12
+			}
+			"basic attribute" {
+				clr=54
+				width=2
+			}
+		}
+		text {
+			object {
+				x=528
+				y=293
+				width=116
+				height=10
+			}
+			"basic attribute" {
+				clr=0
+				fill="outline"
+			}
+			textix="($(P1)$(M32))"
+			align="horiz. centered"
+		}
+		rectangle {
+			object {
+				x=535
+				y=313
+				width=102
+				height=26
+			}
+			"basic attribute" {
+				clr=14
+				fill="outline"
+				width=2
+			}
+			"dynamic attribute" {
+				vis="if not zero"
+				chan="$(P1)$(M32).SET"
+			}
+		}
+		rectangle {
+			object {
+				x=537
+				y=315
+				width=98
+				height=21
+			}
+			"basic attribute" {
+				clr=30
+				fill="outline"
+				width=2
+			}
+			"dynamic attribute" {
+				vis="if not zero"
+				chan="$(P1)$(M32).SET"
+			}
+		}
+		"text update" {
+			object {
+				x=539
+				y=317
+				width=94
+				height=17
+			}
+			monitor {
+				chan="$(P1)$(M32).RBV"
+				clr=54
+				bclr=3
+			}
+			align="horiz. centered"
+			limits {
+			}
+		}
+		text {
+			object {
+				x=556
+				y=391
+				width=60
+				height=10
+			}
+			"basic attribute" {
+				clr=30
+				fill="outline"
+			}
+			"dynamic attribute" {
+				vis="if not zero"
+				chan="$(P1)$(M32).LVIO"
+			}
+			textix="Soft limit"
+			align="horiz. centered"
+		}
+		rectangle {
+			object {
+				x=534
+				y=338
+				width=104
+				height=31
+			}
+			"basic attribute" {
+				clr=20
+				style="dash"
+				fill="outline"
+				width=2
+			}
+			"dynamic attribute" {
+				vis="if not zero"
+				chan="$(P1)$(M32)_able.VAL"
+			}
+		}
+		"choice button" {
+			object {
+				x=542
+				y=409
+				width=89
+				height=20
+			}
+			control {
+				chan="$(P1)$(M32).SET"
+				clr=14
+				bclr=51
+			}
+			stacking="column"
+		}
+		"choice button" {
+			object {
+				x=542
+				y=429
+				width=89
+				height=20
+			}
+			control {
+				chan="$(P1)$(M32)_able.VAL"
+				clr=14
+				bclr=51
+			}
+			stacking="column"
+		}
+		"related display" {
+			object {
+				x=586
+				y=448
+				width=44
+				height=20
+			}
+			display[0] {
+				label="Debug"
+				name="motorx_all.adl"
+				args="P=$(P1), M=$(M32)"
+			}
+			clr=0
+			bclr=18
+			label="-Debug"
+		}
+	}
+}
+composite {
+	object {
 		x=248
-		y=696
+		y=709
 		width=116
 		height=216
 	}
@@ -4461,7 +4045,7 @@ composite {
 		"text update" {
 			object {
 				x=248
-				y=696
+				y=709
 				width=116
 				height=20
 			}
@@ -4477,7 +4061,7 @@ composite {
 		rectangle {
 			object {
 				x=254
-				y=762
+				y=775
 				width=104
 				height=31
 			}
@@ -4493,7 +4077,7 @@ composite {
 		rectangle {
 			object {
 				x=254
-				y=762
+				y=775
 				width=104
 				height=31
 			}
@@ -4509,7 +4093,7 @@ composite {
 		rectangle {
 			object {
 				x=254
-				y=762
+				y=775
 				width=104
 				height=31
 			}
@@ -4525,7 +4109,7 @@ composite {
 		rectangle {
 			object {
 				x=248
-				y=793
+				y=806
 				width=116
 				height=40
 			}
@@ -4537,7 +4121,7 @@ composite {
 		text {
 			object {
 				x=276
-				y=817
+				y=830
 				width=60
 				height=15
 			}
@@ -4555,7 +4139,7 @@ composite {
 		text {
 			object {
 				x=276
-				y=823
+				y=836
 				width=60
 				height=10
 			}
@@ -4573,7 +4157,7 @@ composite {
 		"message button" {
 			object {
 				x=262
-				y=872
+				y=885
 				width=89
 				height=20
 			}
@@ -4588,7 +4172,7 @@ composite {
 		"message button" {
 			object {
 				x=250
-				y=795
+				y=808
 				width=25
 				height=36
 			}
@@ -4603,7 +4187,7 @@ composite {
 		"text entry" {
 			object {
 				x=276
-				y=795
+				y=808
 				width=60
 				height=20
 			}
@@ -4618,7 +4202,7 @@ composite {
 		"message button" {
 			object {
 				x=337
-				y=795
+				y=808
 				width=25
 				height=36
 			}
@@ -4633,7 +4217,7 @@ composite {
 		"text entry" {
 			object {
 				x=257
-				y=765
+				y=778
 				width=98
 				height=25
 			}
@@ -4648,7 +4232,7 @@ composite {
 		rectangle {
 			object {
 				x=248
-				y=741
+				y=754
 				width=6
 				height=50
 			}
@@ -4663,7 +4247,7 @@ composite {
 		rectangle {
 			object {
 				x=358
-				y=741
+				y=754
 				width=6
 				height=50
 			}
@@ -4678,7 +4262,7 @@ composite {
 		"text update" {
 			object {
 				x=248
-				y=728
+				y=741
 				width=116
 				height=12
 			}
@@ -4694,7 +4278,7 @@ composite {
 		rectangle {
 			object {
 				x=248
-				y=716
+				y=729
 				width=116
 				height=12
 			}
@@ -4706,7 +4290,7 @@ composite {
 		text {
 			object {
 				x=248
-				y=717
+				y=730
 				width=116
 				height=10
 			}
@@ -4720,7 +4304,7 @@ composite {
 		rectangle {
 			object {
 				x=255
-				y=737
+				y=750
 				width=102
 				height=26
 			}
@@ -4737,7 +4321,7 @@ composite {
 		rectangle {
 			object {
 				x=257
-				y=739
+				y=752
 				width=98
 				height=21
 			}
@@ -4754,7 +4338,7 @@ composite {
 		"text update" {
 			object {
 				x=259
-				y=741
+				y=754
 				width=94
 				height=17
 			}
@@ -4770,7 +4354,7 @@ composite {
 		text {
 			object {
 				x=276
-				y=815
+				y=828
 				width=60
 				height=10
 			}
@@ -4788,7 +4372,7 @@ composite {
 		rectangle {
 			object {
 				x=254
-				y=762
+				y=775
 				width=104
 				height=31
 			}
@@ -4806,7 +4390,7 @@ composite {
 		"choice button" {
 			object {
 				x=262
-				y=833
+				y=846
 				width=89
 				height=20
 			}
@@ -4820,7 +4404,7 @@ composite {
 		"choice button" {
 			object {
 				x=262
-				y=853
+				y=866
 				width=89
 				height=20
 			}
@@ -4834,7 +4418,7 @@ composite {
 		"related display" {
 			object {
 				x=262
-				y=892
+				y=905
 				width=89
 				height=20
 			}
@@ -4849,2666 +4433,12 @@ composite {
 		}
 	}
 }
-composite {
+rectangle {
 	object {
 		x=1
-		y=446
-		width=625
-		height=235
-	}
-	"composite name"=""
-	children {
-		composite {
-			object {
-				x=134
-				y=456
-				width=356
-				height=216
-			}
-			"composite name"=""
-			children {
-				composite {
-					object {
-						x=134
-						y=456
-						width=116
-						height=216
-					}
-					"composite name"=""
-					children {
-						"text update" {
-							object {
-								x=134
-								y=456
-								width=116
-								height=20
-							}
-							monitor {
-								chan="$(P1)$(M32).DESC"
-								clr=54
-								bclr=0
-							}
-							align="horiz. centered"
-							limits {
-							}
-						}
-						rectangle {
-							object {
-								x=140
-								y=522
-								width=104
-								height=31
-							}
-							"basic attribute" {
-								clr=60
-								width=2
-							}
-							"dynamic attribute" {
-								vis="if zero"
-								chan="$(P1)$(M32).DMOV"
-							}
-						}
-						rectangle {
-							object {
-								x=140
-								y=522
-								width=104
-								height=31
-							}
-							"basic attribute" {
-								clr=30
-								width=2
-							}
-							"dynamic attribute" {
-								vis="if not zero"
-								chan="$(P1)$(M32).LVIO"
-							}
-						}
-						rectangle {
-							object {
-								x=140
-								y=522
-								width=104
-								height=31
-							}
-							"basic attribute" {
-								clr=14
-								width=2
-							}
-							"dynamic attribute" {
-								vis="if not zero"
-								chan="$(P1)$(M32)_able.VAL"
-							}
-						}
-						rectangle {
-							object {
-								x=134
-								y=553
-								width=116
-								height=40
-							}
-							"basic attribute" {
-								clr=14
-								width=3
-							}
-						}
-						text {
-							object {
-								x=162
-								y=577
-								width=60
-								height=15
-							}
-							"basic attribute" {
-								clr=60
-								fill="outline"
-							}
-							"dynamic attribute" {
-								vis="if zero"
-								chan="$(P1)$(M32).DMOV"
-							}
-							textix="Moving"
-							align="horiz. centered"
-						}
-						text {
-							object {
-								x=162
-								y=583
-								width=60
-								height=10
-							}
-							"basic attribute" {
-								clr=30
-								fill="outline"
-							}
-							"dynamic attribute" {
-								vis="if not zero"
-								chan="$(P1)$(M32).SET"
-							}
-							textix="Calibrate"
-							align="horiz. centered"
-						}
-						"message button" {
-							object {
-								x=147
-								y=632
-								width=89
-								height=20
-							}
-							control {
-								chan="$(P1)$(M32).STOP"
-								clr=31
-								bclr=20
-							}
-							label="STOP"
-							press_msg="1"
-						}
-						"message button" {
-							object {
-								x=136
-								y=555
-								width=25
-								height=36
-							}
-							control {
-								chan="$(P1)$(M32).TWR"
-								clr=14
-								bclr=51
-							}
-							label="<"
-							press_msg="1"
-						}
-						"text entry" {
-							object {
-								x=162
-								y=555
-								width=60
-								height=20
-							}
-							control {
-								chan="$(P1)$(M32).TWV"
-								clr=14
-								bclr=51
-							}
-							limits {
-							}
-						}
-						"message button" {
-							object {
-								x=223
-								y=555
-								width=25
-								height=36
-							}
-							control {
-								chan="$(P1)$(M32).TWF"
-								clr=14
-								bclr=51
-							}
-							label=">"
-							press_msg="1"
-						}
-						"text entry" {
-							object {
-								x=143
-								y=525
-								width=98
-								height=25
-							}
-							control {
-								chan="$(P1)$(M32).VAL"
-								clr=14
-								bclr=51
-							}
-							limits {
-							}
-						}
-						rectangle {
-							object {
-								x=134
-								y=501
-								width=6
-								height=50
-							}
-							"basic attribute" {
-								clr=20
-							}
-							"dynamic attribute" {
-								vis="if not zero"
-								chan="$(P1)$(M32).LLS"
-							}
-						}
-						rectangle {
-							object {
-								x=244
-								y=501
-								width=6
-								height=50
-							}
-							"basic attribute" {
-								clr=20
-							}
-							"dynamic attribute" {
-								vis="if not zero"
-								chan="$(P1)$(M32).HLS"
-							}
-						}
-						"text update" {
-							object {
-								x=134
-								y=488
-								width=116
-								height=12
-							}
-							monitor {
-								chan="$(P1)$(M32).EGU"
-								clr=54
-								bclr=3
-							}
-							align="horiz. centered"
-							limits {
-							}
-						}
-						rectangle {
-							object {
-								x=134
-								y=476
-								width=116
-								height=12
-							}
-							"basic attribute" {
-								clr=54
-								width=2
-							}
-						}
-						text {
-							object {
-								x=134
-								y=477
-								width=116
-								height=10
-							}
-							"basic attribute" {
-								clr=0
-								fill="outline"
-							}
-							textix="($(P1)$(M32))"
-							align="horiz. centered"
-						}
-						rectangle {
-							object {
-								x=141
-								y=497
-								width=102
-								height=26
-							}
-							"basic attribute" {
-								clr=14
-								fill="outline"
-								width=2
-							}
-							"dynamic attribute" {
-								vis="if not zero"
-								chan="$(P1)$(M32).SET"
-							}
-						}
-						rectangle {
-							object {
-								x=143
-								y=499
-								width=98
-								height=21
-							}
-							"basic attribute" {
-								clr=30
-								fill="outline"
-								width=2
-							}
-							"dynamic attribute" {
-								vis="if not zero"
-								chan="$(P1)$(M32).SET"
-							}
-						}
-						"text update" {
-							object {
-								x=145
-								y=501
-								width=94
-								height=17
-							}
-							monitor {
-								chan="$(P1)$(M32).RBV"
-								clr=54
-								bclr=3
-							}
-							align="horiz. centered"
-							limits {
-							}
-						}
-						text {
-							object {
-								x=162
-								y=575
-								width=60
-								height=10
-							}
-							"basic attribute" {
-								clr=30
-								fill="outline"
-							}
-							"dynamic attribute" {
-								vis="if not zero"
-								chan="$(P1)$(M32).LVIO"
-							}
-							textix="Soft limit"
-							align="horiz. centered"
-						}
-						rectangle {
-							object {
-								x=140
-								y=522
-								width=104
-								height=31
-							}
-							"basic attribute" {
-								clr=20
-								style="dash"
-								fill="outline"
-								width=2
-							}
-							"dynamic attribute" {
-								vis="if not zero"
-								chan="$(P1)$(M32)_able.VAL"
-							}
-						}
-						"choice button" {
-							object {
-								x=148
-								y=593
-								width=89
-								height=20
-							}
-							control {
-								chan="$(P1)$(M32).SET"
-								clr=14
-								bclr=51
-							}
-							stacking="column"
-						}
-						"choice button" {
-							object {
-								x=148
-								y=613
-								width=89
-								height=20
-							}
-							control {
-								chan="$(P1)$(M32)_able.VAL"
-								clr=14
-								bclr=51
-							}
-							stacking="column"
-						}
-						"related display" {
-							object {
-								x=147
-								y=652
-								width=89
-								height=20
-							}
-							display[0] {
-								label="Debug"
-								name="motorx_all.adl"
-								args="P=$(P1), M=$(M32)"
-							}
-							clr=0
-							bclr=18
-							label="-Debug"
-						}
-					}
-				}
-				composite {
-					object {
-						x=254
-						y=456
-						width=236
-						height=216
-					}
-					"composite name"=""
-					children {
-						composite {
-							object {
-								x=254
-								y=456
-								width=116
-								height=216
-							}
-							"composite name"=""
-							children {
-								"text update" {
-									object {
-										x=254
-										y=456
-										width=116
-										height=20
-									}
-									monitor {
-										chan="$(P1)$(M33).DESC"
-										clr=54
-										bclr=0
-									}
-									align="horiz. centered"
-									limits {
-									}
-								}
-								rectangle {
-									object {
-										x=260
-										y=522
-										width=104
-										height=31
-									}
-									"basic attribute" {
-										clr=60
-										width=2
-									}
-									"dynamic attribute" {
-										vis="if zero"
-										chan="$(P1)$(M33).DMOV"
-									}
-								}
-								rectangle {
-									object {
-										x=260
-										y=522
-										width=104
-										height=31
-									}
-									"basic attribute" {
-										clr=30
-										width=2
-									}
-									"dynamic attribute" {
-										vis="if not zero"
-										chan="$(P1)$(M33).LVIO"
-									}
-								}
-								rectangle {
-									object {
-										x=260
-										y=522
-										width=104
-										height=31
-									}
-									"basic attribute" {
-										clr=14
-										width=2
-									}
-									"dynamic attribute" {
-										vis="if not zero"
-										chan="$(P1)$(M33)_able.VAL"
-									}
-								}
-								rectangle {
-									object {
-										x=254
-										y=553
-										width=116
-										height=40
-									}
-									"basic attribute" {
-										clr=14
-										width=3
-									}
-								}
-								text {
-									object {
-										x=282
-										y=577
-										width=60
-										height=15
-									}
-									"basic attribute" {
-										clr=60
-										fill="outline"
-									}
-									"dynamic attribute" {
-										vis="if zero"
-										chan="$(P1)$(M33).DMOV"
-									}
-									textix="Moving"
-									align="horiz. centered"
-								}
-								text {
-									object {
-										x=282
-										y=583
-										width=60
-										height=10
-									}
-									"basic attribute" {
-										clr=30
-										fill="outline"
-									}
-									"dynamic attribute" {
-										vis="if not zero"
-										chan="$(P1)$(M33).SET"
-									}
-									textix="Calibrate"
-									align="horiz. centered"
-								}
-								"message button" {
-									object {
-										x=267
-										y=632
-										width=89
-										height=20
-									}
-									control {
-										chan="$(P1)$(M33).STOP"
-										clr=31
-										bclr=20
-									}
-									label="STOP"
-									press_msg="1"
-								}
-								"message button" {
-									object {
-										x=256
-										y=555
-										width=25
-										height=36
-									}
-									control {
-										chan="$(P1)$(M33).TWR"
-										clr=14
-										bclr=51
-									}
-									label="<"
-									press_msg="1"
-								}
-								"text entry" {
-									object {
-										x=282
-										y=555
-										width=60
-										height=20
-									}
-									control {
-										chan="$(P1)$(M33).TWV"
-										clr=14
-										bclr=51
-									}
-									limits {
-									}
-								}
-								"message button" {
-									object {
-										x=343
-										y=555
-										width=25
-										height=36
-									}
-									control {
-										chan="$(P1)$(M33).TWF"
-										clr=14
-										bclr=51
-									}
-									label=">"
-									press_msg="1"
-								}
-								"text entry" {
-									object {
-										x=263
-										y=525
-										width=98
-										height=25
-									}
-									control {
-										chan="$(P1)$(M33).VAL"
-										clr=14
-										bclr=51
-									}
-									limits {
-									}
-								}
-								rectangle {
-									object {
-										x=254
-										y=501
-										width=6
-										height=50
-									}
-									"basic attribute" {
-										clr=20
-									}
-									"dynamic attribute" {
-										vis="if not zero"
-										chan="$(P1)$(M33).LLS"
-									}
-								}
-								rectangle {
-									object {
-										x=364
-										y=501
-										width=6
-										height=50
-									}
-									"basic attribute" {
-										clr=20
-									}
-									"dynamic attribute" {
-										vis="if not zero"
-										chan="$(P1)$(M33).HLS"
-									}
-								}
-								"text update" {
-									object {
-										x=254
-										y=488
-										width=116
-										height=12
-									}
-									monitor {
-										chan="$(P1)$(M33).EGU"
-										clr=54
-										bclr=3
-									}
-									align="horiz. centered"
-									limits {
-									}
-								}
-								rectangle {
-									object {
-										x=254
-										y=476
-										width=116
-										height=12
-									}
-									"basic attribute" {
-										clr=54
-										width=2
-									}
-								}
-								text {
-									object {
-										x=254
-										y=477
-										width=116
-										height=10
-									}
-									"basic attribute" {
-										clr=0
-										fill="outline"
-									}
-									textix="($(P1)$(M33))"
-									align="horiz. centered"
-								}
-								rectangle {
-									object {
-										x=261
-										y=497
-										width=102
-										height=26
-									}
-									"basic attribute" {
-										clr=14
-										fill="outline"
-										width=2
-									}
-									"dynamic attribute" {
-										vis="if not zero"
-										chan="$(P1)$(M33).SET"
-									}
-								}
-								rectangle {
-									object {
-										x=263
-										y=499
-										width=98
-										height=21
-									}
-									"basic attribute" {
-										clr=30
-										fill="outline"
-										width=2
-									}
-									"dynamic attribute" {
-										vis="if not zero"
-										chan="$(P1)$(M33).SET"
-									}
-								}
-								"text update" {
-									object {
-										x=265
-										y=501
-										width=94
-										height=17
-									}
-									monitor {
-										chan="$(P1)$(M33).RBV"
-										clr=54
-										bclr=3
-									}
-									align="horiz. centered"
-									limits {
-									}
-								}
-								text {
-									object {
-										x=282
-										y=575
-										width=60
-										height=10
-									}
-									"basic attribute" {
-										clr=30
-										fill="outline"
-									}
-									"dynamic attribute" {
-										vis="if not zero"
-										chan="$(P1)$(M33).LVIO"
-									}
-									textix="Soft limit"
-									align="horiz. centered"
-								}
-								rectangle {
-									object {
-										x=260
-										y=522
-										width=104
-										height=31
-									}
-									"basic attribute" {
-										clr=20
-										style="dash"
-										fill="outline"
-										width=2
-									}
-									"dynamic attribute" {
-										vis="if not zero"
-										chan="$(P1)$(M33)_able.VAL"
-									}
-								}
-								"choice button" {
-									object {
-										x=267
-										y=593
-										width=89
-										height=20
-									}
-									control {
-										chan="$(P1)$(M33).SET"
-										clr=14
-										bclr=51
-									}
-									stacking="column"
-								}
-								"choice button" {
-									object {
-										x=267
-										y=613
-										width=89
-										height=20
-									}
-									control {
-										chan="$(P1)$(M33)_able.VAL"
-										clr=14
-										bclr=51
-									}
-									stacking="column"
-								}
-								"related display" {
-									object {
-										x=267
-										y=652
-										width=89
-										height=20
-									}
-									display[0] {
-										label="Debug"
-										name="motorx_all.adl"
-										args="P=$(P1), M=$(M33)"
-									}
-									clr=0
-									bclr=18
-									label="-Debug"
-								}
-							}
-						}
-						composite {
-							object {
-								x=374
-								y=456
-								width=116
-								height=216
-							}
-							"composite name"=""
-							children {
-								"text update" {
-									object {
-										x=374
-										y=456
-										width=116
-										height=20
-									}
-									monitor {
-										chan="$(P1)$(M34).DESC"
-										clr=54
-										bclr=0
-									}
-									align="horiz. centered"
-									limits {
-									}
-								}
-								rectangle {
-									object {
-										x=380
-										y=522
-										width=104
-										height=31
-									}
-									"basic attribute" {
-										clr=60
-										width=2
-									}
-									"dynamic attribute" {
-										vis="if zero"
-										chan="$(P1)$(M34).DMOV"
-									}
-								}
-								rectangle {
-									object {
-										x=380
-										y=522
-										width=104
-										height=31
-									}
-									"basic attribute" {
-										clr=30
-										width=2
-									}
-									"dynamic attribute" {
-										vis="if not zero"
-										chan="$(P1)$(M34).LVIO"
-									}
-								}
-								rectangle {
-									object {
-										x=380
-										y=522
-										width=104
-										height=31
-									}
-									"basic attribute" {
-										clr=14
-										width=2
-									}
-									"dynamic attribute" {
-										vis="if not zero"
-										chan="$(P1)$(M34)_able.VAL"
-									}
-								}
-								rectangle {
-									object {
-										x=374
-										y=553
-										width=116
-										height=40
-									}
-									"basic attribute" {
-										clr=14
-										width=3
-									}
-								}
-								text {
-									object {
-										x=402
-										y=577
-										width=60
-										height=15
-									}
-									"basic attribute" {
-										clr=60
-										fill="outline"
-									}
-									"dynamic attribute" {
-										vis="if zero"
-										chan="$(P1)$(M34).DMOV"
-									}
-									textix="Moving"
-									align="horiz. centered"
-								}
-								text {
-									object {
-										x=402
-										y=583
-										width=60
-										height=10
-									}
-									"basic attribute" {
-										clr=30
-										fill="outline"
-									}
-									"dynamic attribute" {
-										vis="if not zero"
-										chan="$(P1)$(M34).SET"
-									}
-									textix="Calibrate"
-									align="horiz. centered"
-								}
-								"message button" {
-									object {
-										x=387
-										y=632
-										width=89
-										height=20
-									}
-									control {
-										chan="$(P1)$(M34).STOP"
-										clr=31
-										bclr=20
-									}
-									label="STOP"
-									press_msg="1"
-								}
-								"message button" {
-									object {
-										x=376
-										y=555
-										width=25
-										height=36
-									}
-									control {
-										chan="$(P1)$(M34).TWR"
-										clr=14
-										bclr=51
-									}
-									label="<"
-									press_msg="1"
-								}
-								"text entry" {
-									object {
-										x=402
-										y=555
-										width=60
-										height=20
-									}
-									control {
-										chan="$(P1)$(M34).TWV"
-										clr=14
-										bclr=51
-									}
-									limits {
-									}
-								}
-								"message button" {
-									object {
-										x=463
-										y=555
-										width=25
-										height=36
-									}
-									control {
-										chan="$(P1)$(M34).TWF"
-										clr=14
-										bclr=51
-									}
-									label=">"
-									press_msg="1"
-								}
-								"text entry" {
-									object {
-										x=383
-										y=525
-										width=98
-										height=25
-									}
-									control {
-										chan="$(P1)$(M34).VAL"
-										clr=14
-										bclr=51
-									}
-									limits {
-									}
-								}
-								rectangle {
-									object {
-										x=374
-										y=501
-										width=6
-										height=50
-									}
-									"basic attribute" {
-										clr=20
-									}
-									"dynamic attribute" {
-										vis="if not zero"
-										chan="$(P1)$(M34).LLS"
-									}
-								}
-								rectangle {
-									object {
-										x=484
-										y=501
-										width=6
-										height=50
-									}
-									"basic attribute" {
-										clr=20
-									}
-									"dynamic attribute" {
-										vis="if not zero"
-										chan="$(P1)$(M34).HLS"
-									}
-								}
-								"text update" {
-									object {
-										x=374
-										y=488
-										width=116
-										height=12
-									}
-									monitor {
-										chan="$(P1)$(M34).EGU"
-										clr=54
-										bclr=3
-									}
-									align="horiz. centered"
-									limits {
-									}
-								}
-								rectangle {
-									object {
-										x=374
-										y=476
-										width=116
-										height=12
-									}
-									"basic attribute" {
-										clr=54
-										width=2
-									}
-								}
-								text {
-									object {
-										x=374
-										y=477
-										width=116
-										height=10
-									}
-									"basic attribute" {
-										clr=0
-										fill="outline"
-									}
-									textix="($(P1)$(M34))"
-									align="horiz. centered"
-								}
-								rectangle {
-									object {
-										x=381
-										y=497
-										width=102
-										height=26
-									}
-									"basic attribute" {
-										clr=14
-										fill="outline"
-										width=2
-									}
-									"dynamic attribute" {
-										vis="if not zero"
-										chan="$(P1)$(M34).SET"
-									}
-								}
-								rectangle {
-									object {
-										x=383
-										y=499
-										width=98
-										height=21
-									}
-									"basic attribute" {
-										clr=30
-										fill="outline"
-										width=2
-									}
-									"dynamic attribute" {
-										vis="if not zero"
-										chan="$(P1)$(M34).SET"
-									}
-								}
-								"text update" {
-									object {
-										x=385
-										y=501
-										width=94
-										height=17
-									}
-									monitor {
-										chan="$(P1)$(M34).RBV"
-										clr=54
-										bclr=3
-									}
-									align="horiz. centered"
-									limits {
-									}
-								}
-								text {
-									object {
-										x=402
-										y=575
-										width=60
-										height=10
-									}
-									"basic attribute" {
-										clr=30
-										fill="outline"
-									}
-									"dynamic attribute" {
-										vis="if not zero"
-										chan="$(P1)$(M34).LVIO"
-									}
-									textix="Soft limit"
-									align="horiz. centered"
-								}
-								rectangle {
-									object {
-										x=380
-										y=522
-										width=104
-										height=31
-									}
-									"basic attribute" {
-										clr=20
-										style="dash"
-										fill="outline"
-										width=2
-									}
-									"dynamic attribute" {
-										vis="if not zero"
-										chan="$(P1)$(M34)_able.VAL"
-									}
-								}
-								"choice button" {
-									object {
-										x=388
-										y=593
-										width=89
-										height=20
-									}
-									control {
-										chan="$(P1)$(M34).SET"
-										clr=14
-										bclr=51
-									}
-									stacking="column"
-								}
-								"choice button" {
-									object {
-										x=388
-										y=613
-										width=89
-										height=20
-									}
-									control {
-										chan="$(P1)$(M34)_able.VAL"
-										clr=14
-										bclr=51
-									}
-									stacking="column"
-								}
-								"related display" {
-									object {
-										x=387
-										y=652
-										width=89
-										height=20
-									}
-									display[0] {
-										label="Debug"
-										name="motorx_all.adl"
-										args="P=$(P1), M=$(M34)"
-									}
-									clr=0
-									bclr=18
-									label="-Debug"
-								}
-							}
-						}
-					}
-				}
-			}
-		}
-		composite {
-			object {
-				x=14
-				y=456
-				width=116
-				height=216
-			}
-			"composite name"=""
-			children {
-				"text update" {
-					object {
-						x=14
-						y=456
-						width=116
-						height=20
-					}
-					monitor {
-						chan="$(P1)$(M31).DESC"
-						clr=54
-						bclr=0
-					}
-					align="horiz. centered"
-					limits {
-					}
-				}
-				rectangle {
-					object {
-						x=20
-						y=522
-						width=104
-						height=31
-					}
-					"basic attribute" {
-						clr=60
-						width=2
-					}
-					"dynamic attribute" {
-						vis="if zero"
-						chan="$(P1)$(M31).DMOV"
-					}
-				}
-				rectangle {
-					object {
-						x=20
-						y=522
-						width=104
-						height=31
-					}
-					"basic attribute" {
-						clr=30
-						width=2
-					}
-					"dynamic attribute" {
-						vis="if not zero"
-						chan="$(P1)$(M31).LVIO"
-					}
-				}
-				rectangle {
-					object {
-						x=20
-						y=522
-						width=104
-						height=31
-					}
-					"basic attribute" {
-						clr=14
-						width=2
-					}
-					"dynamic attribute" {
-						vis="if not zero"
-						chan="$(P1)$(M31)_able.VAL"
-					}
-				}
-				rectangle {
-					object {
-						x=14
-						y=553
-						width=116
-						height=40
-					}
-					"basic attribute" {
-						clr=14
-						width=3
-					}
-				}
-				text {
-					object {
-						x=42
-						y=577
-						width=60
-						height=15
-					}
-					"basic attribute" {
-						clr=60
-						fill="outline"
-					}
-					"dynamic attribute" {
-						vis="if zero"
-						chan="$(P1)$(M31).DMOV"
-					}
-					textix="Moving"
-					align="horiz. centered"
-				}
-				text {
-					object {
-						x=42
-						y=583
-						width=60
-						height=10
-					}
-					"basic attribute" {
-						clr=30
-						fill="outline"
-					}
-					"dynamic attribute" {
-						vis="if not zero"
-						chan="$(P1)$(M31).SET"
-					}
-					textix="Calibrate"
-					align="horiz. centered"
-				}
-				"message button" {
-					object {
-						x=28
-						y=632
-						width=89
-						height=20
-					}
-					control {
-						chan="$(P1)$(M31).STOP"
-						clr=31
-						bclr=20
-					}
-					label="STOP"
-					press_msg="1"
-				}
-				"message button" {
-					object {
-						x=16
-						y=555
-						width=25
-						height=36
-					}
-					control {
-						chan="$(P1)$(M31).TWR"
-						clr=14
-						bclr=51
-					}
-					label="<"
-					press_msg="1"
-				}
-				"text entry" {
-					object {
-						x=42
-						y=555
-						width=60
-						height=20
-					}
-					control {
-						chan="$(P1)$(M31).TWV"
-						clr=14
-						bclr=51
-					}
-					limits {
-					}
-				}
-				"message button" {
-					object {
-						x=103
-						y=555
-						width=25
-						height=36
-					}
-					control {
-						chan="$(P1)$(M31).TWF"
-						clr=14
-						bclr=51
-					}
-					label=">"
-					press_msg="1"
-				}
-				"text entry" {
-					object {
-						x=23
-						y=525
-						width=98
-						height=25
-					}
-					control {
-						chan="$(P1)$(M31).VAL"
-						clr=14
-						bclr=51
-					}
-					limits {
-					}
-				}
-				rectangle {
-					object {
-						x=14
-						y=501
-						width=6
-						height=50
-					}
-					"basic attribute" {
-						clr=20
-					}
-					"dynamic attribute" {
-						vis="if not zero"
-						chan="$(P1)$(M31).LLS"
-					}
-				}
-				rectangle {
-					object {
-						x=124
-						y=501
-						width=6
-						height=50
-					}
-					"basic attribute" {
-						clr=20
-					}
-					"dynamic attribute" {
-						vis="if not zero"
-						chan="$(P1)$(M31).HLS"
-					}
-				}
-				"text update" {
-					object {
-						x=14
-						y=488
-						width=116
-						height=12
-					}
-					monitor {
-						chan="$(P1)$(M31).EGU"
-						clr=54
-						bclr=3
-					}
-					align="horiz. centered"
-					limits {
-					}
-				}
-				rectangle {
-					object {
-						x=14
-						y=476
-						width=116
-						height=12
-					}
-					"basic attribute" {
-						clr=54
-						width=2
-					}
-				}
-				text {
-					object {
-						x=14
-						y=477
-						width=116
-						height=10
-					}
-					"basic attribute" {
-						clr=0
-						fill="outline"
-					}
-					textix="($(P1)$(M31))"
-					align="horiz. centered"
-				}
-				rectangle {
-					object {
-						x=21
-						y=497
-						width=102
-						height=26
-					}
-					"basic attribute" {
-						clr=14
-						fill="outline"
-						width=2
-					}
-					"dynamic attribute" {
-						vis="if not zero"
-						chan="$(P1)$(M31).SET"
-					}
-				}
-				rectangle {
-					object {
-						x=23
-						y=499
-						width=98
-						height=21
-					}
-					"basic attribute" {
-						clr=30
-						fill="outline"
-						width=2
-					}
-					"dynamic attribute" {
-						vis="if not zero"
-						chan="$(P1)$(M31).SET"
-					}
-				}
-				"text update" {
-					object {
-						x=25
-						y=501
-						width=94
-						height=17
-					}
-					monitor {
-						chan="$(P1)$(M31).RBV"
-						clr=54
-						bclr=3
-					}
-					align="horiz. centered"
-					limits {
-					}
-				}
-				text {
-					object {
-						x=42
-						y=575
-						width=60
-						height=10
-					}
-					"basic attribute" {
-						clr=30
-						fill="outline"
-					}
-					"dynamic attribute" {
-						vis="if not zero"
-						chan="$(P1)$(M31).LVIO"
-					}
-					textix="Soft limit"
-					align="horiz. centered"
-				}
-				rectangle {
-					object {
-						x=20
-						y=522
-						width=104
-						height=31
-					}
-					"basic attribute" {
-						clr=20
-						style="dash"
-						fill="outline"
-						width=2
-					}
-					"dynamic attribute" {
-						vis="if not zero"
-						chan="$(P1)$(M31)_able.VAL"
-					}
-				}
-				"choice button" {
-					object {
-						x=28
-						y=593
-						width=89
-						height=20
-					}
-					control {
-						chan="$(P1)$(M31).SET"
-						clr=14
-						bclr=51
-					}
-					stacking="column"
-				}
-				"choice button" {
-					object {
-						x=28
-						y=613
-						width=89
-						height=20
-					}
-					control {
-						chan="$(P1)$(M31)_able.VAL"
-						clr=14
-						bclr=51
-					}
-					stacking="column"
-				}
-				"related display" {
-					object {
-						x=28
-						y=652
-						width=89
-						height=20
-					}
-					display[0] {
-						label="Debug"
-						name="motorx_all.adl"
-						args="P=$(P1), M=$(M31)"
-					}
-					clr=0
-					bclr=18
-					label="-Debug"
-				}
-			}
-		}
-		rectangle {
-			object {
-				x=1
-				y=446
-				width=625
-				height=235
-			}
-			"basic attribute" {
-				clr=14
-				fill="outline"
-				width=5
-			}
-		}
-		composite {
-			object {
-				x=494
-				y=456
-				width=116
-				height=216
-			}
-			"composite name"=""
-			children {
-				"text update" {
-					object {
-						x=494
-						y=456
-						width=116
-						height=20
-					}
-					monitor {
-						chan="$(P1)$(M35).DESC"
-						clr=54
-						bclr=0
-					}
-					align="horiz. centered"
-					limits {
-					}
-				}
-				rectangle {
-					object {
-						x=500
-						y=522
-						width=104
-						height=31
-					}
-					"basic attribute" {
-						clr=60
-						width=2
-					}
-					"dynamic attribute" {
-						vis="if zero"
-						chan="$(P1)$(M35).DMOV"
-					}
-				}
-				rectangle {
-					object {
-						x=500
-						y=522
-						width=104
-						height=31
-					}
-					"basic attribute" {
-						clr=30
-						width=2
-					}
-					"dynamic attribute" {
-						vis="if not zero"
-						chan="$(P1)$(M35).LVIO"
-					}
-				}
-				rectangle {
-					object {
-						x=500
-						y=522
-						width=104
-						height=31
-					}
-					"basic attribute" {
-						clr=14
-						width=2
-					}
-					"dynamic attribute" {
-						vis="if not zero"
-						chan="$(P1)$(M35)_able.VAL"
-					}
-				}
-				rectangle {
-					object {
-						x=494
-						y=553
-						width=116
-						height=40
-					}
-					"basic attribute" {
-						clr=14
-						width=3
-					}
-				}
-				text {
-					object {
-						x=522
-						y=577
-						width=60
-						height=15
-					}
-					"basic attribute" {
-						clr=60
-						fill="outline"
-					}
-					"dynamic attribute" {
-						vis="if zero"
-						chan="$(P1)$(M35).DMOV"
-					}
-					textix="Moving"
-					align="horiz. centered"
-				}
-				text {
-					object {
-						x=522
-						y=583
-						width=60
-						height=10
-					}
-					"basic attribute" {
-						clr=30
-						fill="outline"
-					}
-					"dynamic attribute" {
-						vis="if not zero"
-						chan="$(P1)$(M35).SET"
-					}
-					textix="Calibrate"
-					align="horiz. centered"
-				}
-				"message button" {
-					object {
-						x=508
-						y=632
-						width=89
-						height=20
-					}
-					control {
-						chan="$(P1)$(M35).STOP"
-						clr=31
-						bclr=20
-					}
-					label="STOP"
-					press_msg="1"
-				}
-				"message button" {
-					object {
-						x=496
-						y=555
-						width=25
-						height=36
-					}
-					control {
-						chan="$(P1)$(M35).TWR"
-						clr=14
-						bclr=51
-					}
-					label="<"
-					press_msg="1"
-				}
-				"text entry" {
-					object {
-						x=522
-						y=555
-						width=60
-						height=20
-					}
-					control {
-						chan="$(P1)$(M35).TWV"
-						clr=14
-						bclr=51
-					}
-					limits {
-					}
-				}
-				"message button" {
-					object {
-						x=583
-						y=555
-						width=25
-						height=36
-					}
-					control {
-						chan="$(P1)$(M35).TWF"
-						clr=14
-						bclr=51
-					}
-					label=">"
-					press_msg="1"
-				}
-				"text entry" {
-					object {
-						x=503
-						y=525
-						width=98
-						height=25
-					}
-					control {
-						chan="$(P1)$(M35).VAL"
-						clr=14
-						bclr=51
-					}
-					limits {
-					}
-				}
-				rectangle {
-					object {
-						x=494
-						y=501
-						width=6
-						height=50
-					}
-					"basic attribute" {
-						clr=20
-					}
-					"dynamic attribute" {
-						vis="if not zero"
-						chan="$(P1)$(M35).LLS"
-					}
-				}
-				rectangle {
-					object {
-						x=604
-						y=501
-						width=6
-						height=50
-					}
-					"basic attribute" {
-						clr=20
-					}
-					"dynamic attribute" {
-						vis="if not zero"
-						chan="$(P1)$(M35).HLS"
-					}
-				}
-				"text update" {
-					object {
-						x=494
-						y=488
-						width=116
-						height=12
-					}
-					monitor {
-						chan="$(P1)$(M35).EGU"
-						clr=54
-						bclr=3
-					}
-					align="horiz. centered"
-					limits {
-					}
-				}
-				rectangle {
-					object {
-						x=494
-						y=476
-						width=116
-						height=12
-					}
-					"basic attribute" {
-						clr=54
-						width=2
-					}
-				}
-				text {
-					object {
-						x=494
-						y=477
-						width=116
-						height=10
-					}
-					"basic attribute" {
-						clr=0
-						fill="outline"
-					}
-					textix="($(P1)$(M35))"
-					align="horiz. centered"
-				}
-				rectangle {
-					object {
-						x=501
-						y=497
-						width=102
-						height=26
-					}
-					"basic attribute" {
-						clr=14
-						fill="outline"
-						width=2
-					}
-					"dynamic attribute" {
-						vis="if not zero"
-						chan="$(P1)$(M35).SET"
-					}
-				}
-				rectangle {
-					object {
-						x=503
-						y=499
-						width=98
-						height=21
-					}
-					"basic attribute" {
-						clr=30
-						fill="outline"
-						width=2
-					}
-					"dynamic attribute" {
-						vis="if not zero"
-						chan="$(P1)$(M35).SET"
-					}
-				}
-				"text update" {
-					object {
-						x=505
-						y=501
-						width=94
-						height=17
-					}
-					monitor {
-						chan="$(P1)$(M35).RBV"
-						clr=54
-						bclr=3
-					}
-					align="horiz. centered"
-					limits {
-					}
-				}
-				text {
-					object {
-						x=522
-						y=575
-						width=60
-						height=10
-					}
-					"basic attribute" {
-						clr=30
-						fill="outline"
-					}
-					"dynamic attribute" {
-						vis="if not zero"
-						chan="$(P1)$(M35).LVIO"
-					}
-					textix="Soft limit"
-					align="horiz. centered"
-				}
-				rectangle {
-					object {
-						x=500
-						y=522
-						width=104
-						height=31
-					}
-					"basic attribute" {
-						clr=20
-						style="dash"
-						fill="outline"
-						width=2
-					}
-					"dynamic attribute" {
-						vis="if not zero"
-						chan="$(P1)$(M35)_able.VAL"
-					}
-				}
-				"choice button" {
-					object {
-						x=508
-						y=593
-						width=89
-						height=20
-					}
-					control {
-						chan="$(P1)$(M35).SET"
-						clr=14
-						bclr=51
-					}
-					stacking="column"
-				}
-				"choice button" {
-					object {
-						x=508
-						y=613
-						width=89
-						height=20
-					}
-					control {
-						chan="$(P1)$(M35)_able.VAL"
-						clr=14
-						bclr=51
-					}
-					stacking="column"
-				}
-				"related display" {
-					object {
-						x=508
-						y=652
-						width=89
-						height=20
-					}
-					display[0] {
-						label="Debug"
-						name="motorx_all.adl"
-						args="P=$(P1), M=$(M35)"
-					}
-					clr=0
-					bclr=18
-					label="-Debug"
-				}
-			}
-		}
-	}
-}
-text {
-	object {
-		x=1185
-		y=444
-		width=130
-		height=12
-	}
-	"basic attribute" {
-		clr=20
-	}
-	textix="TomoScan uses"
-}
-"text update" {
-	object {
-		x=1185
-		y=456
-		width=130
-		height=13
-	}
-	monitor {
-		chan="$(P)$(R)CameraPVPrefix"
-		clr=20
-		bclr=3
-	}
-	format="string"
-	limits {
-	}
-}
-rectangle {
-	object {
-		x=821
-		y=244
-		width=310
-		height=20
-	}
-	"basic attribute" {
-		clr=2
-	}
-}
-text {
-	object {
-		x=978
-		y=244
-		width=60
-		height=20
-	}
-	"basic attribute" {
-		clr=54
-	}
-	textix="Optics"
-	align="horiz. right"
-}
-text {
-	object {
-		x=823
-		y=394
-		width=135
-		height=15
-	}
-	"basic attribute" {
-		clr=14
-	}
-	textix="Tube length(mm)"
-	align="horiz. right"
-}
-text {
-	object {
-		x=823
-		y=269
-		width=99
-		height=15
-	}
-	"basic attribute" {
-		clr=14
-	}
-	textix="Scint. type"
-	align="horiz. right"
-}
-text {
-	object {
-		x=823
-		y=294
-		width=117
-		height=15
-	}
-	"basic attribute" {
-		clr=14
-	}
-	textix="Thickness(um)"
-	align="horiz. right"
-}
-text {
-	object {
-		x=823
-		y=319
-		width=135
-		height=15
-	}
-	"basic attribute" {
-		clr=14
-	}
-	textix="Image pixel(um)"
-	align="horiz. right"
-}
-text {
-	object {
-		x=823
-		y=344
-		width=144
-		height=15
-	}
-	"basic attribute" {
-		clr=14
-	}
-	textix="Detector pixel(um)"
-}
-text {
-	object {
-		x=823
-		y=369
-		width=108
-		height=15
-	}
-	"basic attribute" {
-		clr=14
-	}
-	textix="Lens mag.(x)"
-	align="horiz. right"
-}
-"text entry" {
-	object {
-		x=1007
-		y=291
-		width=120
-		height=20
-	}
-	control {
-		chan="$(P)$(R)ScintillatorThickness"
-		clr=14
-		bclr=51
-	}
-	format="string"
-	limits {
-	}
-}
-"text entry" {
-	object {
-		x=1007
-		y=266
-		width=120
-		height=20
-	}
-	control {
-		chan="$(P)$(R)ScintillatorType"
-		clr=14
-		bclr=51
-	}
-	format="string"
-	limits {
-	}
-}
-"text entry" {
-	object {
-		x=1007
-		y=341
-		width=120
-		height=20
-	}
-	control {
-		chan="$(P)$(R)DetectorPixelSize"
-		clr=14
-		bclr=51
-	}
-	format="string"
-	limits {
-	}
-}
-"text entry" {
-	object {
-		x=1007
-		y=366
-		width=120
-		height=20
-	}
-	control {
-		chan="$(P)$(R)CameraObjective"
-		clr=14
-		bclr=51
-	}
-	format="string"
-	limits {
-	}
-}
-"text entry" {
-	object {
-		x=1007
-		y=391
-		width=120
-		height=20
-	}
-	control {
-		chan="$(P)$(R)CameraTubeLength"
-		clr=14
-		bclr=51
-	}
-	format="string"
-	limits {
-	}
-}
-"text entry" {
-	object {
-		x=1007
-		y=316
-		width=120
-		height=20
-	}
-	control {
-		chan="$(P)$(R)ImagePixelSize"
-		clr=14
-		bclr=51
-	}
-	format="string"
-	limits {
-	}
-}
-rectangle {
-	object {
-		x=816
-		y=239
-		width=317
-		height=205
-	}
-	"basic attribute" {
-		clr=14
-		fill="outline"
-		width=5
-	}
-}
-text {
-	object {
-		x=819
-		y=247
-		width=125
-		height=15
-	}
-	"basic attribute" {
-		clr=20
-	}
-	textix="$(P)$(R)"
-}
-text {
-	object {
-		x=824
-		y=416
-		width=200
-		height=15
-	}
-	"basic attribute" {
-		clr=14
-	}
-	textix="Sample-Detector (mm)"
-}
-"text update" {
-	object {
-		x=1007
-		y=416
-		width=120
-		height=20
-	}
-	monitor {
-		chan="$(P1)$(M35).RBV"
-		clr=54
-		bclr=4
-	}
-	format="string"
-	limits {
-	}
-}
-"related display" {
-	object {
-		x=542
-		y=279
-		width=100
-		height=25
-	}
-	display[0] {
-		label="Detector status"
-		name="detector_status.adl"
-		args="AD=$(AD1),AD_CAM=$(AD1_CAM),AD_HDF=$(AD0_HDF),TS=$(TS),TS_R=$(TS_R),TS_BEAMLINE=$(TS_BEAMLINE),TSS=$(TSS),TSS_R=$(TSS_R)"
-	}
-	display[4] {
-		args=" "
-	}
-	clr=0
-	bclr=53
-	label="- Status"
-}
-text {
-	object {
-		x=442
-		y=279
-		width=100
-		height=25
-	}
-	"basic attribute" {
-		clr=14
-	}
-	textix="Camera"
-}
-"shell command" {
-	object {
-		x=442
-		y=309
-		width=100
-		height=25
-	}
-	command[0] {
-		label="imageJ start"
-		name="bash /home/beams/FACTUSER/bin/imagej.sh &"
-	}
-	clr=14
-	bclr=31
-	label="-ImageJ"
-}
-text {
-	object {
-		x=457
-		y=339
-		width=80
-		height=20
-	}
-	"basic attribute" {
-		clr=14
-	}
-	textix="Temp."
-	align="horiz. right"
-}
-rectangle {
-	object {
-		x=542
-		y=339
-		width=100
-		height=20
-	}
-	"basic attribute" {
-		clr=15
-	}
-	"dynamic attribute" {
-		vis="calc"
-		calc="A<45"
-		chan="$(AD1)$(AD1_CAM)TemperatureActual"
-	}
-}
-rectangle {
-	object {
-		x=542
-		y=339
-		width=100
-		height=20
-	}
-	"basic attribute" {
-		clr=20
-	}
-	"dynamic attribute" {
-		vis="calc"
-		calc="A>=45"
-		chan="$(AD1)$(AD1_CAM)TemperatureActual"
-	}
-}
-text {
-	object {
-		x=457
-		y=364
-		width=80
-		height=20
-	}
-	"basic attribute" {
-		clr=14
-	}
-	textix="Exposure"
-}
-"text entry" {
-	object {
-		x=542
-		y=364
-		width=100
-		height=20
-	}
-	control {
-		chan="$(AD1)$(AD1_CAM)AcquireTime"
-		clr=14
-		bclr=51
-	}
-	format="string"
-	limits {
-	}
-}
-"text update" {
-	object {
-		x=647
-		y=364
-		width=80
-		height=18
-	}
-	monitor {
-		chan="$(AD1)$(AD1_CAM)AcquireTime_RBV"
-		clr=54
-		bclr=4
-	}
-	limits {
-	}
-}
-text {
-	object {
-		x=422
-		y=414
-		width=70
-		height=20
-	}
-	"basic attribute" {
-		clr=14
-	}
-	textix="Acquire"
-	align="horiz. right"
-}
-text {
-	object {
-		x=512
-		y=394
-		width=100
-		height=20
-	}
-	"basic attribute" {
-		clr=30
-	}
-	"dynamic attribute" {
-		vis="if not zero"
-		calc="A"
-		chan="$(AD1)$(AD1_CAM)Acquire"
-	}
-	textix="Collecting"
-	align="horiz. centered"
-}
-text {
-	object {
-		x=542
-		y=394
-		width=40
-		height=20
-	}
-	"basic attribute" {
-		clr=63
-	}
-	"dynamic attribute" {
-		vis="if zero"
-		calc="A"
-		chan="$(AD1)$(AD1_CAM)Acquire"
-	}
-	textix="Done"
-	align="horiz. centered"
-}
-"message button" {
-	object {
-		x=497
-		y=414
-		width=59
-		height=20
-	}
-	control {
-		chan="$(AD1)$(AD1_CAM)Acquire"
-		clr=14
-		bclr=51
-	}
-	label="Start"
-	press_msg="1"
-}
-"message button" {
-	object {
-		x=562
-		y=414
-		width=59
-		height=20
-	}
-	control {
-		chan="$(AD1)$(AD1_CAM)Acquire"
-		clr=14
-		bclr=51
-	}
-	label="Stop"
-	press_msg="0"
-}
-text {
-	object {
-		x=632
-		y=414
-		width=40
-		height=16
-	}
-	"basic attribute" {
-		clr=14
-	}
-	textix="size "
-	align="horiz. right"
-}
-"text update" {
-	object {
-		x=667
-		y=414
-		width=50
-		height=20
-	}
-	monitor {
-		chan="$(AD1)$(AD1_CAM)SizeX_RBV"
-		clr=54
-		bclr=4
-	}
-	limits {
-	}
-}
-"text update" {
-	object {
-		x=722
-		y=414
-		width=50
-		height=20
-	}
-	monitor {
-		chan="$(AD1)$(AD1_CAM)SizeY_RBV"
-		clr=54
-		bclr=4
-	}
-	limits {
-	}
-}
-"related display" {
-	object {
-		x=542
-		y=309
-		width=100
-		height=25
-	}
-	display[0] {
-		label="Vieworks VP-61MX"
-		name="ADEuresys.adl"
-		args="P=19bmVieworks:, R=cam1:, C=ViewWorks_VP61MX"
-	}
-	clr=14
-	bclr=31
-	label="-Detector"
-}
-text {
-	object {
-		x=645
-		y=287
-		width=150
-		height=15
-	}
-	"basic attribute" {
-		clr=20
-	}
-	textix="$(AD1)$(AD1_CAM)"
-}
-rectangle {
-	object {
-		x=411
-		y=267
-		width=400
-		height=175
-	}
-	"basic attribute" {
-		clr=14
-		fill="outline"
-		width=5
-	}
-	"dynamic attribute" {
-		chan="19bm:TomoScan:"
-	}
-}
-"text update" {
-	object {
-		x=647
-		y=339
-		width=80
-		height=18
-	}
-	monitor {
-		chan="$(AD1)$(AD1_CAM)TemperatureActual"
-		clr=54
-		bclr=4
-	}
-	limits {
-	}
-}
-"text update" {
-	object {
-		x=622
-		y=397
-		width=81
-		height=18
-	}
-	monitor {
-		chan="$(AD1)$(AD1_CAM)NumImagesCounter_RBV"
-		clr=54
-		bclr=4
-	}
-	limits {
-	}
-}
-rectangle {
-	object {
-		x=406
-		y=261
-		width=410
-		height=185
+		y=481
+		width=650
+		height=216
 	}
 	"basic attribute" {
 		clr=62
@@ -7525,8 +4455,8 @@ rectangle {
 	object {
 		x=0
 		y=261
-		width=410
-		height=185
+		width=650
+		height=216
 	}
 	"basic attribute" {
 		clr=62
@@ -7538,59 +4468,6 @@ rectangle {
 		calc="A==0"
 		chan="$(P)$(R)CameraSelected.VAL"
 	}
-}
-text {
-	object {
-		x=343
-		y=214
-		width=160
-		height=20
-	}
-	"basic attribute" {
-		clr=54
-	}
-	textix="XBPM1 V Position :"
-	align="horiz. right"
-}
-"text update" {
-	object {
-		x=579
-		y=220
-		width=100
-		height=25
-	}
-	monitor {
-		chan="S19BMFE-XBPM:P1:y"
-		clr=14
-		bclr=2
-	}
-	align="horiz. centered"
-	limits {
-	}
-}
-text {
-	object {
-		x=738
-		y=225
-		width=60
-		height=15
-	}
-	"basic attribute" {
-		clr=14
-	}
-	textix="Microns"
-}
-text {
-	object {
-		x=740
-		y=196
-		width=60
-		height=15
-	}
-	"basic attribute" {
-		clr=14
-	}
-	textix="Microrad"
 }
 composite {
 	object {
@@ -7747,210 +4624,8 @@ composite {
 }
 composite {
 	object {
-		x=1199
-		y=605
-		width=83
-		height=29
-	}
-	"composite name"=""
-	children {
-		text {
-			object {
-				x=1202
-				y=605
-				width=80
-				height=26
-			}
-			"basic attribute" {
-				clr=54
-			}
-			"dynamic attribute" {
-				vis="if not zero"
-				chan="19bmSoft:alldoneBlink.VAL"
-			}
-			textix="Moving"
-		}
-		text {
-			object {
-				x=1199
-				y=608
-				width=80
-				height=26
-			}
-			"basic attribute" {
-				clr=20
-			}
-			"dynamic attribute" {
-				vis="if zero"
-				chan="19bmSoft:alldone.VAL"
-			}
-			textix="Moving"
-		}
-	}
-}
-"message button" {
-	object {
-		x=1168
-		y=545
-		width=150
-		height=50
-	}
-	control {
-		chan="19bmSoft:allstop.VAL"
-		clr=30
-		bclr=20
-	}
-	label="All Stop"
-	press_msg="1"
-}
-rectangle {
-	object {
-		x=1156
-		y=241
-		width=180
-		height=400
-	}
-	"basic attribute" {
-		clr=14
-		fill="outline"
-		width=5
-	}
-}
-text {
-	object {
-		x=1176
-		y=251
-		width=140
-		height=18
-	}
-	"basic attribute" {
-		clr=54
-	}
-	textix="Beamline Controls"
-	align="horiz. centered"
-}
-"related display" {
-	object {
-		x=1185
-		y=316
-		width=120
-		height=25
-	}
-	display[0] {
-		label="Slit motors"
-		name="SlitMotors.adl"
-		args="P1=$(P1), M20=$(M20), M21=$(M21), M22=$(M22), M23=$(M23)"
-	}
-	clr=14
-	bclr=31
-	label="-Slit motors"
-}
-"related display" {
-	object {
-		x=1185
-		y=351
-		width=120
-		height=25
-	}
-	display[0] {
-		label="Filters"
-		name="19bm_filters.adl"
-		args="P=$(P1)"
-	}
-	clr=14
-	bclr=31
-	label="-Filters"
-}
-"related display" {
-	object {
-		x=1185
-		y=385
-		width=120
-		height=25
-	}
-	display[0] {
-		label="Hexapod motors"
-		name="HexapodMotors.adl"
-		args="P3=$(P3)"
-	}
-	clr=14
-	bclr=31
-	label="-Hexapod motors"
-}
-"related display" {
-	object {
-		x=1185
-		y=419
-		width=120
-		height=25
-	}
-	display[0] {
-		label="TomoScan"
-		name="tomoScan.adl"
-		args="P=$(TS), R=$(TS_R), BEAMLINE=$(TS_BEAMLINE)"
-	}
-	clr=14
-	bclr=31
-	label="-TomoScan"
-}
-"shell command" {
-	object {
-		x=1185
-		y=472
-		width=120
-		height=25
-	}
-	command[0] {
-		label="IOCs"
-		name="medm -x /home/beams/FACTUSER/bin/adl/iocs_start.adl &"
-	}
-	clr=0
-	bclr=49
-	label="-IOCs"
-}
-"shell command" {
-	object {
-		x=1185
-		y=506
-		width=120
-		height=25
-	}
-	command[0] {
-		label="Camera 1"
-		name="firefox http://10.54.129.31 &"
-	}
-	command[1] {
-		label="Camera 2"
-		name="firefox http://10.54.129.32 &"
-	}
-	command[2] {
-		label="Camera 3"
-		name="firefox http://10.54.129.33 &"
-	}
-	clr=0
-	bclr=49
-	label="-    WebCam"
-}
-"related display" {
-	object {
-		x=1185
-		y=281
-		width=120
-		height=25
-	}
-	display[0] {
-		label="White Beam Slits"
-		name="WhiteBeamSlits.adl"
-		args="P1=$(P1)"
-	}
-	clr=14
-	bclr=51
-	label="WB Slits"
-}
-composite {
-	object {
-		x=1108
-		y=686
+		x=1122
+		y=709
 		width=232
 		height=225
 	}
@@ -7958,8 +4633,8 @@ composite {
 	children {
 		rectangle {
 			object {
-				x=1115
-				y=694
+				x=1129
+				y=717
 				width=212
 				height=20
 			}
@@ -7970,8 +4645,8 @@ composite {
 		}
 		polyline {
 			object {
-				x=1115
-				y=714
+				x=1129
+				y=737
 				width=213
 				height=3
 			}
@@ -7980,14 +4655,14 @@ composite {
 				width=3
 			}
 			points {
-				(1116,715)
-				(1326,715)
+				(1130,738)
+				(1340,738)
 			}
 		}
 		text {
 			object {
-				x=1115
-				y=694
+				x=1129
+				y=717
 				width=225
 				height=20
 			}
@@ -8000,8 +4675,8 @@ composite {
 		}
 		rectangle {
 			object {
-				x=1108
-				y=686
+				x=1122
+				y=709
 				width=225
 				height=225
 			}
@@ -8013,8 +4688,8 @@ composite {
 		}
 		composite {
 			object {
-				x=1231
-				y=719
+				x=1245
+				y=742
 				width=80
 				height=77
 			}
@@ -8022,8 +4697,8 @@ composite {
 			children {
 				"text update" {
 					object {
-						x=1231
-						y=731
+						x=1245
+						y=754
 						width=80
 						height=10
 					}
@@ -8038,8 +4713,8 @@ composite {
 				}
 				"message button" {
 					object {
-						x=1231
-						y=780
+						x=1245
+						y=803
 						width=16
 						height=16
 					}
@@ -8053,8 +4728,8 @@ composite {
 				}
 				"text entry" {
 					object {
-						x=1246
-						y=780
+						x=1260
+						y=803
 						width=50
 						height=16
 					}
@@ -8068,8 +4743,8 @@ composite {
 				}
 				"message button" {
 					object {
-						x=1295
-						y=780
+						x=1309
+						y=803
 						width=16
 						height=16
 					}
@@ -8083,8 +4758,8 @@ composite {
 				}
 				"text entry" {
 					object {
-						x=1231
-						y=752
+						x=1245
+						y=775
 						width=80
 						height=20
 					}
@@ -8098,8 +4773,8 @@ composite {
 				}
 				"text update" {
 					object {
-						x=1231
-						y=772
+						x=1245
+						y=795
 						width=80
 						height=10
 					}
@@ -8114,8 +4789,8 @@ composite {
 				}
 				"text update" {
 					object {
-						x=1231
-						y=739
+						x=1245
+						y=762
 						width=80
 						height=14
 					}
@@ -8129,8 +4804,8 @@ composite {
 				}
 				text {
 					object {
-						x=1231
-						y=719
+						x=1245
+						y=742
 						width=80
 						height=14
 					}
@@ -8145,8 +4820,8 @@ composite {
 		}
 		composite {
 			object {
-				x=1231
-				y=819
+				x=1245
+				y=842
 				width=88
 				height=77
 			}
@@ -8154,8 +4829,8 @@ composite {
 			children {
 				"text update" {
 					object {
-						x=1235
-						y=831
+						x=1249
+						y=854
 						width=80
 						height=10
 					}
@@ -8170,8 +4845,8 @@ composite {
 				}
 				"message button" {
 					object {
-						x=1231
-						y=880
+						x=1245
+						y=903
 						width=20
 						height=16
 					}
@@ -8185,8 +4860,8 @@ composite {
 				}
 				"text entry" {
 					object {
-						x=1250
-						y=880
+						x=1264
+						y=903
 						width=50
 						height=16
 					}
@@ -8200,8 +4875,8 @@ composite {
 				}
 				"message button" {
 					object {
-						x=1299
-						y=880
+						x=1313
+						y=903
 						width=20
 						height=16
 					}
@@ -8215,8 +4890,8 @@ composite {
 				}
 				"text entry" {
 					object {
-						x=1235
-						y=852
+						x=1249
+						y=875
 						width=80
 						height=20
 					}
@@ -8230,8 +4905,8 @@ composite {
 				}
 				"text update" {
 					object {
-						x=1235
-						y=872
+						x=1249
+						y=895
 						width=80
 						height=10
 					}
@@ -8246,8 +4921,8 @@ composite {
 				}
 				"text update" {
 					object {
-						x=1235
-						y=839
+						x=1249
+						y=862
 						width=80
 						height=14
 					}
@@ -8261,8 +4936,8 @@ composite {
 				}
 				text {
 					object {
-						x=1235
-						y=819
+						x=1249
+						y=842
 						width=80
 						height=14
 					}
@@ -8277,8 +4952,8 @@ composite {
 		}
 		composite {
 			object {
-				x=1119
-				y=819
+				x=1133
+				y=842
 				width=81
 				height=77
 			}
@@ -8286,8 +4961,8 @@ composite {
 			children {
 				"text update" {
 					object {
-						x=1120
-						y=831
+						x=1134
+						y=854
 						width=80
 						height=10
 					}
@@ -8302,8 +4977,8 @@ composite {
 				}
 				"message button" {
 					object {
-						x=1119
-						y=880
+						x=1133
+						y=903
 						width=16
 						height=16
 					}
@@ -8317,8 +4992,8 @@ composite {
 				}
 				"text entry" {
 					object {
-						x=1135
-						y=880
+						x=1149
+						y=903
 						width=50
 						height=16
 					}
@@ -8332,8 +5007,8 @@ composite {
 				}
 				"message button" {
 					object {
-						x=1184
-						y=880
+						x=1198
+						y=903
 						width=16
 						height=16
 					}
@@ -8347,8 +5022,8 @@ composite {
 				}
 				"text entry" {
 					object {
-						x=1120
-						y=852
+						x=1134
+						y=875
 						width=80
 						height=20
 					}
@@ -8362,8 +5037,8 @@ composite {
 				}
 				"text update" {
 					object {
-						x=1120
-						y=872
+						x=1134
+						y=895
 						width=80
 						height=10
 					}
@@ -8378,8 +5053,8 @@ composite {
 				}
 				"text update" {
 					object {
-						x=1120
-						y=839
+						x=1134
+						y=862
 						width=80
 						height=14
 					}
@@ -8393,8 +5068,8 @@ composite {
 				}
 				text {
 					object {
-						x=1120
-						y=819
+						x=1134
+						y=842
 						width=80
 						height=14
 					}
@@ -8409,8 +5084,8 @@ composite {
 		}
 		composite {
 			object {
-				x=1120
-				y=719
+				x=1134
+				y=742
 				width=80
 				height=77
 			}
@@ -8418,8 +5093,8 @@ composite {
 			children {
 				"text update" {
 					object {
-						x=1120
-						y=731
+						x=1134
+						y=754
 						width=80
 						height=10
 					}
@@ -8434,8 +5109,8 @@ composite {
 				}
 				"message button" {
 					object {
-						x=1120
-						y=780
+						x=1134
+						y=803
 						width=16
 						height=16
 					}
@@ -8449,8 +5124,8 @@ composite {
 				}
 				"text entry" {
 					object {
-						x=1135
-						y=780
+						x=1149
+						y=803
 						width=50
 						height=16
 					}
@@ -8464,8 +5139,8 @@ composite {
 				}
 				"message button" {
 					object {
-						x=1184
-						y=780
+						x=1198
+						y=803
 						width=16
 						height=16
 					}
@@ -8479,8 +5154,8 @@ composite {
 				}
 				"text entry" {
 					object {
-						x=1120
-						y=752
+						x=1134
+						y=775
 						width=80
 						height=20
 					}
@@ -8494,8 +5169,8 @@ composite {
 				}
 				"text update" {
 					object {
-						x=1120
-						y=772
+						x=1134
+						y=795
 						width=80
 						height=10
 					}
@@ -8510,8 +5185,8 @@ composite {
 				}
 				"text update" {
 					object {
-						x=1120
-						y=739
+						x=1134
+						y=762
 						width=80
 						height=14
 					}
@@ -8525,8 +5200,8 @@ composite {
 				}
 				text {
 					object {
-						x=1120
-						y=719
+						x=1134
+						y=742
 						width=80
 						height=14
 					}
@@ -8538,6 +5213,3418 @@ composite {
 					align="horiz. centered"
 				}
 			}
+		}
+	}
+}
+composite {
+	object {
+		x=739
+		y=700
+		width=375
+		height=235
+	}
+	"composite name"=""
+	children {
+		composite {
+			object {
+				x=750
+				y=710
+				width=356
+				height=216
+			}
+			"composite name"=""
+			children {
+				composite {
+					object {
+						x=750
+						y=710
+						width=116
+						height=216
+					}
+					"composite name"=""
+					children {
+						"text update" {
+							object {
+								x=750
+								y=710
+								width=116
+								height=20
+							}
+							monitor {
+								chan="$(P1)$(M33).DESC"
+								clr=54
+								bclr=0
+							}
+							align="horiz. centered"
+							limits {
+							}
+						}
+						rectangle {
+							object {
+								x=756
+								y=776
+								width=104
+								height=31
+							}
+							"basic attribute" {
+								clr=60
+								width=2
+							}
+							"dynamic attribute" {
+								vis="if zero"
+								chan="$(P1)$(M33).DMOV"
+							}
+						}
+						rectangle {
+							object {
+								x=756
+								y=776
+								width=104
+								height=31
+							}
+							"basic attribute" {
+								clr=30
+								width=2
+							}
+							"dynamic attribute" {
+								vis="if not zero"
+								chan="$(P1)$(M33).LVIO"
+							}
+						}
+						rectangle {
+							object {
+								x=756
+								y=776
+								width=104
+								height=31
+							}
+							"basic attribute" {
+								clr=14
+								width=2
+							}
+							"dynamic attribute" {
+								vis="if not zero"
+								chan="$(P1)$(M33)_able.VAL"
+							}
+						}
+						rectangle {
+							object {
+								x=750
+								y=807
+								width=116
+								height=40
+							}
+							"basic attribute" {
+								clr=14
+								width=3
+							}
+						}
+						text {
+							object {
+								x=778
+								y=831
+								width=60
+								height=15
+							}
+							"basic attribute" {
+								clr=60
+								fill="outline"
+							}
+							"dynamic attribute" {
+								vis="if zero"
+								chan="$(P1)$(M33).DMOV"
+							}
+							textix="Moving"
+							align="horiz. centered"
+						}
+						text {
+							object {
+								x=778
+								y=837
+								width=60
+								height=10
+							}
+							"basic attribute" {
+								clr=30
+								fill="outline"
+							}
+							"dynamic attribute" {
+								vis="if not zero"
+								chan="$(P1)$(M33).SET"
+							}
+							textix="Calibrate"
+							align="horiz. centered"
+						}
+						"message button" {
+							object {
+								x=763
+								y=886
+								width=89
+								height=20
+							}
+							control {
+								chan="$(P1)$(M33).STOP"
+								clr=31
+								bclr=20
+							}
+							label="STOP"
+							press_msg="1"
+						}
+						"message button" {
+							object {
+								x=752
+								y=809
+								width=25
+								height=36
+							}
+							control {
+								chan="$(P1)$(M33).TWR"
+								clr=14
+								bclr=51
+							}
+							label="<"
+							press_msg="1"
+						}
+						"text entry" {
+							object {
+								x=778
+								y=809
+								width=60
+								height=20
+							}
+							control {
+								chan="$(P1)$(M33).TWV"
+								clr=14
+								bclr=51
+							}
+							limits {
+							}
+						}
+						"message button" {
+							object {
+								x=839
+								y=809
+								width=25
+								height=36
+							}
+							control {
+								chan="$(P1)$(M33).TWF"
+								clr=14
+								bclr=51
+							}
+							label=">"
+							press_msg="1"
+						}
+						"text entry" {
+							object {
+								x=759
+								y=779
+								width=98
+								height=25
+							}
+							control {
+								chan="$(P1)$(M33).VAL"
+								clr=14
+								bclr=51
+							}
+							limits {
+							}
+						}
+						rectangle {
+							object {
+								x=750
+								y=755
+								width=6
+								height=50
+							}
+							"basic attribute" {
+								clr=20
+							}
+							"dynamic attribute" {
+								vis="if not zero"
+								chan="$(P1)$(M33).LLS"
+							}
+						}
+						rectangle {
+							object {
+								x=860
+								y=755
+								width=6
+								height=50
+							}
+							"basic attribute" {
+								clr=20
+							}
+							"dynamic attribute" {
+								vis="if not zero"
+								chan="$(P1)$(M33).HLS"
+							}
+						}
+						"text update" {
+							object {
+								x=750
+								y=742
+								width=116
+								height=12
+							}
+							monitor {
+								chan="$(P1)$(M33).EGU"
+								clr=54
+								bclr=3
+							}
+							align="horiz. centered"
+							limits {
+							}
+						}
+						rectangle {
+							object {
+								x=750
+								y=730
+								width=116
+								height=12
+							}
+							"basic attribute" {
+								clr=54
+								width=2
+							}
+						}
+						text {
+							object {
+								x=750
+								y=731
+								width=116
+								height=10
+							}
+							"basic attribute" {
+								clr=0
+								fill="outline"
+							}
+							textix="($(P1)$(M33))"
+							align="horiz. centered"
+						}
+						rectangle {
+							object {
+								x=757
+								y=751
+								width=102
+								height=26
+							}
+							"basic attribute" {
+								clr=14
+								fill="outline"
+								width=2
+							}
+							"dynamic attribute" {
+								vis="if not zero"
+								chan="$(P1)$(M33).SET"
+							}
+						}
+						rectangle {
+							object {
+								x=759
+								y=753
+								width=98
+								height=21
+							}
+							"basic attribute" {
+								clr=30
+								fill="outline"
+								width=2
+							}
+							"dynamic attribute" {
+								vis="if not zero"
+								chan="$(P1)$(M33).SET"
+							}
+						}
+						"text update" {
+							object {
+								x=761
+								y=755
+								width=94
+								height=17
+							}
+							monitor {
+								chan="$(P1)$(M33).RBV"
+								clr=54
+								bclr=3
+							}
+							align="horiz. centered"
+							limits {
+							}
+						}
+						text {
+							object {
+								x=778
+								y=829
+								width=60
+								height=10
+							}
+							"basic attribute" {
+								clr=30
+								fill="outline"
+							}
+							"dynamic attribute" {
+								vis="if not zero"
+								chan="$(P1)$(M33).LVIO"
+							}
+							textix="Soft limit"
+							align="horiz. centered"
+						}
+						rectangle {
+							object {
+								x=756
+								y=776
+								width=104
+								height=31
+							}
+							"basic attribute" {
+								clr=20
+								style="dash"
+								fill="outline"
+								width=2
+							}
+							"dynamic attribute" {
+								vis="if not zero"
+								chan="$(P1)$(M33)_able.VAL"
+							}
+						}
+						"choice button" {
+							object {
+								x=764
+								y=847
+								width=89
+								height=20
+							}
+							control {
+								chan="$(P1)$(M33).SET"
+								clr=14
+								bclr=51
+							}
+							stacking="column"
+						}
+						"choice button" {
+							object {
+								x=764
+								y=867
+								width=89
+								height=20
+							}
+							control {
+								chan="$(P1)$(M33)_able.VAL"
+								clr=14
+								bclr=51
+							}
+							stacking="column"
+						}
+						"related display" {
+							object {
+								x=763
+								y=906
+								width=89
+								height=20
+							}
+							display[0] {
+								label="Debug"
+								name="motorx_all.adl"
+								args="P=$(P1), M=$(M33)"
+							}
+							clr=0
+							bclr=18
+							label="-Debug"
+						}
+					}
+				}
+				composite {
+					object {
+						x=870
+						y=710
+						width=236
+						height=216
+					}
+					"composite name"=""
+					children {
+						composite {
+							object {
+								x=870
+								y=710
+								width=116
+								height=216
+							}
+							"composite name"=""
+							children {
+								"text update" {
+									object {
+										x=870
+										y=710
+										width=116
+										height=20
+									}
+									monitor {
+										chan="$(P1)$(M34).DESC"
+										clr=54
+										bclr=0
+									}
+									align="horiz. centered"
+									limits {
+									}
+								}
+								rectangle {
+									object {
+										x=876
+										y=776
+										width=104
+										height=31
+									}
+									"basic attribute" {
+										clr=60
+										width=2
+									}
+									"dynamic attribute" {
+										vis="if zero"
+										chan="$(P1)$(M34).DMOV"
+									}
+								}
+								rectangle {
+									object {
+										x=876
+										y=776
+										width=104
+										height=31
+									}
+									"basic attribute" {
+										clr=30
+										width=2
+									}
+									"dynamic attribute" {
+										vis="if not zero"
+										chan="$(P1)$(M34).LVIO"
+									}
+								}
+								rectangle {
+									object {
+										x=876
+										y=776
+										width=104
+										height=31
+									}
+									"basic attribute" {
+										clr=14
+										width=2
+									}
+									"dynamic attribute" {
+										vis="if not zero"
+										chan="$(P1)$(M34)_able.VAL"
+									}
+								}
+								rectangle {
+									object {
+										x=870
+										y=807
+										width=116
+										height=40
+									}
+									"basic attribute" {
+										clr=14
+										width=3
+									}
+								}
+								text {
+									object {
+										x=898
+										y=831
+										width=60
+										height=15
+									}
+									"basic attribute" {
+										clr=60
+										fill="outline"
+									}
+									"dynamic attribute" {
+										vis="if zero"
+										chan="$(P1)$(M34).DMOV"
+									}
+									textix="Moving"
+									align="horiz. centered"
+								}
+								text {
+									object {
+										x=898
+										y=837
+										width=60
+										height=10
+									}
+									"basic attribute" {
+										clr=30
+										fill="outline"
+									}
+									"dynamic attribute" {
+										vis="if not zero"
+										chan="$(P1)$(M34).SET"
+									}
+									textix="Calibrate"
+									align="horiz. centered"
+								}
+								"message button" {
+									object {
+										x=883
+										y=886
+										width=89
+										height=20
+									}
+									control {
+										chan="$(P1)$(M34).STOP"
+										clr=31
+										bclr=20
+									}
+									label="STOP"
+									press_msg="1"
+								}
+								"message button" {
+									object {
+										x=872
+										y=809
+										width=25
+										height=36
+									}
+									control {
+										chan="$(P1)$(M34).TWR"
+										clr=14
+										bclr=51
+									}
+									label="<"
+									press_msg="1"
+								}
+								"text entry" {
+									object {
+										x=898
+										y=809
+										width=60
+										height=20
+									}
+									control {
+										chan="$(P1)$(M34).TWV"
+										clr=14
+										bclr=51
+									}
+									limits {
+									}
+								}
+								"message button" {
+									object {
+										x=959
+										y=809
+										width=25
+										height=36
+									}
+									control {
+										chan="$(P1)$(M34).TWF"
+										clr=14
+										bclr=51
+									}
+									label=">"
+									press_msg="1"
+								}
+								"text entry" {
+									object {
+										x=879
+										y=779
+										width=98
+										height=25
+									}
+									control {
+										chan="$(P1)$(M34).VAL"
+										clr=14
+										bclr=51
+									}
+									limits {
+									}
+								}
+								rectangle {
+									object {
+										x=870
+										y=755
+										width=6
+										height=50
+									}
+									"basic attribute" {
+										clr=20
+									}
+									"dynamic attribute" {
+										vis="if not zero"
+										chan="$(P1)$(M34).LLS"
+									}
+								}
+								rectangle {
+									object {
+										x=980
+										y=755
+										width=6
+										height=50
+									}
+									"basic attribute" {
+										clr=20
+									}
+									"dynamic attribute" {
+										vis="if not zero"
+										chan="$(P1)$(M34).HLS"
+									}
+								}
+								"text update" {
+									object {
+										x=870
+										y=742
+										width=116
+										height=12
+									}
+									monitor {
+										chan="$(P1)$(M34).EGU"
+										clr=54
+										bclr=3
+									}
+									align="horiz. centered"
+									limits {
+									}
+								}
+								rectangle {
+									object {
+										x=870
+										y=730
+										width=116
+										height=12
+									}
+									"basic attribute" {
+										clr=54
+										width=2
+									}
+								}
+								text {
+									object {
+										x=870
+										y=731
+										width=116
+										height=10
+									}
+									"basic attribute" {
+										clr=0
+										fill="outline"
+									}
+									textix="($(P1)$(M34))"
+									align="horiz. centered"
+								}
+								rectangle {
+									object {
+										x=877
+										y=751
+										width=102
+										height=26
+									}
+									"basic attribute" {
+										clr=14
+										fill="outline"
+										width=2
+									}
+									"dynamic attribute" {
+										vis="if not zero"
+										chan="$(P1)$(M34).SET"
+									}
+								}
+								rectangle {
+									object {
+										x=879
+										y=753
+										width=98
+										height=21
+									}
+									"basic attribute" {
+										clr=30
+										fill="outline"
+										width=2
+									}
+									"dynamic attribute" {
+										vis="if not zero"
+										chan="$(P1)$(M34).SET"
+									}
+								}
+								"text update" {
+									object {
+										x=881
+										y=755
+										width=94
+										height=17
+									}
+									monitor {
+										chan="$(P1)$(M34).RBV"
+										clr=54
+										bclr=3
+									}
+									align="horiz. centered"
+									limits {
+									}
+								}
+								text {
+									object {
+										x=898
+										y=829
+										width=60
+										height=10
+									}
+									"basic attribute" {
+										clr=30
+										fill="outline"
+									}
+									"dynamic attribute" {
+										vis="if not zero"
+										chan="$(P1)$(M34).LVIO"
+									}
+									textix="Soft limit"
+									align="horiz. centered"
+								}
+								rectangle {
+									object {
+										x=876
+										y=776
+										width=104
+										height=31
+									}
+									"basic attribute" {
+										clr=20
+										style="dash"
+										fill="outline"
+										width=2
+									}
+									"dynamic attribute" {
+										vis="if not zero"
+										chan="$(P1)$(M34)_able.VAL"
+									}
+								}
+								"choice button" {
+									object {
+										x=883
+										y=847
+										width=89
+										height=20
+									}
+									control {
+										chan="$(P1)$(M34).SET"
+										clr=14
+										bclr=51
+									}
+									stacking="column"
+								}
+								"choice button" {
+									object {
+										x=883
+										y=867
+										width=89
+										height=20
+									}
+									control {
+										chan="$(P1)$(M34)_able.VAL"
+										clr=14
+										bclr=51
+									}
+									stacking="column"
+								}
+								"related display" {
+									object {
+										x=883
+										y=906
+										width=89
+										height=20
+									}
+									display[0] {
+										label="Debug"
+										name="motorx_all.adl"
+										args="P=$(P1), M=$(M34)"
+									}
+									clr=0
+									bclr=18
+									label="-Debug"
+								}
+							}
+						}
+						composite {
+							object {
+								x=990
+								y=710
+								width=116
+								height=216
+							}
+							"composite name"=""
+							children {
+								"text update" {
+									object {
+										x=990
+										y=710
+										width=116
+										height=20
+									}
+									monitor {
+										chan="$(P1)$(M35).DESC"
+										clr=54
+										bclr=0
+									}
+									align="horiz. centered"
+									limits {
+									}
+								}
+								rectangle {
+									object {
+										x=996
+										y=776
+										width=104
+										height=31
+									}
+									"basic attribute" {
+										clr=60
+										width=2
+									}
+									"dynamic attribute" {
+										vis="if zero"
+										chan="$(P1)$(M35).DMOV"
+									}
+								}
+								rectangle {
+									object {
+										x=996
+										y=776
+										width=104
+										height=31
+									}
+									"basic attribute" {
+										clr=30
+										width=2
+									}
+									"dynamic attribute" {
+										vis="if not zero"
+										chan="$(P1)$(M35).LVIO"
+									}
+								}
+								rectangle {
+									object {
+										x=996
+										y=776
+										width=104
+										height=31
+									}
+									"basic attribute" {
+										clr=14
+										width=2
+									}
+									"dynamic attribute" {
+										vis="if not zero"
+										chan="$(P1)$(M35)_able.VAL"
+									}
+								}
+								rectangle {
+									object {
+										x=990
+										y=807
+										width=116
+										height=40
+									}
+									"basic attribute" {
+										clr=14
+										width=3
+									}
+								}
+								text {
+									object {
+										x=1018
+										y=831
+										width=60
+										height=15
+									}
+									"basic attribute" {
+										clr=60
+										fill="outline"
+									}
+									"dynamic attribute" {
+										vis="if zero"
+										chan="$(P1)$(M35).DMOV"
+									}
+									textix="Moving"
+									align="horiz. centered"
+								}
+								text {
+									object {
+										x=1018
+										y=837
+										width=60
+										height=10
+									}
+									"basic attribute" {
+										clr=30
+										fill="outline"
+									}
+									"dynamic attribute" {
+										vis="if not zero"
+										chan="$(P1)$(M35).SET"
+									}
+									textix="Calibrate"
+									align="horiz. centered"
+								}
+								"message button" {
+									object {
+										x=1003
+										y=886
+										width=89
+										height=20
+									}
+									control {
+										chan="$(P1)$(M35).STOP"
+										clr=31
+										bclr=20
+									}
+									label="STOP"
+									press_msg="1"
+								}
+								"message button" {
+									object {
+										x=992
+										y=809
+										width=25
+										height=36
+									}
+									control {
+										chan="$(P1)$(M35).TWR"
+										clr=14
+										bclr=51
+									}
+									label="<"
+									press_msg="1"
+								}
+								"text entry" {
+									object {
+										x=1018
+										y=809
+										width=60
+										height=20
+									}
+									control {
+										chan="$(P1)$(M35).TWV"
+										clr=14
+										bclr=51
+									}
+									limits {
+									}
+								}
+								"message button" {
+									object {
+										x=1079
+										y=809
+										width=25
+										height=36
+									}
+									control {
+										chan="$(P1)$(M35).TWF"
+										clr=14
+										bclr=51
+									}
+									label=">"
+									press_msg="1"
+								}
+								"text entry" {
+									object {
+										x=999
+										y=779
+										width=98
+										height=25
+									}
+									control {
+										chan="$(P1)$(M35).VAL"
+										clr=14
+										bclr=51
+									}
+									limits {
+									}
+								}
+								rectangle {
+									object {
+										x=990
+										y=755
+										width=6
+										height=50
+									}
+									"basic attribute" {
+										clr=20
+									}
+									"dynamic attribute" {
+										vis="if not zero"
+										chan="$(P1)$(M35).LLS"
+									}
+								}
+								rectangle {
+									object {
+										x=1100
+										y=755
+										width=6
+										height=50
+									}
+									"basic attribute" {
+										clr=20
+									}
+									"dynamic attribute" {
+										vis="if not zero"
+										chan="$(P1)$(M35).HLS"
+									}
+								}
+								"text update" {
+									object {
+										x=990
+										y=742
+										width=116
+										height=12
+									}
+									monitor {
+										chan="$(P1)$(M35).EGU"
+										clr=54
+										bclr=3
+									}
+									align="horiz. centered"
+									limits {
+									}
+								}
+								rectangle {
+									object {
+										x=990
+										y=730
+										width=116
+										height=12
+									}
+									"basic attribute" {
+										clr=54
+										width=2
+									}
+								}
+								text {
+									object {
+										x=990
+										y=731
+										width=116
+										height=10
+									}
+									"basic attribute" {
+										clr=0
+										fill="outline"
+									}
+									textix="($(P1)$(M35))"
+									align="horiz. centered"
+								}
+								rectangle {
+									object {
+										x=997
+										y=751
+										width=102
+										height=26
+									}
+									"basic attribute" {
+										clr=14
+										fill="outline"
+										width=2
+									}
+									"dynamic attribute" {
+										vis="if not zero"
+										chan="$(P1)$(M35).SET"
+									}
+								}
+								rectangle {
+									object {
+										x=999
+										y=753
+										width=98
+										height=21
+									}
+									"basic attribute" {
+										clr=30
+										fill="outline"
+										width=2
+									}
+									"dynamic attribute" {
+										vis="if not zero"
+										chan="$(P1)$(M35).SET"
+									}
+								}
+								"text update" {
+									object {
+										x=1001
+										y=755
+										width=94
+										height=17
+									}
+									monitor {
+										chan="$(P1)$(M35).RBV"
+										clr=54
+										bclr=3
+									}
+									align="horiz. centered"
+									limits {
+									}
+								}
+								text {
+									object {
+										x=1018
+										y=829
+										width=60
+										height=10
+									}
+									"basic attribute" {
+										clr=30
+										fill="outline"
+									}
+									"dynamic attribute" {
+										vis="if not zero"
+										chan="$(P1)$(M35).LVIO"
+									}
+									textix="Soft limit"
+									align="horiz. centered"
+								}
+								rectangle {
+									object {
+										x=996
+										y=776
+										width=104
+										height=31
+									}
+									"basic attribute" {
+										clr=20
+										style="dash"
+										fill="outline"
+										width=2
+									}
+									"dynamic attribute" {
+										vis="if not zero"
+										chan="$(P1)$(M35)_able.VAL"
+									}
+								}
+								"choice button" {
+									object {
+										x=1004
+										y=847
+										width=89
+										height=20
+									}
+									control {
+										chan="$(P1)$(M35).SET"
+										clr=14
+										bclr=51
+									}
+									stacking="column"
+								}
+								"choice button" {
+									object {
+										x=1004
+										y=867
+										width=89
+										height=20
+									}
+									control {
+										chan="$(P1)$(M35)_able.VAL"
+										clr=14
+										bclr=51
+									}
+									stacking="column"
+								}
+								"related display" {
+									object {
+										x=1003
+										y=906
+										width=89
+										height=20
+									}
+									display[0] {
+										label="Debug"
+										name="motorx_all.adl"
+										args="P=$(P1), M=$(M35)"
+									}
+									clr=0
+									bclr=18
+									label="-Debug"
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+		rectangle {
+			object {
+				x=739
+				y=700
+				width=375
+				height=235
+			}
+			"basic attribute" {
+				clr=14
+				fill="outline"
+				width=5
+			}
+		}
+	}
+}
+composite {
+	object {
+		x=9
+		y=488
+		width=640
+		height=206
+	}
+	"composite name"=""
+	children {
+		"related display" {
+			object {
+				x=140
+				y=500
+				width=100
+				height=25
+			}
+			display[0] {
+				label="Detector status"
+				name="detector_status.adl"
+				args="AD=$(AD1),AD_CAM=$(AD1_CAM),AD_HDF=$(AD0_HDF),TS=$(TS),TS_R=$(TS_R),TS_BEAMLINE=$(TS_BEAMLINE),TSS=$(TSS),TSS_R=$(TSS_R)"
+			}
+			display[4] {
+				args=" "
+			}
+			clr=0
+			bclr=53
+			label="- Status"
+		}
+		text {
+			object {
+				x=40
+				y=500
+				width=100
+				height=25
+			}
+			"basic attribute" {
+				clr=14
+			}
+			textix="Camera"
+		}
+		"shell command" {
+			object {
+				x=40
+				y=530
+				width=100
+				height=25
+			}
+			command[0] {
+				label="imageJ start"
+				name="bash /home/beams/FACTUSER/bin/imagej.sh &"
+			}
+			clr=14
+			bclr=31
+			label="-ImageJ"
+		}
+		text {
+			object {
+				x=55
+				y=560
+				width=80
+				height=20
+			}
+			"basic attribute" {
+				clr=14
+			}
+			textix="Temp."
+			align="horiz. right"
+		}
+		rectangle {
+			object {
+				x=140
+				y=560
+				width=100
+				height=20
+			}
+			"basic attribute" {
+				clr=15
+			}
+			"dynamic attribute" {
+				vis="calc"
+				calc="A<45"
+				chan="$(AD1)$(AD1_CAM)TemperatureActual"
+			}
+		}
+		rectangle {
+			object {
+				x=140
+				y=560
+				width=100
+				height=20
+			}
+			"basic attribute" {
+				clr=20
+			}
+			"dynamic attribute" {
+				vis="calc"
+				calc="A>=45"
+				chan="$(AD1)$(AD1_CAM)TemperatureActual"
+			}
+		}
+		text {
+			object {
+				x=55
+				y=585
+				width=80
+				height=20
+			}
+			"basic attribute" {
+				clr=14
+			}
+			textix="Exposure"
+		}
+		"text entry" {
+			object {
+				x=140
+				y=585
+				width=100
+				height=20
+			}
+			control {
+				chan="$(AD1)$(AD1_CAM)AcquireTime"
+				clr=14
+				bclr=51
+			}
+			format="string"
+			limits {
+			}
+		}
+		"text update" {
+			object {
+				x=245
+				y=585
+				width=80
+				height=18
+			}
+			monitor {
+				chan="$(AD1)$(AD1_CAM)AcquireTime_RBV"
+				clr=54
+				bclr=4
+			}
+			limits {
+			}
+		}
+		text {
+			object {
+				x=20
+				y=635
+				width=70
+				height=20
+			}
+			"basic attribute" {
+				clr=14
+			}
+			textix="Acquire"
+			align="horiz. right"
+		}
+		text {
+			object {
+				x=110
+				y=615
+				width=100
+				height=20
+			}
+			"basic attribute" {
+				clr=30
+			}
+			"dynamic attribute" {
+				vis="if not zero"
+				calc="A"
+				chan="$(AD1)$(AD1_CAM)Acquire"
+			}
+			textix="Collecting"
+			align="horiz. centered"
+		}
+		text {
+			object {
+				x=140
+				y=615
+				width=40
+				height=20
+			}
+			"basic attribute" {
+				clr=63
+			}
+			"dynamic attribute" {
+				vis="if zero"
+				calc="A"
+				chan="$(AD1)$(AD1_CAM)Acquire"
+			}
+			textix="Done"
+			align="horiz. centered"
+		}
+		"message button" {
+			object {
+				x=95
+				y=635
+				width=59
+				height=20
+			}
+			control {
+				chan="$(AD1)$(AD1_CAM)Acquire"
+				clr=14
+				bclr=51
+			}
+			label="Start"
+			press_msg="1"
+		}
+		"message button" {
+			object {
+				x=160
+				y=635
+				width=59
+				height=20
+			}
+			control {
+				chan="$(AD1)$(AD1_CAM)Acquire"
+				clr=14
+				bclr=51
+			}
+			label="Stop"
+			press_msg="0"
+		}
+		text {
+			object {
+				x=230
+				y=635
+				width=40
+				height=16
+			}
+			"basic attribute" {
+				clr=14
+			}
+			textix="size "
+			align="horiz. right"
+		}
+		"text update" {
+			object {
+				x=265
+				y=635
+				width=50
+				height=20
+			}
+			monitor {
+				chan="$(AD1)$(AD1_CAM)SizeX_RBV"
+				clr=54
+				bclr=4
+			}
+			limits {
+			}
+		}
+		"text update" {
+			object {
+				x=320
+				y=635
+				width=50
+				height=20
+			}
+			monitor {
+				chan="$(AD1)$(AD1_CAM)SizeY_RBV"
+				clr=54
+				bclr=4
+			}
+			limits {
+			}
+		}
+		"related display" {
+			object {
+				x=140
+				y=530
+				width=100
+				height=25
+			}
+			display[0] {
+				label="Vieworks VP-61MX"
+				name="ADEuresys.adl"
+				args="P=19bmVieworks:, R=cam1:, C=ViewWorks_VP61MX"
+			}
+			clr=14
+			bclr=31
+			label="-Detector"
+		}
+		text {
+			object {
+				x=243
+				y=508
+				width=150
+				height=15
+			}
+			"basic attribute" {
+				clr=20
+			}
+			textix="$(AD1)$(AD1_CAM)"
+		}
+		rectangle {
+			object {
+				x=9
+				y=488
+				width=640
+				height=206
+			}
+			"basic attribute" {
+				clr=14
+				fill="outline"
+				width=5
+			}
+			"dynamic attribute" {
+				chan="19bm:TomoScan:"
+			}
+		}
+		"text update" {
+			object {
+				x=245
+				y=560
+				width=80
+				height=18
+			}
+			monitor {
+				chan="$(AD1)$(AD1_CAM)TemperatureActual"
+				clr=54
+				bclr=4
+			}
+			limits {
+			}
+		}
+		"text update" {
+			object {
+				x=220
+				y=618
+				width=81
+				height=18
+			}
+			monitor {
+				chan="$(AD1)$(AD1_CAM)NumImagesCounter_RBV"
+				clr=54
+				bclr=4
+			}
+			limits {
+			}
+		}
+		composite {
+			object {
+				x=412
+				y=493
+				width=116
+				height=196
+			}
+			"composite name"=""
+			children {
+				"text update" {
+					object {
+						x=412
+						y=493
+						width=116
+						height=20
+					}
+					monitor {
+						chan="$(P1)$(M36).DESC"
+						clr=54
+						bclr=0
+					}
+					align="horiz. centered"
+					limits {
+					}
+				}
+				rectangle {
+					object {
+						x=418
+						y=559
+						width=104
+						height=31
+					}
+					"basic attribute" {
+						clr=60
+						width=2
+					}
+					"dynamic attribute" {
+						vis="if zero"
+						chan="$(P1)$(M36).DMOV"
+					}
+				}
+				rectangle {
+					object {
+						x=418
+						y=559
+						width=104
+						height=31
+					}
+					"basic attribute" {
+						clr=30
+						width=2
+					}
+					"dynamic attribute" {
+						vis="if not zero"
+						chan="$(P1)$(M36).LVIO"
+					}
+				}
+				rectangle {
+					object {
+						x=418
+						y=559
+						width=104
+						height=31
+					}
+					"basic attribute" {
+						clr=14
+						width=2
+					}
+					"dynamic attribute" {
+						vis="if not zero"
+						chan="$(P1)$(M36)_able.VAL"
+					}
+				}
+				rectangle {
+					object {
+						x=412
+						y=590
+						width=116
+						height=40
+					}
+					"basic attribute" {
+						clr=14
+						width=3
+					}
+				}
+				text {
+					object {
+						x=440
+						y=614
+						width=60
+						height=15
+					}
+					"basic attribute" {
+						clr=60
+						fill="outline"
+					}
+					"dynamic attribute" {
+						vis="if zero"
+						chan="$(P1)$(M36).DMOV"
+					}
+					textix="Moving"
+					align="horiz. centered"
+				}
+				text {
+					object {
+						x=440
+						y=620
+						width=60
+						height=10
+					}
+					"basic attribute" {
+						clr=30
+						fill="outline"
+					}
+					"dynamic attribute" {
+						vis="if not zero"
+						chan="$(P1)$(M36).SET"
+					}
+					textix="Calibrate"
+					align="horiz. centered"
+				}
+				"message button" {
+					object {
+						x=425
+						y=669
+						width=43
+						height=20
+					}
+					control {
+						chan="$(P1)$(M36).STOP"
+						clr=31
+						bclr=20
+					}
+					label="STOP"
+					press_msg="1"
+				}
+				"message button" {
+					object {
+						x=414
+						y=592
+						width=25
+						height=36
+					}
+					control {
+						chan="$(P1)$(M36).TWR"
+						clr=14
+						bclr=51
+					}
+					label="<"
+					press_msg="1"
+				}
+				"text entry" {
+					object {
+						x=440
+						y=592
+						width=60
+						height=20
+					}
+					control {
+						chan="$(P1)$(M36).TWV"
+						clr=14
+						bclr=51
+					}
+					limits {
+					}
+				}
+				"message button" {
+					object {
+						x=501
+						y=592
+						width=25
+						height=36
+					}
+					control {
+						chan="$(P1)$(M36).TWF"
+						clr=14
+						bclr=51
+					}
+					label=">"
+					press_msg="1"
+				}
+				"text entry" {
+					object {
+						x=421
+						y=562
+						width=98
+						height=25
+					}
+					control {
+						chan="$(P1)$(M36).VAL"
+						clr=14
+						bclr=51
+					}
+					limits {
+					}
+				}
+				rectangle {
+					object {
+						x=412
+						y=538
+						width=6
+						height=50
+					}
+					"basic attribute" {
+						clr=20
+					}
+					"dynamic attribute" {
+						vis="if not zero"
+						chan="$(P1)$(M36).LLS"
+					}
+				}
+				rectangle {
+					object {
+						x=522
+						y=538
+						width=6
+						height=50
+					}
+					"basic attribute" {
+						clr=20
+					}
+					"dynamic attribute" {
+						vis="if not zero"
+						chan="$(P1)$(M36).HLS"
+					}
+				}
+				"text update" {
+					object {
+						x=412
+						y=525
+						width=116
+						height=12
+					}
+					monitor {
+						chan="$(P1)$(M36).EGU"
+						clr=54
+						bclr=3
+					}
+					align="horiz. centered"
+					limits {
+					}
+				}
+				rectangle {
+					object {
+						x=412
+						y=513
+						width=116
+						height=12
+					}
+					"basic attribute" {
+						clr=54
+						width=2
+					}
+				}
+				text {
+					object {
+						x=412
+						y=514
+						width=116
+						height=10
+					}
+					"basic attribute" {
+						clr=0
+						fill="outline"
+					}
+					textix="($(P1)$(M36))"
+					align="horiz. centered"
+				}
+				rectangle {
+					object {
+						x=419
+						y=534
+						width=102
+						height=26
+					}
+					"basic attribute" {
+						clr=14
+						fill="outline"
+						width=2
+					}
+					"dynamic attribute" {
+						vis="if not zero"
+						chan="$(P1)$(M36).SET"
+					}
+				}
+				rectangle {
+					object {
+						x=421
+						y=536
+						width=98
+						height=21
+					}
+					"basic attribute" {
+						clr=30
+						fill="outline"
+						width=2
+					}
+					"dynamic attribute" {
+						vis="if not zero"
+						chan="$(P1)$(M36).SET"
+					}
+				}
+				"text update" {
+					object {
+						x=423
+						y=538
+						width=94
+						height=17
+					}
+					monitor {
+						chan="$(P1)$(M36).RBV"
+						clr=54
+						bclr=3
+					}
+					align="horiz. centered"
+					limits {
+					}
+				}
+				text {
+					object {
+						x=440
+						y=612
+						width=60
+						height=10
+					}
+					"basic attribute" {
+						clr=30
+						fill="outline"
+					}
+					"dynamic attribute" {
+						vis="if not zero"
+						chan="$(P1)$(M36).LVIO"
+					}
+					textix="Soft limit"
+					align="horiz. centered"
+				}
+				rectangle {
+					object {
+						x=418
+						y=559
+						width=104
+						height=31
+					}
+					"basic attribute" {
+						clr=20
+						style="dash"
+						fill="outline"
+						width=2
+					}
+					"dynamic attribute" {
+						vis="if not zero"
+						chan="$(P1)$(M36)_able.VAL"
+					}
+				}
+				"choice button" {
+					object {
+						x=426
+						y=630
+						width=89
+						height=20
+					}
+					control {
+						chan="$(P1)$(M36).SET"
+						clr=14
+						bclr=51
+					}
+					stacking="column"
+				}
+				"choice button" {
+					object {
+						x=426
+						y=650
+						width=89
+						height=20
+					}
+					control {
+						chan="$(P1)$(M36)_able.VAL"
+						clr=14
+						bclr=51
+					}
+					stacking="column"
+				}
+				"related display" {
+					object {
+						x=470
+						y=669
+						width=44
+						height=20
+					}
+					display[0] {
+						label="Debug"
+						name="motorx_all.adl"
+						args="P=$(P1), M=$(M36)"
+					}
+					clr=0
+					bclr=18
+					label="-Debug"
+				}
+			}
+		}
+		composite {
+			object {
+				x=532
+				y=493
+				width=116
+				height=196
+			}
+			"composite name"=""
+			children {
+				"text update" {
+					object {
+						x=532
+						y=493
+						width=116
+						height=20
+					}
+					monitor {
+						chan="$(P1)$(M37).DESC"
+						clr=54
+						bclr=0
+					}
+					align="horiz. centered"
+					limits {
+					}
+				}
+				rectangle {
+					object {
+						x=538
+						y=559
+						width=104
+						height=31
+					}
+					"basic attribute" {
+						clr=60
+						width=2
+					}
+					"dynamic attribute" {
+						vis="if zero"
+						chan="$(P1)$(M37).DMOV"
+					}
+				}
+				rectangle {
+					object {
+						x=538
+						y=559
+						width=104
+						height=31
+					}
+					"basic attribute" {
+						clr=30
+						width=2
+					}
+					"dynamic attribute" {
+						vis="if not zero"
+						chan="$(P1)$(M37).LVIO"
+					}
+				}
+				rectangle {
+					object {
+						x=538
+						y=559
+						width=104
+						height=31
+					}
+					"basic attribute" {
+						clr=14
+						width=2
+					}
+					"dynamic attribute" {
+						vis="if not zero"
+						chan="$(P1)$(M37)_able.VAL"
+					}
+				}
+				rectangle {
+					object {
+						x=532
+						y=590
+						width=116
+						height=40
+					}
+					"basic attribute" {
+						clr=14
+						width=3
+					}
+				}
+				text {
+					object {
+						x=560
+						y=614
+						width=60
+						height=15
+					}
+					"basic attribute" {
+						clr=60
+						fill="outline"
+					}
+					"dynamic attribute" {
+						vis="if zero"
+						chan="$(P1)$(M37).DMOV"
+					}
+					textix="Moving"
+					align="horiz. centered"
+				}
+				text {
+					object {
+						x=560
+						y=620
+						width=60
+						height=10
+					}
+					"basic attribute" {
+						clr=30
+						fill="outline"
+					}
+					"dynamic attribute" {
+						vis="if not zero"
+						chan="$(P1)$(M37).SET"
+					}
+					textix="Calibrate"
+					align="horiz. centered"
+				}
+				"message button" {
+					object {
+						x=545
+						y=669
+						width=43
+						height=20
+					}
+					control {
+						chan="$(P1)$(M37).STOP"
+						clr=31
+						bclr=20
+					}
+					label="STOP"
+					press_msg="1"
+				}
+				"message button" {
+					object {
+						x=534
+						y=592
+						width=25
+						height=36
+					}
+					control {
+						chan="$(P1)$(M37).TWR"
+						clr=14
+						bclr=51
+					}
+					label="<"
+					press_msg="1"
+				}
+				"text entry" {
+					object {
+						x=560
+						y=592
+						width=60
+						height=20
+					}
+					control {
+						chan="$(P1)$(M37).TWV"
+						clr=14
+						bclr=51
+					}
+					limits {
+					}
+				}
+				"message button" {
+					object {
+						x=621
+						y=592
+						width=25
+						height=36
+					}
+					control {
+						chan="$(P1)$(M37).TWF"
+						clr=14
+						bclr=51
+					}
+					label=">"
+					press_msg="1"
+				}
+				"text entry" {
+					object {
+						x=541
+						y=562
+						width=98
+						height=25
+					}
+					control {
+						chan="$(P1)$(M37).VAL"
+						clr=14
+						bclr=51
+					}
+					limits {
+					}
+				}
+				rectangle {
+					object {
+						x=532
+						y=538
+						width=6
+						height=50
+					}
+					"basic attribute" {
+						clr=20
+					}
+					"dynamic attribute" {
+						vis="if not zero"
+						chan="$(P1)$(M37).LLS"
+					}
+				}
+				rectangle {
+					object {
+						x=642
+						y=538
+						width=6
+						height=50
+					}
+					"basic attribute" {
+						clr=20
+					}
+					"dynamic attribute" {
+						vis="if not zero"
+						chan="$(P1)$(M37).HLS"
+					}
+				}
+				"text update" {
+					object {
+						x=532
+						y=525
+						width=116
+						height=12
+					}
+					monitor {
+						chan="$(P1)$(M37).EGU"
+						clr=54
+						bclr=3
+					}
+					align="horiz. centered"
+					limits {
+					}
+				}
+				rectangle {
+					object {
+						x=532
+						y=513
+						width=116
+						height=12
+					}
+					"basic attribute" {
+						clr=54
+						width=2
+					}
+				}
+				text {
+					object {
+						x=532
+						y=514
+						width=116
+						height=10
+					}
+					"basic attribute" {
+						clr=0
+						fill="outline"
+					}
+					textix="($(P1)$(M37))"
+					align="horiz. centered"
+				}
+				rectangle {
+					object {
+						x=539
+						y=534
+						width=102
+						height=26
+					}
+					"basic attribute" {
+						clr=14
+						fill="outline"
+						width=2
+					}
+					"dynamic attribute" {
+						vis="if not zero"
+						chan="$(P1)$(M37).SET"
+					}
+				}
+				rectangle {
+					object {
+						x=541
+						y=536
+						width=98
+						height=21
+					}
+					"basic attribute" {
+						clr=30
+						fill="outline"
+						width=2
+					}
+					"dynamic attribute" {
+						vis="if not zero"
+						chan="$(P1)$(M37).SET"
+					}
+				}
+				"text update" {
+					object {
+						x=543
+						y=538
+						width=94
+						height=17
+					}
+					monitor {
+						chan="$(P1)$(M37).RBV"
+						clr=54
+						bclr=3
+					}
+					align="horiz. centered"
+					limits {
+					}
+				}
+				text {
+					object {
+						x=560
+						y=612
+						width=60
+						height=10
+					}
+					"basic attribute" {
+						clr=30
+						fill="outline"
+					}
+					"dynamic attribute" {
+						vis="if not zero"
+						chan="$(P1)$(M37).LVIO"
+					}
+					textix="Soft limit"
+					align="horiz. centered"
+				}
+				rectangle {
+					object {
+						x=538
+						y=559
+						width=104
+						height=31
+					}
+					"basic attribute" {
+						clr=20
+						style="dash"
+						fill="outline"
+						width=2
+					}
+					"dynamic attribute" {
+						vis="if not zero"
+						chan="$(P1)$(M37)_able.VAL"
+					}
+				}
+				"choice button" {
+					object {
+						x=546
+						y=630
+						width=89
+						height=20
+					}
+					control {
+						chan="$(P1)$(M37).SET"
+						clr=14
+						bclr=51
+					}
+					stacking="column"
+				}
+				"choice button" {
+					object {
+						x=546
+						y=650
+						width=89
+						height=20
+					}
+					control {
+						chan="$(P1)$(M37)_able.VAL"
+						clr=14
+						bclr=51
+					}
+					stacking="column"
+				}
+				"related display" {
+					object {
+						x=590
+						y=669
+						width=44
+						height=20
+					}
+					display[0] {
+						label="Debug"
+						name="motorx_all.adl"
+						args="P=$(P1), M=$(M37)"
+					}
+					clr=0
+					bclr=18
+					label="-Debug"
+				}
+			}
+		}
+	}
+}
+composite {
+	object {
+		x=797
+		y=239
+		width=317
+		height=205
+	}
+	"composite name"=""
+	children {
+		rectangle {
+			object {
+				x=803
+				y=244
+				width=310
+				height=20
+			}
+			"basic attribute" {
+				clr=2
+			}
+		}
+		text {
+			object {
+				x=960
+				y=244
+				width=60
+				height=20
+			}
+			"basic attribute" {
+				clr=54
+			}
+			textix="Optics"
+			align="horiz. right"
+		}
+		text {
+			object {
+				x=805
+				y=394
+				width=135
+				height=15
+			}
+			"basic attribute" {
+				clr=14
+			}
+			textix="Tube length(mm)"
+			align="horiz. right"
+		}
+		text {
+			object {
+				x=805
+				y=269
+				width=99
+				height=15
+			}
+			"basic attribute" {
+				clr=14
+			}
+			textix="Scint. type"
+			align="horiz. right"
+		}
+		text {
+			object {
+				x=805
+				y=294
+				width=117
+				height=15
+			}
+			"basic attribute" {
+				clr=14
+			}
+			textix="Thickness(um)"
+			align="horiz. right"
+		}
+		text {
+			object {
+				x=805
+				y=319
+				width=135
+				height=15
+			}
+			"basic attribute" {
+				clr=14
+			}
+			textix="Image pixel(um)"
+			align="horiz. right"
+		}
+		text {
+			object {
+				x=805
+				y=344
+				width=144
+				height=15
+			}
+			"basic attribute" {
+				clr=14
+			}
+			textix="Detector pixel(um)"
+		}
+		text {
+			object {
+				x=805
+				y=369
+				width=108
+				height=15
+			}
+			"basic attribute" {
+				clr=14
+			}
+			textix="Lens mag.(x)"
+			align="horiz. right"
+		}
+		"text entry" {
+			object {
+				x=989
+				y=291
+				width=120
+				height=20
+			}
+			control {
+				chan="$(P)$(R)ScintillatorThickness"
+				clr=14
+				bclr=51
+			}
+			format="string"
+			limits {
+			}
+		}
+		"text entry" {
+			object {
+				x=989
+				y=266
+				width=120
+				height=20
+			}
+			control {
+				chan="$(P)$(R)ScintillatorType"
+				clr=14
+				bclr=51
+			}
+			format="string"
+			limits {
+			}
+		}
+		"text entry" {
+			object {
+				x=989
+				y=341
+				width=120
+				height=20
+			}
+			control {
+				chan="$(P)$(R)DetectorPixelSize"
+				clr=14
+				bclr=51
+			}
+			format="string"
+			limits {
+			}
+		}
+		"text entry" {
+			object {
+				x=989
+				y=366
+				width=120
+				height=20
+			}
+			control {
+				chan="$(P)$(R)CameraObjective"
+				clr=14
+				bclr=51
+			}
+			format="string"
+			limits {
+			}
+		}
+		"text entry" {
+			object {
+				x=989
+				y=391
+				width=120
+				height=20
+			}
+			control {
+				chan="$(P)$(R)CameraTubeLength"
+				clr=14
+				bclr=51
+			}
+			format="string"
+			limits {
+			}
+		}
+		"text entry" {
+			object {
+				x=989
+				y=316
+				width=120
+				height=20
+			}
+			control {
+				chan="$(P)$(R)ImagePixelSize"
+				clr=14
+				bclr=51
+			}
+			format="string"
+			limits {
+			}
+		}
+		rectangle {
+			object {
+				x=797
+				y=239
+				width=317
+				height=205
+			}
+			"basic attribute" {
+				clr=14
+				fill="outline"
+				width=5
+			}
+		}
+		text {
+			object {
+				x=801
+				y=247
+				width=125
+				height=15
+			}
+			"basic attribute" {
+				clr=20
+			}
+			textix="$(P)$(R)"
+		}
+		text {
+			object {
+				x=806
+				y=416
+				width=200
+				height=15
+			}
+			"basic attribute" {
+				clr=14
+			}
+			textix="Sample-Detector (mm)"
+		}
+		"text update" {
+			object {
+				x=989
+				y=416
+				width=120
+				height=20
+			}
+			monitor {
+				chan="$(P1)$(M35).RBV"
+				clr=54
+				bclr=4
+			}
+			format="string"
+			limits {
+			}
+		}
+	}
+}
+composite {
+	object {
+		x=332
+		y=10
+		width=495
+		height=185
+	}
+	"composite name"=""
+	children {
+		text {
+			object {
+				x=337
+				y=148
+				width=160
+				height=18
+			}
+			"basic attribute" {
+				clr=54
+			}
+			textix="RF BPM V Angle :"
+		}
+		"text update" {
+			object {
+				x=524
+				y=148
+				width=200
+				height=20
+			}
+			monitor {
+				chan="S19:BM:SrcPt:VAngleM"
+				clr=54
+				bclr=2
+			}
+			align="horiz. centered"
+			limits {
+			}
+		}
+		"text update" {
+			object {
+				x=524
+				y=82
+				width=250
+				height=20
+			}
+			monitor {
+				chan="S:DesiredMode"
+				clr=14
+				bclr=2
+			}
+			align="horiz. centered"
+			limits {
+			}
+		}
+		"text update" {
+			object {
+				x=524
+				y=104
+				width=200
+				height=20
+			}
+			monitor {
+				chan="S:ActualMode"
+				clr=14
+				bclr=2
+			}
+			align="horiz. centered"
+			limits {
+			}
+		}
+		text {
+			object {
+				x=337
+				y=104
+				width=160
+				height=18
+			}
+			"basic attribute" {
+				clr=54
+			}
+			textix="Operating Mode :"
+			align="horiz. right"
+		}
+		text {
+			object {
+				x=337
+				y=82
+				width=160
+				height=18
+			}
+			"basic attribute" {
+				clr=54
+			}
+			textix="Machine Status : "
+		}
+		rectangle {
+			object {
+				x=332
+				y=10
+				width=495
+				height=185
+			}
+			"basic attribute" {
+				clr=14
+				fill="outline"
+				width=4
+			}
+		}
+		composite {
+			object {
+				x=337
+				y=38
+				width=430
+				height=20
+			}
+			"composite name"=""
+			children {
+				text {
+					object {
+						x=337
+						y=38
+						width=75
+						height=18
+					}
+					"basic attribute" {
+						clr=14
+					}
+					textix="Injection Status:"
+				}
+				text {
+					object {
+						x=527
+						y=38
+						width=240
+						height=20
+					}
+					"basic attribute" {
+						clr=63
+					}
+					"dynamic attribute" {
+						vis="calc"
+						calc="A=2"
+						chan="S-INJ:InjectionOperationM.VAL"
+					}
+					textix="Swapout in Progress"
+					align="horiz. centered"
+				}
+				text {
+					object {
+						x=527
+						y=38
+						width=240
+						height=20
+					}
+					"basic attribute" {
+						clr=54
+					}
+					"dynamic attribute" {
+						vis="calc"
+						calc="A=4"
+						chan="S-INJ:InjectionOperationM.VAL"
+					}
+					textix="Stored Beam"
+					align="horiz. centered"
+				}
+				text {
+					object {
+						x=527
+						y=38
+						width=240
+						height=20
+					}
+					"basic attribute" {
+						clr=20
+					}
+					"dynamic attribute" {
+						vis="calc"
+						calc="A=3 || A=0"
+						chan="S-INJ:InjectionOperationM.VAL"
+					}
+					textix="Waitng for Injection"
+					align="horiz. centered"
+				}
+			}
+		}
+		oval {
+			object {
+				x=773
+				y=40
+				width=44
+				height=15
+			}
+			"basic attribute" {
+				clr=20
+			}
+			"dynamic attribute" {
+				vis="if not zero"
+				chan="S-INJ:InjectionOccurredM"
+			}
+		}
+		text {
+			object {
+				x=614
+				y=60
+				width=100
+				height=18
+			}
+			"basic attribute" {
+				clr=14
+			}
+			textix="Swapout In:"
+		}
+		"text update" {
+			object {
+				x=727
+				y=60
+				width=40
+				height=20
+			}
+			monitor {
+				chan="S-INJ:InjectionPeriodCounterM"
+				clr=14
+				bclr=55
+			}
+			align="horiz. centered"
+			limits {
+			}
+		}
+		text {
+			object {
+				x=337
+				y=60
+				width=160
+				height=18
+			}
+			"basic attribute" {
+				clr=14
+			}
+			textix="Swapout Every :"
+			align="horiz. right"
+		}
+		text {
+			object {
+				x=561
+				y=62
+				width=40
+				height=15
+			}
+			"basic attribute" {
+				clr=14
+			}
+			textix="s"
+		}
+		"text update" {
+			object {
+				x=512
+				y=60
+				width=40
+				height=20
+			}
+			monitor {
+				chan="S-INJ:InjectionPeriodRequestC"
+				clr=14
+				bclr=55
+			}
+			align="horiz. centered"
+			limits {
+			}
+		}
+		text {
+			object {
+				x=772
+				y=62
+				width=40
+				height=15
+			}
+			"basic attribute" {
+				clr=14
+			}
+			textix="s"
+		}
+		rectangle {
+			object {
+				x=525
+				y=126
+				width=200
+				height=20
+			}
+			"basic attribute" {
+				clr=15
+			}
+			"dynamic attribute" {
+				vis="if not zero"
+				chan="RF-ACIS:FePermit:Sect1To35IdM"
+			}
+		}
+		rectangle {
+			object {
+				x=524
+				y=126
+				width=200
+				height=20
+			}
+			"basic attribute" {
+				clr=20
+			}
+			"dynamic attribute" {
+				vis="if zero"
+				chan="RF-ACIS:FePermit:Sect1To35IdM"
+			}
+		}
+		text {
+			object {
+				x=337
+				y=126
+				width=160
+				height=18
+			}
+			"basic attribute" {
+				clr=54
+			}
+			textix="Shutter Status :"
+			align="horiz. right"
+		}
+		text {
+			object {
+				x=546
+				y=126
+				width=150
+				height=18
+			}
+			"basic attribute" {
+				clr=14
+			}
+			"dynamic attribute" {
+				vis="if not zero"
+				chan="RF-ACIS:FePermit:Sect1To35IdM.RVAL"
+			}
+			textix="Shutters Enabled"
+			align="horiz. centered"
+		}
+		text {
+			object {
+				x=539
+				y=126
+				width=170
+				height=18
+			}
+			"basic attribute" {
+				clr=14
+			}
+			"dynamic attribute" {
+				vis="if zero"
+				chan="RF-ACIS:FePermit:Sect1To35IdM"
+			}
+			textix="Shutters Disabled"
+			align="horiz. centered"
+		}
+		text {
+			object {
+				x=337
+				y=16
+				width=75
+				height=18
+			}
+			"basic attribute" {
+				clr=14
+			}
+			textix="Current:"
+		}
+		"text update" {
+			object {
+				x=422
+				y=16
+				width=120
+				height=20
+			}
+			monitor {
+				chan="S-DCCT:CurrentM"
+				clr=14
+				bclr=2
+			}
+			align="horiz. centered"
+			limits {
+			}
+		}
+		text {
+			object {
+				x=549
+				y=18
+				width=20
+				height=15
+			}
+			"basic attribute" {
+				clr=14
+			}
+			textix="ma"
+		}
+		text {
+			object {
+				x=579
+				y=16
+				width=75
+				height=18
+			}
+			"basic attribute" {
+				clr=14
+			}
+			textix="Lifetime:"
+		}
+		"text update" {
+			object {
+				x=677
+				y=16
+				width=74
+				height=20
+			}
+			monitor {
+				chan="S-DCCT:LifetimeM"
+				clr=14
+				bclr=2
+			}
+			align="horiz. centered"
+			format="compact"
+			limits {
+			}
+		}
+		text {
+			object {
+				x=757
+				y=18
+				width=60
+				height=15
+			}
+			"basic attribute" {
+				clr=14
+			}
+			textix="Minutes"
+		}
+		text {
+			object {
+				x=337
+				y=170
+				width=160
+				height=18
+			}
+			"basic attribute" {
+				clr=54
+			}
+			textix="XBPM1 V Position :"
+		}
+		"text update" {
+			object {
+				x=524
+				y=170
+				width=200
+				height=20
+			}
+			monitor {
+				chan="S19BMFE-XBPM:P1:y"
+				clr=14
+				bclr=2
+			}
+			align="horiz. centered"
+			limits {
+			}
+		}
+		text {
+			object {
+				x=740
+				y=172
+				width=60
+				height=15
+			}
+			"basic attribute" {
+				clr=14
+			}
+			textix="Microns"
+		}
+		text {
+			object {
+				x=740
+				y=150
+				width=60
+				height=15
+			}
+			"basic attribute" {
+				clr=14
+			}
+			textix="Microrad"
+		}
+	}
+}
+composite {
+	object {
+		x=1165
+		y=241
+		width=180
+		height=450
+	}
+	"composite name"=""
+	children {
+		text {
+			object {
+				x=1194
+				y=481
+				width=130
+				height=12
+			}
+			"basic attribute" {
+				clr=20
+			}
+			textix="TomoScan uses"
+		}
+		"text update" {
+			object {
+				x=1194
+				y=493
+				width=130
+				height=13
+			}
+			monitor {
+				chan="$(P)$(R)CameraPVPrefix"
+				clr=20
+				bclr=3
+			}
+			format="string"
+			limits {
+			}
+		}
+		composite {
+			object {
+				x=1208
+				y=649
+				width=83
+				height=29
+			}
+			"composite name"=""
+			children {
+				text {
+					object {
+						x=1211
+						y=649
+						width=80
+						height=26
+					}
+					"basic attribute" {
+						clr=54
+					}
+					"dynamic attribute" {
+						vis="if not zero"
+						chan="19bmSoft:alldoneBlink.VAL"
+					}
+					textix="Moving"
+				}
+				text {
+					object {
+						x=1208
+						y=652
+						width=80
+						height=26
+					}
+					"basic attribute" {
+						clr=20
+					}
+					"dynamic attribute" {
+						vis="if zero"
+						chan="19bmSoft:alldone.VAL"
+					}
+					textix="Moving"
+				}
+			}
+		}
+		"message button" {
+			object {
+				x=1177
+				y=589
+				width=150
+				height=50
+			}
+			control {
+				chan="19bmSoft:allstop.VAL"
+				clr=30
+				bclr=20
+			}
+			label="All Stop"
+			press_msg="1"
+		}
+		rectangle {
+			object {
+				x=1165
+				y=241
+				width=180
+				height=450
+			}
+			"basic attribute" {
+				clr=14
+				fill="outline"
+				width=5
+			}
+		}
+		text {
+			object {
+				x=1185
+				y=251
+				width=140
+				height=18
+			}
+			"basic attribute" {
+				clr=54
+			}
+			textix="Beamline Controls"
+			align="horiz. centered"
+		}
+		"related display" {
+			object {
+				x=1194
+				y=316
+				width=120
+				height=25
+			}
+			display[0] {
+				label="Slit motors"
+				name="SlitMotors.adl"
+				args="P1=$(P1), M20=$(M20), M21=$(M21), M22=$(M22), M23=$(M23)"
+			}
+			clr=14
+			bclr=31
+			label="-Slit motors"
+		}
+		"related display" {
+			object {
+				x=1194
+				y=351
+				width=120
+				height=25
+			}
+			display[0] {
+				label="Filters"
+				name="19bm_filters.adl"
+				args="P=$(P1)"
+			}
+			clr=14
+			bclr=31
+			label="-Filters"
+		}
+		"related display" {
+			object {
+				x=1194
+				y=385
+				width=120
+				height=25
+			}
+			display[0] {
+				label="Hexapod motors"
+				name="HexapodMotors.adl"
+				args="P3=$(P3)"
+			}
+			display[1] {
+				label="Enable/Disable"
+				name="hexapodEnable.adl"
+				args="P=$(P3)"
+			}
+			clr=14
+			bclr=31
+			label="-Hexapod motors"
+		}
+		"related display" {
+			object {
+				x=1194
+				y=456
+				width=120
+				height=25
+			}
+			display[0] {
+				label="TomoScan"
+				name="tomoScan.adl"
+				args="P=$(TS), R=$(TS_R), BEAMLINE=$(TS_BEAMLINE)"
+			}
+			clr=14
+			bclr=31
+			label="-TomoScan"
+		}
+		"shell command" {
+			object {
+				x=1194
+				y=509
+				width=120
+				height=25
+			}
+			command[0] {
+				label="IOCs"
+				name="medm -x /home/beams/FACTUSER/bin/adl/iocs_start.adl &"
+			}
+			clr=0
+			bclr=49
+			label="-IOCs"
+		}
+		"shell command" {
+			object {
+				x=1194
+				y=543
+				width=120
+				height=25
+			}
+			command[0] {
+				label="Camera 1"
+				name="firefox http://10.54.129.31 &"
+			}
+			command[1] {
+				label="Camera 2"
+				name="firefox http://10.54.129.32 &"
+			}
+			command[2] {
+				label="Camera 3"
+				name="firefox http://10.54.129.33 &"
+			}
+			clr=0
+			bclr=49
+			label="-    WebCam"
+		}
+		"related display" {
+			object {
+				x=1194
+				y=281
+				width=120
+				height=25
+			}
+			display[0] {
+				label="White Beam Slits"
+				name="WhiteBeamSlits.adl"
+				args="P1=$(P1)"
+			}
+			clr=14
+			bclr=51
+			label="WB Slits"
+		}
+		"related display" {
+			object {
+				x=1194
+				y=420
+				width=120
+				height=25
+			}
+			display[0] {
+				label="Full Menu"
+				name="softGlueZynqMenu.adl"
+				args="P=$(P4), H=$(H)"
+			}
+			display[1] {
+				label="Gate&Delay"
+				name="softGlueZynq_GateDly.adl"
+				args="P=$(P4), H=$(H), N=1"
+			}
+			display[2] {
+				label="All"
+				name="softGlueZynqAll.adl"
+				args="P=$(P4), H=$(H)"
+			}
+			clr=14
+			bclr=31
+			label="-softGlueZynq"
 		}
 	}
 }

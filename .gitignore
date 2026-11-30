@@ -14,6 +14,15 @@ set_viktor
 # tracked copy only diverges from the screen it was taken from.
 *_BAK.adl
 
+# Local scratch holding areas for retired files -- medm screens we have moved
+# aside, Alan's original start_tomo, etc.  Kept out of the repo for the same
+# reason as *_BAK.adl.
+tmp_old/
+
+# Dated snapshots of individual screens (e.g. iocs_start_old112526.adl).
+# Same rule: git history is the backup.
+*_old[0-9]*.adl
+
 # Vim swap files.  One was sitting in the working tree while its script was
 # still open in an editor.
 *.swp
