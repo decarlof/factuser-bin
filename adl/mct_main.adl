@@ -5,8 +5,8 @@ file {
 }
 display {
 	object {
-		x=2138
-		y=85
+		x=1350
+		y=81
 		width=1370
 		height=950
 	}
@@ -3180,7 +3180,7 @@ text {
 }
 text {
 	object {
-		x=239
+		x=240
 		y=287
 		width=150
 		height=15
@@ -3194,7 +3194,7 @@ rectangle {
 	object {
 		x=5
 		y=267
-		width=640
+		width=645
 		height=206
 	}
 	"basic attribute" {
@@ -4435,9 +4435,9 @@ composite {
 }
 rectangle {
 	object {
-		x=1
+		x=0
 		y=481
-		width=650
+		width=655
 		height=216
 	}
 	"basic attribute" {
@@ -4455,7 +4455,7 @@ rectangle {
 	object {
 		x=0
 		y=261
-		width=650
+		width=655
 		height=216
 	}
 	"basic attribute" {
@@ -6462,1144 +6462,1133 @@ composite {
 		}
 	}
 }
+"related display" {
+	object {
+		x=135
+		y=499
+		width=100
+		height=25
+	}
+	display[0] {
+		label="Detector status"
+		name="detector_status.adl"
+		args="AD=$(AD1),AD_CAM=$(AD1_CAM),AD_HDF=$(AD0_HDF),TS=$(TS),TS_R=$(TS_R),TS_BEAMLINE=$(TS_BEAMLINE),TSS=$(TSS),TSS_R=$(TSS_R)"
+	}
+	display[4] {
+		args=" "
+	}
+	clr=0
+	bclr=53
+	label="- Status"
+}
+text {
+	object {
+		x=35
+		y=499
+		width=100
+		height=25
+	}
+	"basic attribute" {
+		clr=14
+	}
+	textix="Camera"
+}
+"shell command" {
+	object {
+		x=35
+		y=529
+		width=100
+		height=25
+	}
+	command[0] {
+		label="imageJ start"
+		name="bash /home/beams/FACTUSER/bin/imagej.sh &"
+	}
+	clr=14
+	bclr=31
+	label="-ImageJ"
+}
+text {
+	object {
+		x=50
+		y=559
+		width=80
+		height=20
+	}
+	"basic attribute" {
+		clr=14
+	}
+	textix="Temp."
+	align="horiz. right"
+}
+rectangle {
+	object {
+		x=135
+		y=559
+		width=100
+		height=20
+	}
+	"basic attribute" {
+		clr=15
+	}
+	"dynamic attribute" {
+		vis="calc"
+		calc="A<45"
+		chan="$(AD1)$(AD1_CAM)TemperatureActual"
+	}
+}
+rectangle {
+	object {
+		x=135
+		y=559
+		width=100
+		height=20
+	}
+	"basic attribute" {
+		clr=20
+	}
+	"dynamic attribute" {
+		vis="calc"
+		calc="A>=45"
+		chan="$(AD1)$(AD1_CAM)TemperatureActual"
+	}
+}
+text {
+	object {
+		x=50
+		y=584
+		width=80
+		height=20
+	}
+	"basic attribute" {
+		clr=14
+	}
+	textix="Exposure"
+}
+"text entry" {
+	object {
+		x=135
+		y=584
+		width=100
+		height=20
+	}
+	control {
+		chan="$(AD1)$(AD1_CAM)AcquireTime"
+		clr=14
+		bclr=51
+	}
+	format="string"
+	limits {
+	}
+}
+"text update" {
+	object {
+		x=240
+		y=584
+		width=80
+		height=18
+	}
+	monitor {
+		chan="$(AD1)$(AD1_CAM)AcquireTime_RBV"
+		clr=54
+		bclr=4
+	}
+	limits {
+	}
+}
+text {
+	object {
+		x=15
+		y=634
+		width=70
+		height=20
+	}
+	"basic attribute" {
+		clr=14
+	}
+	textix="Acquire"
+	align="horiz. right"
+}
+text {
+	object {
+		x=105
+		y=614
+		width=100
+		height=20
+	}
+	"basic attribute" {
+		clr=30
+	}
+	"dynamic attribute" {
+		vis="if not zero"
+		calc="A"
+		chan="$(AD1)$(AD1_CAM)Acquire"
+	}
+	textix="Collecting"
+	align="horiz. centered"
+}
+text {
+	object {
+		x=135
+		y=614
+		width=40
+		height=20
+	}
+	"basic attribute" {
+		clr=63
+	}
+	"dynamic attribute" {
+		vis="if zero"
+		calc="A"
+		chan="$(AD1)$(AD1_CAM)Acquire"
+	}
+	textix="Done"
+	align="horiz. centered"
+}
+"message button" {
+	object {
+		x=90
+		y=634
+		width=59
+		height=20
+	}
+	control {
+		chan="$(AD1)$(AD1_CAM)Acquire"
+		clr=14
+		bclr=51
+	}
+	label="Start"
+	press_msg="1"
+}
+"message button" {
+	object {
+		x=155
+		y=634
+		width=59
+		height=20
+	}
+	control {
+		chan="$(AD1)$(AD1_CAM)Acquire"
+		clr=14
+		bclr=51
+	}
+	label="Stop"
+	press_msg="0"
+}
+text {
+	object {
+		x=225
+		y=634
+		width=40
+		height=16
+	}
+	"basic attribute" {
+		clr=14
+	}
+	textix="size "
+	align="horiz. right"
+}
+"text update" {
+	object {
+		x=260
+		y=634
+		width=50
+		height=20
+	}
+	monitor {
+		chan="$(AD1)$(AD1_CAM)SizeX_RBV"
+		clr=54
+		bclr=4
+	}
+	limits {
+	}
+}
+"text update" {
+	object {
+		x=315
+		y=634
+		width=50
+		height=20
+	}
+	monitor {
+		chan="$(AD1)$(AD1_CAM)SizeY_RBV"
+		clr=54
+		bclr=4
+	}
+	limits {
+	}
+}
+"related display" {
+	object {
+		x=135
+		y=529
+		width=100
+		height=25
+	}
+	display[0] {
+		label="Vieworks VP-61MX"
+		name="ADEuresys.adl"
+		args="P=19bmVieworks:, R=cam1:, C=ViewWorks_VP61MX"
+	}
+	clr=14
+	bclr=31
+	label="-Detector"
+}
+text {
+	object {
+		x=240
+		y=507
+		width=150
+		height=15
+	}
+	"basic attribute" {
+		clr=20
+	}
+	textix="$(AD1)$(AD1_CAM)"
+}
+rectangle {
+	object {
+		x=5
+		y=487
+		width=645
+		height=206
+	}
+	"basic attribute" {
+		clr=14
+		fill="outline"
+		width=5
+	}
+	"dynamic attribute" {
+		chan="19bm:TomoScan:"
+	}
+}
+"text update" {
+	object {
+		x=240
+		y=559
+		width=80
+		height=18
+	}
+	monitor {
+		chan="$(AD1)$(AD1_CAM)TemperatureActual"
+		clr=54
+		bclr=4
+	}
+	limits {
+	}
+}
+"text update" {
+	object {
+		x=215
+		y=617
+		width=81
+		height=18
+	}
+	monitor {
+		chan="$(AD1)$(AD1_CAM)NumImagesCounter_RBV"
+		clr=54
+		bclr=4
+	}
+	limits {
+	}
+}
 composite {
 	object {
-		x=9
-		y=488
-		width=640
-		height=206
+		x=408
+		y=492
+		width=116
+		height=196
 	}
 	"composite name"=""
 	children {
-		"related display" {
-			object {
-				x=140
-				y=500
-				width=100
-				height=25
-			}
-			display[0] {
-				label="Detector status"
-				name="detector_status.adl"
-				args="AD=$(AD1),AD_CAM=$(AD1_CAM),AD_HDF=$(AD0_HDF),TS=$(TS),TS_R=$(TS_R),TS_BEAMLINE=$(TS_BEAMLINE),TSS=$(TSS),TSS_R=$(TSS_R)"
-			}
-			display[4] {
-				args=" "
-			}
-			clr=0
-			bclr=53
-			label="- Status"
-		}
-		text {
-			object {
-				x=40
-				y=500
-				width=100
-				height=25
-			}
-			"basic attribute" {
-				clr=14
-			}
-			textix="Camera"
-		}
-		"shell command" {
-			object {
-				x=40
-				y=530
-				width=100
-				height=25
-			}
-			command[0] {
-				label="imageJ start"
-				name="bash /home/beams/FACTUSER/bin/imagej.sh &"
-			}
-			clr=14
-			bclr=31
-			label="-ImageJ"
-		}
-		text {
-			object {
-				x=55
-				y=560
-				width=80
-				height=20
-			}
-			"basic attribute" {
-				clr=14
-			}
-			textix="Temp."
-			align="horiz. right"
-		}
-		rectangle {
-			object {
-				x=140
-				y=560
-				width=100
-				height=20
-			}
-			"basic attribute" {
-				clr=15
-			}
-			"dynamic attribute" {
-				vis="calc"
-				calc="A<45"
-				chan="$(AD1)$(AD1_CAM)TemperatureActual"
-			}
-		}
-		rectangle {
-			object {
-				x=140
-				y=560
-				width=100
-				height=20
-			}
-			"basic attribute" {
-				clr=20
-			}
-			"dynamic attribute" {
-				vis="calc"
-				calc="A>=45"
-				chan="$(AD1)$(AD1_CAM)TemperatureActual"
-			}
-		}
-		text {
-			object {
-				x=55
-				y=585
-				width=80
-				height=20
-			}
-			"basic attribute" {
-				clr=14
-			}
-			textix="Exposure"
-		}
-		"text entry" {
-			object {
-				x=140
-				y=585
-				width=100
-				height=20
-			}
-			control {
-				chan="$(AD1)$(AD1_CAM)AcquireTime"
-				clr=14
-				bclr=51
-			}
-			format="string"
-			limits {
-			}
-		}
 		"text update" {
 			object {
-				x=245
-				y=585
-				width=80
-				height=18
+				x=408
+				y=492
+				width=116
+				height=20
 			}
 			monitor {
-				chan="$(AD1)$(AD1_CAM)AcquireTime_RBV"
+				chan="$(P1)$(M36).DESC"
 				clr=54
-				bclr=4
+				bclr=0
 			}
+			align="horiz. centered"
 			limits {
 			}
 		}
-		text {
+		rectangle {
 			object {
-				x=20
-				y=635
-				width=70
-				height=20
+				x=414
+				y=558
+				width=104
+				height=31
 			}
 			"basic attribute" {
-				clr=14
+				clr=60
+				width=2
 			}
-			textix="Acquire"
-			align="horiz. right"
+			"dynamic attribute" {
+				vis="if zero"
+				chan="$(P1)$(M36).DMOV"
+			}
 		}
-		text {
+		rectangle {
 			object {
-				x=110
-				y=615
-				width=100
-				height=20
+				x=414
+				y=558
+				width=104
+				height=31
 			}
 			"basic attribute" {
 				clr=30
+				width=2
 			}
 			"dynamic attribute" {
 				vis="if not zero"
-				calc="A"
-				chan="$(AD1)$(AD1_CAM)Acquire"
+				chan="$(P1)$(M36).LVIO"
 			}
-			textix="Collecting"
+		}
+		rectangle {
+			object {
+				x=414
+				y=558
+				width=104
+				height=31
+			}
+			"basic attribute" {
+				clr=14
+				width=2
+			}
+			"dynamic attribute" {
+				vis="if not zero"
+				chan="$(P1)$(M36)_able.VAL"
+			}
+		}
+		rectangle {
+			object {
+				x=408
+				y=589
+				width=116
+				height=40
+			}
+			"basic attribute" {
+				clr=14
+				width=3
+			}
+		}
+		text {
+			object {
+				x=436
+				y=613
+				width=60
+				height=15
+			}
+			"basic attribute" {
+				clr=60
+				fill="outline"
+			}
+			"dynamic attribute" {
+				vis="if zero"
+				chan="$(P1)$(M36).DMOV"
+			}
+			textix="Moving"
 			align="horiz. centered"
 		}
 		text {
 			object {
-				x=140
-				y=615
-				width=40
-				height=20
+				x=436
+				y=619
+				width=60
+				height=10
 			}
 			"basic attribute" {
-				clr=63
+				clr=30
+				fill="outline"
 			}
 			"dynamic attribute" {
-				vis="if zero"
-				calc="A"
-				chan="$(AD1)$(AD1_CAM)Acquire"
+				vis="if not zero"
+				chan="$(P1)$(M36).SET"
 			}
-			textix="Done"
+			textix="Calibrate"
 			align="horiz. centered"
 		}
 		"message button" {
 			object {
-				x=95
-				y=635
-				width=59
+				x=421
+				y=668
+				width=43
 				height=20
 			}
 			control {
-				chan="$(AD1)$(AD1_CAM)Acquire"
-				clr=14
-				bclr=51
+				chan="$(P1)$(M36).STOP"
+				clr=31
+				bclr=20
 			}
-			label="Start"
+			label="STOP"
 			press_msg="1"
 		}
 		"message button" {
 			object {
-				x=160
-				y=635
-				width=59
-				height=20
+				x=410
+				y=591
+				width=25
+				height=36
 			}
 			control {
-				chan="$(AD1)$(AD1_CAM)Acquire"
+				chan="$(P1)$(M36).TWR"
 				clr=14
 				bclr=51
 			}
-			label="Stop"
-			press_msg="0"
+			label="<"
+			press_msg="1"
 		}
-		text {
+		"text entry" {
 			object {
-				x=230
-				y=635
-				width=40
-				height=16
+				x=436
+				y=591
+				width=60
+				height=20
 			}
-			"basic attribute" {
+			control {
+				chan="$(P1)$(M36).TWV"
 				clr=14
-			}
-			textix="size "
-			align="horiz. right"
-		}
-		"text update" {
-			object {
-				x=265
-				y=635
-				width=50
-				height=20
-			}
-			monitor {
-				chan="$(AD1)$(AD1_CAM)SizeX_RBV"
-				clr=54
-				bclr=4
+				bclr=51
 			}
 			limits {
 			}
 		}
-		"text update" {
+		"message button" {
 			object {
-				x=320
-				y=635
-				width=50
-				height=20
+				x=497
+				y=591
+				width=25
+				height=36
 			}
-			monitor {
-				chan="$(AD1)$(AD1_CAM)SizeY_RBV"
-				clr=54
-				bclr=4
+			control {
+				chan="$(P1)$(M36).TWF"
+				clr=14
+				bclr=51
 			}
-			limits {
-			}
+			label=">"
+			press_msg="1"
 		}
-		"related display" {
+		"text entry" {
 			object {
-				x=140
-				y=530
-				width=100
+				x=417
+				y=561
+				width=98
 				height=25
 			}
-			display[0] {
-				label="Vieworks VP-61MX"
-				name="ADEuresys.adl"
-				args="P=19bmVieworks:, R=cam1:, C=ViewWorks_VP61MX"
+			control {
+				chan="$(P1)$(M36).VAL"
+				clr=14
+				bclr=51
 			}
-			clr=14
-			bclr=31
-			label="-Detector"
+			limits {
+			}
 		}
-		text {
+		rectangle {
 			object {
-				x=243
-				y=508
-				width=150
-				height=15
+				x=408
+				y=537
+				width=6
+				height=50
 			}
 			"basic attribute" {
 				clr=20
 			}
-			textix="$(AD1)$(AD1_CAM)"
+			"dynamic attribute" {
+				vis="if not zero"
+				chan="$(P1)$(M36).LLS"
+			}
 		}
 		rectangle {
 			object {
-				x=9
-				y=488
-				width=640
-				height=206
+				x=518
+				y=537
+				width=6
+				height=50
+			}
+			"basic attribute" {
+				clr=20
+			}
+			"dynamic attribute" {
+				vis="if not zero"
+				chan="$(P1)$(M36).HLS"
+			}
+		}
+		"text update" {
+			object {
+				x=408
+				y=524
+				width=116
+				height=12
+			}
+			monitor {
+				chan="$(P1)$(M36).EGU"
+				clr=54
+				bclr=3
+			}
+			align="horiz. centered"
+			limits {
+			}
+		}
+		rectangle {
+			object {
+				x=408
+				y=512
+				width=116
+				height=12
+			}
+			"basic attribute" {
+				clr=54
+				width=2
+			}
+		}
+		text {
+			object {
+				x=408
+				y=513
+				width=116
+				height=10
+			}
+			"basic attribute" {
+				clr=0
+				fill="outline"
+			}
+			textix="($(P1)$(M36))"
+			align="horiz. centered"
+		}
+		rectangle {
+			object {
+				x=415
+				y=533
+				width=102
+				height=26
 			}
 			"basic attribute" {
 				clr=14
 				fill="outline"
-				width=5
+				width=2
 			}
 			"dynamic attribute" {
-				chan="19bm:TomoScan:"
+				vis="if not zero"
+				chan="$(P1)$(M36).SET"
+			}
+		}
+		rectangle {
+			object {
+				x=417
+				y=535
+				width=98
+				height=21
+			}
+			"basic attribute" {
+				clr=30
+				fill="outline"
+				width=2
+			}
+			"dynamic attribute" {
+				vis="if not zero"
+				chan="$(P1)$(M36).SET"
 			}
 		}
 		"text update" {
 			object {
-				x=245
-				y=560
-				width=80
-				height=18
+				x=419
+				y=537
+				width=94
+				height=17
 			}
 			monitor {
-				chan="$(AD1)$(AD1_CAM)TemperatureActual"
+				chan="$(P1)$(M36).RBV"
 				clr=54
-				bclr=4
+				bclr=3
+			}
+			align="horiz. centered"
+			limits {
+			}
+		}
+		text {
+			object {
+				x=436
+				y=611
+				width=60
+				height=10
+			}
+			"basic attribute" {
+				clr=30
+				fill="outline"
+			}
+			"dynamic attribute" {
+				vis="if not zero"
+				chan="$(P1)$(M36).LVIO"
+			}
+			textix="Soft limit"
+			align="horiz. centered"
+		}
+		rectangle {
+			object {
+				x=414
+				y=558
+				width=104
+				height=31
+			}
+			"basic attribute" {
+				clr=20
+				style="dash"
+				fill="outline"
+				width=2
+			}
+			"dynamic attribute" {
+				vis="if not zero"
+				chan="$(P1)$(M36)_able.VAL"
+			}
+		}
+		"choice button" {
+			object {
+				x=422
+				y=629
+				width=89
+				height=20
+			}
+			control {
+				chan="$(P1)$(M36).SET"
+				clr=14
+				bclr=51
+			}
+			stacking="column"
+		}
+		"choice button" {
+			object {
+				x=422
+				y=649
+				width=89
+				height=20
+			}
+			control {
+				chan="$(P1)$(M36)_able.VAL"
+				clr=14
+				bclr=51
+			}
+			stacking="column"
+		}
+		"related display" {
+			object {
+				x=466
+				y=668
+				width=44
+				height=20
+			}
+			display[0] {
+				label="Debug"
+				name="motorx_all.adl"
+				args="P=$(P1), M=$(M36)"
+			}
+			clr=0
+			bclr=18
+			label="-Debug"
+		}
+	}
+}
+composite {
+	object {
+		x=528
+		y=492
+		width=116
+		height=196
+	}
+	"composite name"=""
+	children {
+		"text update" {
+			object {
+				x=528
+				y=492
+				width=116
+				height=20
+			}
+			monitor {
+				chan="$(P1)$(M37).DESC"
+				clr=54
+				bclr=0
+			}
+			align="horiz. centered"
+			limits {
+			}
+		}
+		rectangle {
+			object {
+				x=534
+				y=558
+				width=104
+				height=31
+			}
+			"basic attribute" {
+				clr=60
+				width=2
+			}
+			"dynamic attribute" {
+				vis="if zero"
+				chan="$(P1)$(M37).DMOV"
+			}
+		}
+		rectangle {
+			object {
+				x=534
+				y=558
+				width=104
+				height=31
+			}
+			"basic attribute" {
+				clr=30
+				width=2
+			}
+			"dynamic attribute" {
+				vis="if not zero"
+				chan="$(P1)$(M37).LVIO"
+			}
+		}
+		rectangle {
+			object {
+				x=534
+				y=558
+				width=104
+				height=31
+			}
+			"basic attribute" {
+				clr=14
+				width=2
+			}
+			"dynamic attribute" {
+				vis="if not zero"
+				chan="$(P1)$(M37)_able.VAL"
+			}
+		}
+		rectangle {
+			object {
+				x=528
+				y=589
+				width=116
+				height=40
+			}
+			"basic attribute" {
+				clr=14
+				width=3
+			}
+		}
+		text {
+			object {
+				x=556
+				y=613
+				width=60
+				height=15
+			}
+			"basic attribute" {
+				clr=60
+				fill="outline"
+			}
+			"dynamic attribute" {
+				vis="if zero"
+				chan="$(P1)$(M37).DMOV"
+			}
+			textix="Moving"
+			align="horiz. centered"
+		}
+		text {
+			object {
+				x=556
+				y=619
+				width=60
+				height=10
+			}
+			"basic attribute" {
+				clr=30
+				fill="outline"
+			}
+			"dynamic attribute" {
+				vis="if not zero"
+				chan="$(P1)$(M37).SET"
+			}
+			textix="Calibrate"
+			align="horiz. centered"
+		}
+		"message button" {
+			object {
+				x=541
+				y=668
+				width=43
+				height=20
+			}
+			control {
+				chan="$(P1)$(M37).STOP"
+				clr=31
+				bclr=20
+			}
+			label="STOP"
+			press_msg="1"
+		}
+		"message button" {
+			object {
+				x=530
+				y=591
+				width=25
+				height=36
+			}
+			control {
+				chan="$(P1)$(M37).TWR"
+				clr=14
+				bclr=51
+			}
+			label="<"
+			press_msg="1"
+		}
+		"text entry" {
+			object {
+				x=556
+				y=591
+				width=60
+				height=20
+			}
+			control {
+				chan="$(P1)$(M37).TWV"
+				clr=14
+				bclr=51
 			}
 			limits {
+			}
+		}
+		"message button" {
+			object {
+				x=617
+				y=591
+				width=25
+				height=36
+			}
+			control {
+				chan="$(P1)$(M37).TWF"
+				clr=14
+				bclr=51
+			}
+			label=">"
+			press_msg="1"
+		}
+		"text entry" {
+			object {
+				x=537
+				y=561
+				width=98
+				height=25
+			}
+			control {
+				chan="$(P1)$(M37).VAL"
+				clr=14
+				bclr=51
+			}
+			limits {
+			}
+		}
+		rectangle {
+			object {
+				x=528
+				y=537
+				width=6
+				height=50
+			}
+			"basic attribute" {
+				clr=20
+			}
+			"dynamic attribute" {
+				vis="if not zero"
+				chan="$(P1)$(M37).LLS"
+			}
+		}
+		rectangle {
+			object {
+				x=638
+				y=537
+				width=6
+				height=50
+			}
+			"basic attribute" {
+				clr=20
+			}
+			"dynamic attribute" {
+				vis="if not zero"
+				chan="$(P1)$(M37).HLS"
 			}
 		}
 		"text update" {
 			object {
-				x=220
-				y=618
-				width=81
-				height=18
+				x=528
+				y=524
+				width=116
+				height=12
 			}
 			monitor {
-				chan="$(AD1)$(AD1_CAM)NumImagesCounter_RBV"
+				chan="$(P1)$(M37).EGU"
 				clr=54
-				bclr=4
+				bclr=3
 			}
+			align="horiz. centered"
 			limits {
 			}
 		}
-		composite {
+		rectangle {
 			object {
-				x=412
-				y=493
+				x=528
+				y=512
 				width=116
-				height=196
+				height=12
 			}
-			"composite name"=""
-			children {
-				"text update" {
-					object {
-						x=412
-						y=493
-						width=116
-						height=20
-					}
-					monitor {
-						chan="$(P1)$(M36).DESC"
-						clr=54
-						bclr=0
-					}
-					align="horiz. centered"
-					limits {
-					}
-				}
-				rectangle {
-					object {
-						x=418
-						y=559
-						width=104
-						height=31
-					}
-					"basic attribute" {
-						clr=60
-						width=2
-					}
-					"dynamic attribute" {
-						vis="if zero"
-						chan="$(P1)$(M36).DMOV"
-					}
-				}
-				rectangle {
-					object {
-						x=418
-						y=559
-						width=104
-						height=31
-					}
-					"basic attribute" {
-						clr=30
-						width=2
-					}
-					"dynamic attribute" {
-						vis="if not zero"
-						chan="$(P1)$(M36).LVIO"
-					}
-				}
-				rectangle {
-					object {
-						x=418
-						y=559
-						width=104
-						height=31
-					}
-					"basic attribute" {
-						clr=14
-						width=2
-					}
-					"dynamic attribute" {
-						vis="if not zero"
-						chan="$(P1)$(M36)_able.VAL"
-					}
-				}
-				rectangle {
-					object {
-						x=412
-						y=590
-						width=116
-						height=40
-					}
-					"basic attribute" {
-						clr=14
-						width=3
-					}
-				}
-				text {
-					object {
-						x=440
-						y=614
-						width=60
-						height=15
-					}
-					"basic attribute" {
-						clr=60
-						fill="outline"
-					}
-					"dynamic attribute" {
-						vis="if zero"
-						chan="$(P1)$(M36).DMOV"
-					}
-					textix="Moving"
-					align="horiz. centered"
-				}
-				text {
-					object {
-						x=440
-						y=620
-						width=60
-						height=10
-					}
-					"basic attribute" {
-						clr=30
-						fill="outline"
-					}
-					"dynamic attribute" {
-						vis="if not zero"
-						chan="$(P1)$(M36).SET"
-					}
-					textix="Calibrate"
-					align="horiz. centered"
-				}
-				"message button" {
-					object {
-						x=425
-						y=669
-						width=43
-						height=20
-					}
-					control {
-						chan="$(P1)$(M36).STOP"
-						clr=31
-						bclr=20
-					}
-					label="STOP"
-					press_msg="1"
-				}
-				"message button" {
-					object {
-						x=414
-						y=592
-						width=25
-						height=36
-					}
-					control {
-						chan="$(P1)$(M36).TWR"
-						clr=14
-						bclr=51
-					}
-					label="<"
-					press_msg="1"
-				}
-				"text entry" {
-					object {
-						x=440
-						y=592
-						width=60
-						height=20
-					}
-					control {
-						chan="$(P1)$(M36).TWV"
-						clr=14
-						bclr=51
-					}
-					limits {
-					}
-				}
-				"message button" {
-					object {
-						x=501
-						y=592
-						width=25
-						height=36
-					}
-					control {
-						chan="$(P1)$(M36).TWF"
-						clr=14
-						bclr=51
-					}
-					label=">"
-					press_msg="1"
-				}
-				"text entry" {
-					object {
-						x=421
-						y=562
-						width=98
-						height=25
-					}
-					control {
-						chan="$(P1)$(M36).VAL"
-						clr=14
-						bclr=51
-					}
-					limits {
-					}
-				}
-				rectangle {
-					object {
-						x=412
-						y=538
-						width=6
-						height=50
-					}
-					"basic attribute" {
-						clr=20
-					}
-					"dynamic attribute" {
-						vis="if not zero"
-						chan="$(P1)$(M36).LLS"
-					}
-				}
-				rectangle {
-					object {
-						x=522
-						y=538
-						width=6
-						height=50
-					}
-					"basic attribute" {
-						clr=20
-					}
-					"dynamic attribute" {
-						vis="if not zero"
-						chan="$(P1)$(M36).HLS"
-					}
-				}
-				"text update" {
-					object {
-						x=412
-						y=525
-						width=116
-						height=12
-					}
-					monitor {
-						chan="$(P1)$(M36).EGU"
-						clr=54
-						bclr=3
-					}
-					align="horiz. centered"
-					limits {
-					}
-				}
-				rectangle {
-					object {
-						x=412
-						y=513
-						width=116
-						height=12
-					}
-					"basic attribute" {
-						clr=54
-						width=2
-					}
-				}
-				text {
-					object {
-						x=412
-						y=514
-						width=116
-						height=10
-					}
-					"basic attribute" {
-						clr=0
-						fill="outline"
-					}
-					textix="($(P1)$(M36))"
-					align="horiz. centered"
-				}
-				rectangle {
-					object {
-						x=419
-						y=534
-						width=102
-						height=26
-					}
-					"basic attribute" {
-						clr=14
-						fill="outline"
-						width=2
-					}
-					"dynamic attribute" {
-						vis="if not zero"
-						chan="$(P1)$(M36).SET"
-					}
-				}
-				rectangle {
-					object {
-						x=421
-						y=536
-						width=98
-						height=21
-					}
-					"basic attribute" {
-						clr=30
-						fill="outline"
-						width=2
-					}
-					"dynamic attribute" {
-						vis="if not zero"
-						chan="$(P1)$(M36).SET"
-					}
-				}
-				"text update" {
-					object {
-						x=423
-						y=538
-						width=94
-						height=17
-					}
-					monitor {
-						chan="$(P1)$(M36).RBV"
-						clr=54
-						bclr=3
-					}
-					align="horiz. centered"
-					limits {
-					}
-				}
-				text {
-					object {
-						x=440
-						y=612
-						width=60
-						height=10
-					}
-					"basic attribute" {
-						clr=30
-						fill="outline"
-					}
-					"dynamic attribute" {
-						vis="if not zero"
-						chan="$(P1)$(M36).LVIO"
-					}
-					textix="Soft limit"
-					align="horiz. centered"
-				}
-				rectangle {
-					object {
-						x=418
-						y=559
-						width=104
-						height=31
-					}
-					"basic attribute" {
-						clr=20
-						style="dash"
-						fill="outline"
-						width=2
-					}
-					"dynamic attribute" {
-						vis="if not zero"
-						chan="$(P1)$(M36)_able.VAL"
-					}
-				}
-				"choice button" {
-					object {
-						x=426
-						y=630
-						width=89
-						height=20
-					}
-					control {
-						chan="$(P1)$(M36).SET"
-						clr=14
-						bclr=51
-					}
-					stacking="column"
-				}
-				"choice button" {
-					object {
-						x=426
-						y=650
-						width=89
-						height=20
-					}
-					control {
-						chan="$(P1)$(M36)_able.VAL"
-						clr=14
-						bclr=51
-					}
-					stacking="column"
-				}
-				"related display" {
-					object {
-						x=470
-						y=669
-						width=44
-						height=20
-					}
-					display[0] {
-						label="Debug"
-						name="motorx_all.adl"
-						args="P=$(P1), M=$(M36)"
-					}
-					clr=0
-					bclr=18
-					label="-Debug"
-				}
+			"basic attribute" {
+				clr=54
+				width=2
 			}
 		}
-		composite {
+		text {
 			object {
-				x=532
-				y=493
+				x=528
+				y=513
 				width=116
-				height=196
+				height=10
 			}
-			"composite name"=""
-			children {
-				"text update" {
-					object {
-						x=532
-						y=493
-						width=116
-						height=20
-					}
-					monitor {
-						chan="$(P1)$(M37).DESC"
-						clr=54
-						bclr=0
-					}
-					align="horiz. centered"
-					limits {
-					}
-				}
-				rectangle {
-					object {
-						x=538
-						y=559
-						width=104
-						height=31
-					}
-					"basic attribute" {
-						clr=60
-						width=2
-					}
-					"dynamic attribute" {
-						vis="if zero"
-						chan="$(P1)$(M37).DMOV"
-					}
-				}
-				rectangle {
-					object {
-						x=538
-						y=559
-						width=104
-						height=31
-					}
-					"basic attribute" {
-						clr=30
-						width=2
-					}
-					"dynamic attribute" {
-						vis="if not zero"
-						chan="$(P1)$(M37).LVIO"
-					}
-				}
-				rectangle {
-					object {
-						x=538
-						y=559
-						width=104
-						height=31
-					}
-					"basic attribute" {
-						clr=14
-						width=2
-					}
-					"dynamic attribute" {
-						vis="if not zero"
-						chan="$(P1)$(M37)_able.VAL"
-					}
-				}
-				rectangle {
-					object {
-						x=532
-						y=590
-						width=116
-						height=40
-					}
-					"basic attribute" {
-						clr=14
-						width=3
-					}
-				}
-				text {
-					object {
-						x=560
-						y=614
-						width=60
-						height=15
-					}
-					"basic attribute" {
-						clr=60
-						fill="outline"
-					}
-					"dynamic attribute" {
-						vis="if zero"
-						chan="$(P1)$(M37).DMOV"
-					}
-					textix="Moving"
-					align="horiz. centered"
-				}
-				text {
-					object {
-						x=560
-						y=620
-						width=60
-						height=10
-					}
-					"basic attribute" {
-						clr=30
-						fill="outline"
-					}
-					"dynamic attribute" {
-						vis="if not zero"
-						chan="$(P1)$(M37).SET"
-					}
-					textix="Calibrate"
-					align="horiz. centered"
-				}
-				"message button" {
-					object {
-						x=545
-						y=669
-						width=43
-						height=20
-					}
-					control {
-						chan="$(P1)$(M37).STOP"
-						clr=31
-						bclr=20
-					}
-					label="STOP"
-					press_msg="1"
-				}
-				"message button" {
-					object {
-						x=534
-						y=592
-						width=25
-						height=36
-					}
-					control {
-						chan="$(P1)$(M37).TWR"
-						clr=14
-						bclr=51
-					}
-					label="<"
-					press_msg="1"
-				}
-				"text entry" {
-					object {
-						x=560
-						y=592
-						width=60
-						height=20
-					}
-					control {
-						chan="$(P1)$(M37).TWV"
-						clr=14
-						bclr=51
-					}
-					limits {
-					}
-				}
-				"message button" {
-					object {
-						x=621
-						y=592
-						width=25
-						height=36
-					}
-					control {
-						chan="$(P1)$(M37).TWF"
-						clr=14
-						bclr=51
-					}
-					label=">"
-					press_msg="1"
-				}
-				"text entry" {
-					object {
-						x=541
-						y=562
-						width=98
-						height=25
-					}
-					control {
-						chan="$(P1)$(M37).VAL"
-						clr=14
-						bclr=51
-					}
-					limits {
-					}
-				}
-				rectangle {
-					object {
-						x=532
-						y=538
-						width=6
-						height=50
-					}
-					"basic attribute" {
-						clr=20
-					}
-					"dynamic attribute" {
-						vis="if not zero"
-						chan="$(P1)$(M37).LLS"
-					}
-				}
-				rectangle {
-					object {
-						x=642
-						y=538
-						width=6
-						height=50
-					}
-					"basic attribute" {
-						clr=20
-					}
-					"dynamic attribute" {
-						vis="if not zero"
-						chan="$(P1)$(M37).HLS"
-					}
-				}
-				"text update" {
-					object {
-						x=532
-						y=525
-						width=116
-						height=12
-					}
-					monitor {
-						chan="$(P1)$(M37).EGU"
-						clr=54
-						bclr=3
-					}
-					align="horiz. centered"
-					limits {
-					}
-				}
-				rectangle {
-					object {
-						x=532
-						y=513
-						width=116
-						height=12
-					}
-					"basic attribute" {
-						clr=54
-						width=2
-					}
-				}
-				text {
-					object {
-						x=532
-						y=514
-						width=116
-						height=10
-					}
-					"basic attribute" {
-						clr=0
-						fill="outline"
-					}
-					textix="($(P1)$(M37))"
-					align="horiz. centered"
-				}
-				rectangle {
-					object {
-						x=539
-						y=534
-						width=102
-						height=26
-					}
-					"basic attribute" {
-						clr=14
-						fill="outline"
-						width=2
-					}
-					"dynamic attribute" {
-						vis="if not zero"
-						chan="$(P1)$(M37).SET"
-					}
-				}
-				rectangle {
-					object {
-						x=541
-						y=536
-						width=98
-						height=21
-					}
-					"basic attribute" {
-						clr=30
-						fill="outline"
-						width=2
-					}
-					"dynamic attribute" {
-						vis="if not zero"
-						chan="$(P1)$(M37).SET"
-					}
-				}
-				"text update" {
-					object {
-						x=543
-						y=538
-						width=94
-						height=17
-					}
-					monitor {
-						chan="$(P1)$(M37).RBV"
-						clr=54
-						bclr=3
-					}
-					align="horiz. centered"
-					limits {
-					}
-				}
-				text {
-					object {
-						x=560
-						y=612
-						width=60
-						height=10
-					}
-					"basic attribute" {
-						clr=30
-						fill="outline"
-					}
-					"dynamic attribute" {
-						vis="if not zero"
-						chan="$(P1)$(M37).LVIO"
-					}
-					textix="Soft limit"
-					align="horiz. centered"
-				}
-				rectangle {
-					object {
-						x=538
-						y=559
-						width=104
-						height=31
-					}
-					"basic attribute" {
-						clr=20
-						style="dash"
-						fill="outline"
-						width=2
-					}
-					"dynamic attribute" {
-						vis="if not zero"
-						chan="$(P1)$(M37)_able.VAL"
-					}
-				}
-				"choice button" {
-					object {
-						x=546
-						y=630
-						width=89
-						height=20
-					}
-					control {
-						chan="$(P1)$(M37).SET"
-						clr=14
-						bclr=51
-					}
-					stacking="column"
-				}
-				"choice button" {
-					object {
-						x=546
-						y=650
-						width=89
-						height=20
-					}
-					control {
-						chan="$(P1)$(M37)_able.VAL"
-						clr=14
-						bclr=51
-					}
-					stacking="column"
-				}
-				"related display" {
-					object {
-						x=590
-						y=669
-						width=44
-						height=20
-					}
-					display[0] {
-						label="Debug"
-						name="motorx_all.adl"
-						args="P=$(P1), M=$(M37)"
-					}
-					clr=0
-					bclr=18
-					label="-Debug"
-				}
+			"basic attribute" {
+				clr=0
+				fill="outline"
 			}
+			textix="($(P1)$(M37))"
+			align="horiz. centered"
+		}
+		rectangle {
+			object {
+				x=535
+				y=533
+				width=102
+				height=26
+			}
+			"basic attribute" {
+				clr=14
+				fill="outline"
+				width=2
+			}
+			"dynamic attribute" {
+				vis="if not zero"
+				chan="$(P1)$(M37).SET"
+			}
+		}
+		rectangle {
+			object {
+				x=537
+				y=535
+				width=98
+				height=21
+			}
+			"basic attribute" {
+				clr=30
+				fill="outline"
+				width=2
+			}
+			"dynamic attribute" {
+				vis="if not zero"
+				chan="$(P1)$(M37).SET"
+			}
+		}
+		"text update" {
+			object {
+				x=539
+				y=537
+				width=94
+				height=17
+			}
+			monitor {
+				chan="$(P1)$(M37).RBV"
+				clr=54
+				bclr=3
+			}
+			align="horiz. centered"
+			limits {
+			}
+		}
+		text {
+			object {
+				x=556
+				y=611
+				width=60
+				height=10
+			}
+			"basic attribute" {
+				clr=30
+				fill="outline"
+			}
+			"dynamic attribute" {
+				vis="if not zero"
+				chan="$(P1)$(M37).LVIO"
+			}
+			textix="Soft limit"
+			align="horiz. centered"
+		}
+		rectangle {
+			object {
+				x=534
+				y=558
+				width=104
+				height=31
+			}
+			"basic attribute" {
+				clr=20
+				style="dash"
+				fill="outline"
+				width=2
+			}
+			"dynamic attribute" {
+				vis="if not zero"
+				chan="$(P1)$(M37)_able.VAL"
+			}
+		}
+		"choice button" {
+			object {
+				x=542
+				y=629
+				width=89
+				height=20
+			}
+			control {
+				chan="$(P1)$(M37).SET"
+				clr=14
+				bclr=51
+			}
+			stacking="column"
+		}
+		"choice button" {
+			object {
+				x=542
+				y=649
+				width=89
+				height=20
+			}
+			control {
+				chan="$(P1)$(M37)_able.VAL"
+				clr=14
+				bclr=51
+			}
+			stacking="column"
+		}
+		"related display" {
+			object {
+				x=586
+				y=668
+				width=44
+				height=20
+			}
+			display[0] {
+				label="Debug"
+				name="motorx_all.adl"
+				args="P=$(P1), M=$(M37)"
+			}
+			clr=0
+			bclr=18
+			label="-Debug"
 		}
 	}
 }
