@@ -12,13 +12,27 @@ AREA_DETECTOR=/APSshare/epics/synApps_6_3/support/areaDetector-R3-14
 MOTOR=/APSshare/epics/synApps_6_3/support/motor-R7-3-1
 SOFTGLUE=/APSshare/epics/synApps_6_3/support/softGlueZynq-R2-0-5
 HEXAPOD=/net/s19dserv/xorApps/epics/synApps_6_3/ioc/19bmHXP
+VIEWORKS=/net/s19dserv/xorApps/epics/synApps_6_3/ioc/19bmVieworks
 
 # mct_main.adl opens related displays from several modules, so unlike the
 # tomoscan screens these cannot be found relative to the parent file.
+#
+# $VIEWORKS is not a module but the Vieworks IOC's own screen directory, and
+# it is here because ADEuresys.adl's "Features #1/2/3" buttons open
+# $(C)-features_N.adl -- ViewWorks_VP61MX-features_1.adl and friends, which
+# ADGenICam generates per camera into the IOC rather than into the module.
+# Without it those three buttons do nothing when ADEuresys.adl is reached
+# from mct_main.adl's Detector button, while the same screen opened from the
+# 19bmVieworks alias works, because start_MEDM_19bmVieworks points
+# EPICS_APP_ADL_DIR straight at that folder.
+#
+# The ORCA needs no equivalent: ADHamamatsuDCAM is not GenICam, ships no
+# per-camera feature screens, and takes no C macro.
 export EPICS_DISPLAY_PATH="$ADL\
 :$TOMOSCAN/tomoScanApp/op/adl\
 :$AREA_DETECTOR/ADEuresys/EuresysApp/op/adl\
 :$AREA_DETECTOR/ADGenICam/GenICamApp/op/adl\
+:$VIEWORKS/19bmVieworksApp/op/adl\
 :$AREA_DETECTOR/ADHamamatsuDCAM/hamamatsuApp/op/adl\
 :$AREA_DETECTOR/ADCore/ADApp/op/adl\
 :$MOTOR/motorApp/op/adl\
