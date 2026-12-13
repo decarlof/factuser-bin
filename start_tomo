@@ -13,6 +13,7 @@ MOTOR=/APSshare/epics/synApps_6_3/support/motor-R7-3-1
 SOFTGLUE=/APSshare/epics/synApps_6_3/support/softGlueZynq-R2-0-5
 HEXAPOD=/net/s19dserv/xorApps/epics/synApps_6_3/ioc/19bmHXP
 VIEWORKS=/net/s19dserv/xorApps/epics/synApps_6_3/ioc/19bmVieworks
+ADLSYS=/APSshare/adlsys
 
 # mct_main.adl opens related displays from several modules, so unlike the
 # tomoscan screens these cannot be found relative to the parent file.
@@ -28,6 +29,20 @@ VIEWORKS=/net/s19dserv/xorApps/epics/synApps_6_3/ioc/19bmVieworks
 #
 # The ORCA needs no equivalent: ADHamamatsuDCAM is not GenICam, ships no
 # per-camera feature screens, and takes no C macro.
+#
+# $ADLSYS is the APS-wide screen tree, for the Beam Position Monitors button.
+# Its three entries open iocs/xsrcpt/BMbpm.adl and iocs/frontend/
+# FEEPS_BM_Main.adl, which live under screens/adl, and XFD-Display.adl, which
+# lives under sr/fe.  XFD-Display.adl's own buttons then need two more:
+# $ADLSYS itself, for sr/pss/adl/Main_19BM.adl and the other front-end PSS
+# screens, and the nested $ADLSYS/adlsys, for acis/... -- 2-BM's start_epics
+# reaches the same places as $ADLDIR/adlsys and $ADLDIR/screens/adl with
+# ADLDIR=/APSshare/adlsys, which is the only value where all of its entries
+# exist.  Four entries, and with them 110 of XFD-Display's 113 targets
+# resolve.  2-BM reaches them
+# the same way, through an ADLDIR that its start_epics adds to
+# EPICS_DISPLAY_PATH; the screens are sector-parameterised, so 19-BM passes
+# sec=19 and Z=S19BM,a=S19BMFE where 2-BM passes 02.
 export EPICS_DISPLAY_PATH="$ADL\
 :$TOMOSCAN/tomoScanApp/op/adl\
 :$AREA_DETECTOR/ADEuresys/EuresysApp/op/adl\
@@ -37,7 +52,11 @@ export EPICS_DISPLAY_PATH="$ADL\
 :$AREA_DETECTOR/ADCore/ADApp/op/adl\
 :$MOTOR/motorApp/op/adl\
 :$SOFTGLUE/softGlueApp/op/adl\
-:$HEXAPOD/19bmHXPApp/op/adl"
+:$HEXAPOD/19bmHXPApp/op/adl\
+:$ADLSYS\
+:$ADLSYS/adlsys\
+:$ADLSYS/screens/adl\
+:$ADLSYS/sr/fe"
 # No entry for another beamline's account here, deliberately.  detector_status.adl
 # and DTaggingUpdate.adl used to be read out of /home/beams/2BMB/bin/adl; local
 # copies now live in $ADL.  Both originate from mctoptics
