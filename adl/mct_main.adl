@@ -8345,7 +8345,7 @@ composite {
 			}
 			display[0] {
 				label="TomoScan"
-				name="tomoScan.adl"
+				name="tomoScan_19BM_main.adl"
 				args="P=$(TS), R=$(TS_R), BEAMLINE=$(TS_BEAMLINE)"
 			}
 			clr=14
